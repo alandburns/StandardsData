@@ -11,7 +11,7 @@
   "qualificationStandardUrl": null,
   "versionNumber": "1.1",
   "change": "Revised standard",
-  "changedDate": "2022-11-17T00:00:00",
+  "changedDate": "2026-12-01T00:00:00",
   "earliestStartDate": "2018-11-20T00:00:00",
   "latestStartDate": null,
   "latestEndDate": null,
@@ -671,7 +671,7 @@
   "clusterId": "148",
   "clusterDescription": "Routine and detailed care, handling and training of animals",
   "createdDate": "2017-11-14T17:09:23 +00:00",
-  "lastUpdated": "2022-11-17T00:00:00 +00:00",
+  "lastUpdated": "2026-12-01T00:00:00 +00:00",
   "occupationalStandardApprovalDate": "2018-08-08T00:00:00 +00:00",
   "banners": "This apprenticeship standard is in the process of being revised. In the meantime, the version below remains approved for delivery. Further details of this and other occupational standards in revision are available in the revisions and adjustments status report.",
   "occupationCode": "OCC0397",
@@ -940,5 +940,5 @@
   ],
   "careerStarter": false,
   "coronationEmblem": false,
-  "publishDate": "2022-11-17T00:00:00"
+  "publishDate": "2026-12-01T00:00:00"
 }
