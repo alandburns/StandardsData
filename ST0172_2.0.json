@@ -1,0 +1,889 @@
+{
+  "templateType": "Occupational Standard",
+  "shortAssessment": true,
+  "larsCode": 481,
+  "referenceNumber": "ST0172",
+  "learningAimClassCode": "",
+  "title": "Farrier",
+  "status": "In development",
+  "approvedForDeliveryPausedStarts": null,
+  "url": "https://skillsengland.education.gov.uk/api/apprenticeshipstandards/ST0172",
+  "qualificationStandardUrl": null,
+  "versionNumber": "",
+  "change": "Occupational standard and assessment plan revised.",
+  "changedDate": "2026-12-01T00:00:00",
+  "earliestStartDate": "2027-01-04T00:00:00",
+  "latestStartDate": null,
+  "latestEndDate": null,
+  "overviewOfRole": "Maintaining and caring for equine feet.",
+  "level": 3,
+  "ePALength": 0,
+  "typicalDuration": 42,
+  "minimumHoursForCompliance": "996",
+  "maxFunding": 24000,
+  "maxFundingAdditionalInformation": "",
+  "route": "Agriculture, environmental and animal care",
+  "keywords": [
+    "equine",
+    "feet",
+    "breed",
+    "caring",
+    "maintaining",
+    "farrier"
+  ],
+  "jobRoles": [
+    "Farrier"
+  ],
+  "entryRequirements": "&lt;p&gt;This would typically include a minimum of five GCSEs at grades 9 to 4 (or A* to C), including English language, mathematics and a science subject or equivalent.&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0172-in-revision?view=epa",
+  "ssa1": "3 Agriculture, Horticulture and Animal Care",
+  "ssa2": "3.3 Animal care and veterinary science",
+  "version": "2.0",
+  "standardInformation": "&lt;p&gt;Occupation: Farrier Level: 3&lt;/p&gt;\n&lt;p&gt;Farriers are responsible for the maintenance and care of Equine feet with a holistic approach to the equine, for which they must have a thorough understanding of all aspects of Equine hoof care throughout the equine disciplines, from grass roots pleasure equines right through to elite competition horses. Farriers are able to assess equines and their gait (movement). Farriers are responsible for the quality and accuracy of their work, must be good communicators and problem solvers, and able to discuss the condition of equines and their hooves with owners and other professionals, especially Veterinary Surgeons. Farriers are able to give advice on various equine welfare options, from a trim for a horse at pasture through to basic remedial work on lame equines. Farriery is a profession regulated by statute and farriers are required to be admitted on to the Register of Farriers before they may practice lawfully. Once registered a farrier may either practice as an individual or join a farriery practice to work as part of a team.&lt;/p&gt;\n&lt;table border=&quot;0&quot;&gt;&lt;caption&gt;&lt;strong&gt;Knowledge, skills and Behaviours&lt;/strong&gt;&lt;/caption&gt;\n&lt;tbody&gt;\n&lt;tr&gt;\n&lt;th&gt;&lt;strong&gt;Knowledge&lt;/strong&gt;&lt;/th&gt;\n&lt;th&gt;&lt;strong&gt;What is required- understanding of:&lt;/strong&gt;&lt;/th&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Health &amp;amp; Safety&lt;/td&gt;\n&lt;td&gt;The role of a farrier in monitoring and maintaining health and safety in the workplace. Have knowledge and understanding of the use and safe handling of the modern materials used in farriery.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Breed Identification&lt;/td&gt;\n&lt;td&gt;The identification of different equine breeds and types.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Control of Equines&lt;/td&gt;\n&lt;td&gt;The recognition and control of the equine for the purposes of trimming or shoeing.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Anatomy, Physiology and Equine Biomechanics&lt;/td&gt;\n&lt;td&gt;The equine limb, the anatomy and physiology of the equine limb and its biomechanics, The principals of trimming for each breed and type of equine.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Ability to produce a thorough foot care plan&lt;/td&gt;\n&lt;td&gt;Identify the requirement of the individual equine, according to its breed, type and select a suitable shoeing material and style where applicable.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Understanding of diagnosis methods&lt;/td&gt;\n&lt;td&gt;The importance of various diagnostic techniques used by veterinary surgeons in equine welfare.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Evaluation of own abilities&lt;/td&gt;\n&lt;td&gt;Their own competencies and know when to refer to specialist or higher qualified Farriers, veterinary surgeons or paraprofessionals.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Lameness evaluations&lt;/td&gt;\n&lt;td&gt;The ability to recognise the pathologies and biomechanic abnormalities that may predispose lameness in equines.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;/tbody&gt;\n&lt;/table&gt;\n&lt;table border=&quot;0&quot;&gt;\n&lt;tbody&gt;\n&lt;tr&gt;\n&lt;th&gt;&lt;strong&gt;Skills&lt;/strong&gt;&lt;/th&gt;\n&lt;th&gt;&lt;strong&gt;What is required&lt;/strong&gt;&lt;/th&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Health &amp;amp; Safety&lt;/td&gt;\n&lt;td&gt;Maintain good standards of health and safety for self and others.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Working Environment&lt;/td&gt;\n&lt;td&gt;Prepare and maintain the working environment, i.e. the forge, van or work area. Identify and minimise hazards and risks in the working environment.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Equipment&lt;/td&gt;\n&lt;td&gt;Use, maintain and store equipment, tools and materials. Make the most efficient and effective use of materials, resources and time.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Communication Skills&lt;/td&gt;\n&lt;td&gt;Communicate effectively with members of the public, clients and other professionals. A clear effective communicator who can use various methods of communications to give and receive information accurately and in a timely manner.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Preparation of an equine foot care plan&lt;/td&gt;\n&lt;td&gt;Preparing a comprehensive individual foot care plan for unshod and shod equines to maintain their welfare needs (Farriers (Registration) Act 1975).&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Forging and Fabrication&lt;/td&gt;\n&lt;td&gt;Forge, fabricate and modify all shoes that may be required by an equine. This will include using the tools of the trade to make shoes from steel and aluminium, with an insight into the use of modern materials to rebuild and affix shoes to equine hooves.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Practical skills&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;Using tools of the trade be able to:&lt;/p&gt;\n&lt;p&gt;Remove an equine shoe&lt;/p&gt;\n&lt;p&gt;Prepare and trim the sole, Frog and bars&lt;/p&gt;\n&lt;p&gt;Prepare and trim the hoof wall for either an unshod horse or one that requires shoes.&lt;/p&gt;\n&lt;p&gt;If equine is shod choose correct shoe, i.e. material, material size and length depending on the equines discipline.&lt;/p&gt;\n&lt;p&gt;Make or reshape the shoe for the individual equine&lt;/p&gt;\n&lt;p&gt;Nail or affix the shoe in an appropriate and safe manner.&lt;/p&gt;\n&lt;p&gt;Produce clenches from the nail tips or finish the method of adhesion to comply with all health and safety guidelines&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Business and IT Skills&lt;/td&gt;\n&lt;td&gt;Use of basic accountancy products, including basic VAT and TAX schemes and the use of the relevant government gateways&lt;/td&gt;\n&lt;/tr&gt;\n&lt;/tbody&gt;\n&lt;/table&gt;\n&lt;table border=&quot;0&quot;&gt;\n&lt;tbody&gt;\n&lt;tr&gt;\n&lt;th&gt;&lt;strong&gt;Behaviours&lt;/strong&gt;&lt;/th&gt;\n&lt;th&gt;&lt;strong&gt;What is required&lt;/strong&gt;&lt;/th&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Professionalism&lt;/td&gt;\n&lt;td&gt;Have a strong professional work ethic including pride in their appearance, work and self, attention to detail, integrity and time management. Have a flexible positive attitude to work. Having a safety mindset to self and others.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Self-development&lt;/td&gt;\n&lt;td&gt;A willingness to learn and contribute to their own continuing professional development (in line with the FRC code of conduct).&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Adaptability&lt;/td&gt;\n&lt;td&gt;Ability to work collaboratively or individually. Problem solving and effective decision making.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;Adherence to legal and ethical frameworks&lt;/td&gt;\n&lt;td&gt;Understand their responsibilities in accordance with the Farriers (Registration) Act 1975, and the Farriers Registration Council’s Code of Conduct.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;/tbody&gt;\n&lt;/table&gt;\n&lt;p&gt;&lt;strong&gt;Duration:&lt;/strong&gt; Typically, the apprenticeship will take 48 months to complete.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Entry requirements:&lt;/strong&gt; Typically a Minimum of 5 GCSE’s at grade C or above, including English, Maths and one Science (1). Apprentices without English and Maths level 2 will be required to achieve this level prior to taking the end point assessment.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Professional qualifications and professional registration:&lt;/strong&gt; This Standard is approved by the Farriers Registration Council (FRC) which registers and regulates qualified farriers including Approved Training Farriers, and apprentices upon qualification. On completion of the apprenticeship and EPA, the approved assessment for registration, the apprentice may apply for registration with FRC and will be entitled to use the post-nominal QFS (Qualified to Farrier Standard).&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Review:&lt;/strong&gt; The standard will be initially reviewed after three years.&lt;/p&gt;",
+  "occupationalSummary": "&lt;p&gt;The farrier occupation is found predominantly within the equestrian sector, but it also interacts with various other industries such as veterinary services and agriculture.&lt;/p&gt;\n&lt;p&gt;Farriers operate in a variety of contexts and applications. They work in stables, equestrian centres, and racecourses, providing services for everything from leisure horses to high-performance equine athletes.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;Farriers may also be found at veterinary clinics, assisting with medical hoof care and corrective shoeing.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;Employers range from independent practitioners and small, specialised farriery businesses to larger organisations such as racing stables, horse breeding facilities, and equine hospitals.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;The broad purpose of the occupation is to ensure the health, comfort, and performance of horses through expert hoof care and shoeing.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;Farriers combine the art of blacksmithing with an in-depth understanding of equine anatomy to create, fit, and adjust horseshoes. This role involves carefully assessing the condition of a horse&#39;s hooves, trimming and shaping them as needed, and designing and forging shoes to meet the specific needs of each individual horse.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;By maintaining hoof health, farriers contribute significantly to the overall well-being and performance of horses in various settings, from racing and show jumping to casual riding and workhorses in agriculture.&lt;/p&gt;\n&lt;p&gt;Farriers typically work in outdoor environments such as stables, farms, racetracks, and equestrian centres, often traveling to different locations to provide on-site services.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;In their daily work, a farrier interacts with a variety of organisations and functions. They often engage with horse owners, trainers, and veterinarians to discuss hoof care and treatment plans, ensuring the well-being and performance of the horses.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;Farriers may also coordinate with stable managers and equine facility staff to schedule appointments and maintain a regular hoof care regime.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;A farrier will be responsible for providing hoof care and shoeing services with a high degree of autonomy. Typically, farriers work independently, assessing and addressing the hoof health needs of each horse without direct supervision.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;In larger organisations, such as equine hospitals or racing stables, they might report to a veterinary surgeon or stable manager, while in smaller setups or as independent practitioners, they often manage their own schedules and client interactions. The level of oversight may vary depending on the size and structure of the organisation they work for.&lt;/p&gt;\n&lt;p&gt;Farriers are responsible for managing their own tools and equipment, ensuring they are in good condition and ready for use.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;Key requirements include adhering to industry-specific regulations and safety standards, maintaining professionalism and ethical conduct, and ensuring high-quality workmanship.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;Farriery is a profession regulated by statute and farriers are required to be admitted on to the Register of Farriers before they may practice lawfully. Once registered a farrier may either practice as an individual or join a farriery practice to work as part of a team. They must comply with regulatory requirements for annual registration.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;",
+  "knowledges": [
+    {
+      "knowledgeId": "a2ace93c-7846-4419-a022-6676be8e5ae9",
+      "detail": "The monitoring and maintenance of health and safety in the workplace, including biosecurity measures to prevent the spread of disease between equines and environments. "
+    },
+    {
+      "knowledgeId": "573b2ed4-9508-4cc3-a5d1-fac357808905",
+      "detail": "The UK health and safety requirements for health and safety in the workplace. "
+    },
+    {
+      "knowledgeId": "d44bae76-4eb1-4f27-9905-3ce01c60d460",
+      "detail": "The risk assessment and minimisation of hazards in farriery working environments. "
+    },
+    {
+      "knowledgeId": "a986aa11-4614-4b1d-aa41-ddd65728c1e2",
+      "detail": "The regulatory and legislative requirements of farriery registration."
+    },
+    {
+      "knowledgeId": "1526b1e5-33b7-4318-bee4-a8032c6e64ac",
+      "detail": "The role of the Farriers Registration Council as the regulatory body for farriery. "
+    },
+    {
+      "knowledgeId": "71423408-ff20-4e6b-8268-c8ca54bff6ee",
+      "detail": "The application of the code of professional conduct of the Farriers Registration Council."
+    },
+    {
+      "knowledgeId": "4f480044-2eda-44fa-b866-5d7c2a05dc7e",
+      "detail": "The use and safe handling of the modern materials used in farriery."
+    },
+    {
+      "knowledgeId": "d5cbc33b-b60c-4b97-b0a2-808a28a9dede",
+      "detail": "The ethical and safe methods for handling and control of the equine for the purposes of trimming or shoeing."
+    },
+    {
+      "knowledgeId": "8b05a9d3-e1ab-4ed5-b1dc-ab1167439955",
+      "detail": "The anatomy and physiology of the equine limb. "
+    },
+    {
+      "knowledgeId": "82d64d73-119c-4c8a-adb0-202c07a33c51",
+      "detail": "The principles of equine biomechanics and balance. "
+    },
+    {
+      "knowledgeId": "06717f1b-dca5-4df8-a9bd-0bffc6268d90",
+      "detail": "The pathologies and clinical features caused by imbalance in the equine limb."
+    },
+    {
+      "knowledgeId": "99342902-c29f-45ce-97b4-c07e247c51a5",
+      "detail": "The principles of static and dynamic assessment of the equine."
+    },
+    {
+      "knowledgeId": "0313f9b4-4070-4d56-80b4-c6b7db51efd2",
+      "detail": "The principles of trimming for individual equines including breed type, work and welfare needs."
+    },
+    {
+      "knowledgeId": "48a59d3e-d87c-4d10-9e2f-9e1bc502784f",
+      "detail": "The principles of shoeing for individual equines including breed type, work and welfare needs."
+    },
+    {
+      "knowledgeId": "6bee826e-f38a-49cb-8678-0bf964e8e0c8",
+      "detail": "The selection of shoe materials, section and type for individual equines including breed, type, work and welfare needs."
+    },
+    {
+      "knowledgeId": "3e073e1e-dae0-491e-b076-499eae556110",
+      "detail": "Principles of forging, shoe fabrication and modification. "
+    },
+    {
+      "knowledgeId": "779b276a-90fc-4797-872f-7f359df2514e",
+      "detail": "The diagnostic techniques used by veterinary surgeons to appraise and diagnose equine limbs. "
+    },
+    {
+      "knowledgeId": "465f6f2d-5d5d-4a03-95d3-f1a517eb4ee1",
+      "detail": "The use of veterinary diagnostic images and information by farriers to inform individual equine and trimming and shoeing plans. "
+    },
+    {
+      "knowledgeId": "00e03b91-1a50-4224-b22d-22f06cf5c9b2",
+      "detail": "How to recognise personal and professional limitations."
+    },
+    {
+      "knowledgeId": "bf4d02f3-0f04-43b0-ac41-f118a3161778",
+      "detail": "The principles of using an evidence based approach to inform continuous professional development. "
+    },
+    {
+      "knowledgeId": "1f99217a-071b-47e8-be53-c4a216272305",
+      "detail": "When to refer or seek advice from colleagues, including approved training farriers, higher qualified farriers, other professionals, veterinary surgeons or paraprofessionals."
+    },
+    {
+      "knowledgeId": "f3de1a1e-c0f3-4284-9d13-88442c665c41",
+      "detail": "How to recognise the pathologies and abnormalities that may predispose lameness in equines."
+    },
+    {
+      "knowledgeId": "6b900057-e180-4384-93e3-791cb94250e3",
+      "detail": "Remedial farriery options available for a variety of pathologies and abnormalities. "
+    },
+    {
+      "knowledgeId": "a6fab938-37ac-47ae-9e91-510499e33bd2",
+      "detail": "The principles of effective communication with colleagues and stakeholders. "
+    },
+    {
+      "knowledgeId": "c6dc7542-651c-4d78-8406-c9c8ea63a8a7",
+      "detail": "The principles of business administration, planning and legislation. "
+    },
+    {
+      "knowledgeId": "47e50b1d-31c8-4dcf-bb50-ec4e0782a122",
+      "detail": "The principles of sustainability in the farrier profession. "
+    }
+  ],
+  "behaviours": [
+    {
+      "behaviourId": "1fe7e677-6332-41ad-a2b4-73f1c47b1b62",
+      "detail": "Acts in a professional and ethical manner and recognises professional and personal requirements and limitations. "
+    },
+    {
+      "behaviourId": "f8c2ebb6-ba5b-49fb-ab8f-f92daa84b66a",
+      "detail": "Demonstrates the self-discipline, flexibility and positively to prioritise equine welfare."
+    },
+    {
+      "behaviourId": "43fbde80-7b6a-4d28-aa2d-8a7f4c662b0f",
+      "detail": "Considers equity, diversity and inclusion in communication with stakeholders. "
+    },
+    {
+      "behaviourId": "d38a80c7-b7e9-4bec-af5f-b6f2d8dd0361",
+      "detail": "Commits to continual learning and professional development. "
+    },
+    {
+      "behaviourId": "84c5803c-f7e7-4c2f-b4ae-86b1801dd87c",
+      "detail": "Commits to compliance with the Farriers Registration Council regulatory requirements related to the profession. "
+    },
+    {
+      "behaviourId": "b669b734-0edc-472b-afcc-3e2f8770e864",
+      "detail": "Commits to upholding and contributing to the reputation of the profession."
+    },
+    {
+      "behaviourId": "51807c50-7216-48d5-b1ef-827da0cfed18",
+      "detail": "Commits to the evidence based advancement of farriery. "
+    },
+    {
+      "behaviourId": "c6c56db5-ff5b-4b5c-8ea9-5e53eedebb2a",
+      "detail": "Open to collaborating with other professionals to ensure the health and welfare of equines.  "
+    }
+  ],
+  "skills": [
+    {
+      "skillId": "0cf5c6c6-2f8c-4caa-aa88-d27e318b5364",
+      "detail": "Maintain the work environment in accordance health and safety legislation and regulations. "
+    },
+    {
+      "skillId": "975b25d2-6a27-4f5a-9d92-a2bec901df40",
+      "detail": "Safely prepare and maintain the working environment, incorporating biosecurity protocols to minimise cross-contamination and disease transmission."
+    },
+    {
+      "skillId": "e1e5d45f-9365-432f-b9ad-9df2b5c5980a",
+      "detail": "Identify hazards and minimise risks in the working environment."
+    },
+    {
+      "skillId": "4ef13240-cd13-439f-b2c0-f94ee64616df",
+      "detail": "Use, maintain and store equipment, tools and materials safely."
+    },
+    {
+      "skillId": "63711bd8-5cb0-49bd-aadf-9a76605c9f75",
+      "detail": "Make the most efficient and effective use of resources."
+    },
+    {
+      "skillId": "569751ca-2763-42d9-a17c-899f4fc3e642",
+      "detail": "Communicate appropriately with the regulator, members of the public, clients and other professionals. "
+    },
+    {
+      "skillId": "7b9fedec-26af-4efd-aa27-f7d39cabcd39",
+      "detail": "Assess the equine using static and dynamic methods to inform the approach to trimming and shoeing.  "
+    },
+    {
+      "skillId": "3c78bad3-4023-4c52-86b4-bd8bf4e8b234",
+      "detail": "Interpret imaging and information provided by a veterinary surgeon to inform the approach to trimming and shoeing.  "
+    },
+    {
+      "skillId": "f36b424d-146c-49c4-871e-92c35b2eeced",
+      "detail": "Prepare foot care plans for individual equines taking account specifics, breed type, work and welfare needs.  "
+    },
+    {
+      "skillId": "fd08bf7f-2003-496a-a2eb-6a5f7cde7f94",
+      "detail": "Handle and control the equine safely and ethically for the purposes of shoeing and trimming.  "
+    },
+    {
+      "skillId": "3cceb09d-3ba1-4692-a7a1-505d72c1326b",
+      "detail": "Remove equine shoes."
+    },
+    {
+      "skillId": "8b3b7fa6-ce8c-4888-be29-824231354d51",
+      "detail": "Prepare and trim the sole, frog and bars."
+    },
+    {
+      "skillId": "02b20f83-4871-47b1-90eb-6569c6cac942",
+      "detail": "Prepare and trim the hoof wall."
+    },
+    {
+      "skillId": "4ed5065b-28db-4ec3-9318-8cf40e1fcaa1",
+      "detail": "Select shoe material, section and type appropriate for the individual equine. "
+    },
+    {
+      "skillId": "3aacad59-d450-45b4-a045-14e2ade99611",
+      "detail": "Forge, fabricate and modify shoes as selected for the individual equine."
+    },
+    {
+      "skillId": "e7ce691a-3185-4d52-b346-472e66835bc2",
+      "detail": "Nail or affix the shoe in an appropriate and safe manner. "
+    },
+    {
+      "skillId": "f5342f0d-288c-4184-94a7-097ecf484224",
+      "detail": "Produce clenches from the nail tips or finish the method of adhesion in an appropriate and safe manner. "
+    },
+    {
+      "skillId": "08066f04-ce86-486a-8147-9a1803fb8206",
+      "detail": "Apply business planning and invoicing principles."
+    },
+    {
+      "skillId": "a2d6d493-c9fb-4277-88b8-2b18bc1949f3",
+      "detail": "Assess the effectiveness of the shoeing or trimming work on the individual equine."
+    }
+  ],
+  "optionsUnstructuredTemplate": [],
+  "proposalApproved": "",
+  "standardApproved": "",
+  "standardPublished": "true",
+  "epaApprovalDate": "",
+  "epaPublished": "true",
+  "fundingApprovalDate": "",
+  "eQAProvider": {
+    "providerName": "Ofqual",
+    "contactName": "",
+    "contactAddress": "Ofqual <br>Earlsdon Park, 53-55 Butts Road, Coventry, CV1 3BH",
+    "contactEmail": "",
+    "webLink": "https://contact.ofqual.gov.uk/"
+  },
+  "approvedForDelivery": "",
+  "integratedApprenticeship": true,
+  "integration": "Mandatory qualification only",
+  "integratedDegree": "",
+  "tbReference": "TB0184",
+  "tbMainContact": "skills.england@dwp.gov.uk",
+  "involvedEmployers": "Abby Bunyard Farrier and Forge Ltd, David Hall, David Newall, Gavin Moody, Ministry of Defence (MOD), Sandpitt Forge, Simon Moore Equine Foot Care Ltd, Tom Smith ",
+  "otherInvolvedStakeholders": "Herefordshire & Ludlow College, Myerscough College, The Farriers Registration Council, Vet Skill Ltd, Warwickshire College",
+  "regulated": true,
+  "regulatedBody": "Farriers Registration Council",
+  "coreAndOptions": false,
+  "typicalJobTitles": [
+    "Farrier"
+  ],
+  "greenJobTitles": [],
+  "englishAndMathsQualifications": "&lt;p&gt;English and maths qualifications must be completed in line with the &lt;a rel=&quot;noopener&quot; href=&quot;https://www.gov.uk/guidance/apprenticeship-funding-rules&quot; target=&quot;_blank&quot;&gt;apprenticeship funding rules&lt;/a&gt;.&lt;/p&gt;",
+  "reviewDetails": "this apprenticeship will be reviewed in accordance with our change request policy.",
+  "pathway": "Animal Care and Management",
+  "cluster": "Equine groom or farrier",
+  "clusterId": "122",
+  "clusterDescription": "Day-to-day welfare, health (including breeding) and training (riding, racing and driving) of horses",
+  "createdDate": "2026-12-01T16:59:10 +00:00",
+  "lastUpdated": "2026-12-01T00:00:00 +00:00",
+  "occupationalStandardApprovalDate": "2019-07-04T00:00:00 +00:00",
+  "banners": "",
+  "occupationCode": "OCC0172",
+  "occupationalStandardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0172-in-revision?view=standard#OccupationalStandard",
+  "standardPageUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0172-in-revision",
+  "qualifications": [
+    {
+      "qualificationId": "881f7bf4-5e2b-4e62-aee6-758f2d61ee1f",
+      "title": "FRC approved Level 3 Diploma in Farriery ",
+      "level": "3",
+      "anyAdditionalInformation": "Please refer to the Awarding Organisation to confirm if English and maths is an essential component of any mandatory qualification.",
+      "qualificationEpaIntegration": "",
+      "mappedOptions": []
+    }
+  ],
+  "professionalRecognition": [
+    {
+      "bodyName": "Farriers Registration Council. This Standard is approved by the Farriers Registration Council (FRC) which is the statutory regulator for farriery. The FRC registers and regulates farriers, including Approved Training Farriers, and apprentices upon qualification and registration. On completion of the apprenticeship and mandated qualification (the approved requirements for registration), the apprentice may apply",
+      "level": "registration with FRC and will be entitled to use the post-nominal QFS (Qualified to Farrier Standard)",
+      "isPartial": "full",
+      "partialFreeText": ""
+    }
+  ],
+  "duties": [
+    {
+      "dutyID": "6b14ecbf-02bc-42ab-b0ed-acbf5a3c9afa",
+      "dutyDetail": "Communicate effectively with the regulator, the public, clients, and other professionals using appropriate methods.",
+      "isThisACoreDuty": 1,
+      "mappedBehaviour": [
+        "1fe7e677-6332-41ad-a2b4-73f1c47b1b62",
+        "f8c2ebb6-ba5b-49fb-ab8f-f92daa84b66a",
+        "43fbde80-7b6a-4d28-aa2d-8a7f4c662b0f",
+        "d38a80c7-b7e9-4bec-af5f-b6f2d8dd0361",
+        "84c5803c-f7e7-4c2f-b4ae-86b1801dd87c",
+        "b669b734-0edc-472b-afcc-3e2f8770e864",
+        "51807c50-7216-48d5-b1ef-827da0cfed18",
+        "c6c56db5-ff5b-4b5c-8ea9-5e53eedebb2a"
+      ],
+      "mappedKnowledge": [
+        "a986aa11-4614-4b1d-aa41-ddd65728c1e2",
+        "1526b1e5-33b7-4318-bee4-a8032c6e64ac",
+        "71423408-ff20-4e6b-8268-c8ca54bff6ee",
+        "779b276a-90fc-4797-872f-7f359df2514e",
+        "465f6f2d-5d5d-4a03-95d3-f1a517eb4ee1",
+        "00e03b91-1a50-4224-b22d-22f06cf5c9b2",
+        "bf4d02f3-0f04-43b0-ac41-f118a3161778",
+        "1f99217a-071b-47e8-be53-c4a216272305",
+        "f3de1a1e-c0f3-4284-9d13-88442c665c41",
+        "6b900057-e180-4384-93e3-791cb94250e3",
+        "a6fab938-37ac-47ae-9e91-510499e33bd2",
+        "47e50b1d-31c8-4dcf-bb50-ec4e0782a122"
+      ],
+      "mappedOptions": [],
+      "mappedSkills": [
+        "63711bd8-5cb0-49bd-aadf-9a76605c9f75",
+        "569751ca-2763-42d9-a17c-899f4fc3e642",
+        "3c78bad3-4023-4c52-86b4-bd8bf4e8b234"
+      ],
+      "criteriaForMeasuringPerformance": ""
+    },
+    {
+      "dutyID": "8fa903be-3448-4e15-bb35-f345e667f1d6",
+      "dutyDetail": "Maintain appropriate standards of health and safety and promote health safety and wellbeing of yourself, the equine and others.",
+      "isThisACoreDuty": 1,
+      "mappedBehaviour": [
+        "1fe7e677-6332-41ad-a2b4-73f1c47b1b62",
+        "f8c2ebb6-ba5b-49fb-ab8f-f92daa84b66a",
+        "d38a80c7-b7e9-4bec-af5f-b6f2d8dd0361",
+        "84c5803c-f7e7-4c2f-b4ae-86b1801dd87c",
+        "b669b734-0edc-472b-afcc-3e2f8770e864",
+        "51807c50-7216-48d5-b1ef-827da0cfed18",
+        "c6c56db5-ff5b-4b5c-8ea9-5e53eedebb2a"
+      ],
+      "mappedKnowledge": [
+        "a2ace93c-7846-4419-a022-6676be8e5ae9",
+        "573b2ed4-9508-4cc3-a5d1-fac357808905",
+        "d44bae76-4eb1-4f27-9905-3ce01c60d460",
+        "a986aa11-4614-4b1d-aa41-ddd65728c1e2",
+        "1526b1e5-33b7-4318-bee4-a8032c6e64ac",
+        "71423408-ff20-4e6b-8268-c8ca54bff6ee",
+        "4f480044-2eda-44fa-b866-5d7c2a05dc7e",
+        "d5cbc33b-b60c-4b97-b0a2-808a28a9dede",
+        "48a59d3e-d87c-4d10-9e2f-9e1bc502784f",
+        "779b276a-90fc-4797-872f-7f359df2514e",
+        "465f6f2d-5d5d-4a03-95d3-f1a517eb4ee1",
+        "00e03b91-1a50-4224-b22d-22f06cf5c9b2",
+        "bf4d02f3-0f04-43b0-ac41-f118a3161778",
+        "1f99217a-071b-47e8-be53-c4a216272305",
+        "f3de1a1e-c0f3-4284-9d13-88442c665c41",
+        "6b900057-e180-4384-93e3-791cb94250e3",
+        "47e50b1d-31c8-4dcf-bb50-ec4e0782a122"
+      ],
+      "mappedOptions": [],
+      "mappedSkills": [
+        "0cf5c6c6-2f8c-4caa-aa88-d27e318b5364",
+        "63711bd8-5cb0-49bd-aadf-9a76605c9f75",
+        "3c78bad3-4023-4c52-86b4-bd8bf4e8b234",
+        "f36b424d-146c-49c4-871e-92c35b2eeced",
+        "fd08bf7f-2003-496a-a2eb-6a5f7cde7f94"
+      ],
+      "criteriaForMeasuringPerformance": ""
+    },
+    {
+      "dutyID": "74584e63-ac5f-4bce-a943-1669093c7d72",
+      "dutyDetail": "Prepare and maintain the working environment, identify hazards and minimise risks.",
+      "isThisACoreDuty": 1,
+      "mappedBehaviour": [
+        "1fe7e677-6332-41ad-a2b4-73f1c47b1b62",
+        "f8c2ebb6-ba5b-49fb-ab8f-f92daa84b66a",
+        "51807c50-7216-48d5-b1ef-827da0cfed18"
+      ],
+      "mappedKnowledge": [
+        "a2ace93c-7846-4419-a022-6676be8e5ae9",
+        "573b2ed4-9508-4cc3-a5d1-fac357808905",
+        "d44bae76-4eb1-4f27-9905-3ce01c60d460",
+        "71423408-ff20-4e6b-8268-c8ca54bff6ee",
+        "47e50b1d-31c8-4dcf-bb50-ec4e0782a122"
+      ],
+      "mappedOptions": [],
+      "mappedSkills": [
+        "0cf5c6c6-2f8c-4caa-aa88-d27e318b5364",
+        "975b25d2-6a27-4f5a-9d92-a2bec901df40",
+        "e1e5d45f-9365-432f-b9ad-9df2b5c5980a",
+        "63711bd8-5cb0-49bd-aadf-9a76605c9f75"
+      ],
+      "criteriaForMeasuringPerformance": ""
+    },
+    {
+      "dutyID": "591afad7-66b4-4f97-8778-eb53c40a2fd5",
+      "dutyDetail": "Use, maintain, and store equipment, tools, and materials safely and efficiently.",
+      "isThisACoreDuty": 1,
+      "mappedBehaviour": [
+        "1fe7e677-6332-41ad-a2b4-73f1c47b1b62",
+        "51807c50-7216-48d5-b1ef-827da0cfed18"
+      ],
+      "mappedKnowledge": [
+        "a2ace93c-7846-4419-a022-6676be8e5ae9",
+        "573b2ed4-9508-4cc3-a5d1-fac357808905",
+        "d44bae76-4eb1-4f27-9905-3ce01c60d460",
+        "71423408-ff20-4e6b-8268-c8ca54bff6ee",
+        "4f480044-2eda-44fa-b866-5d7c2a05dc7e",
+        "47e50b1d-31c8-4dcf-bb50-ec4e0782a122"
+      ],
+      "mappedOptions": [],
+      "mappedSkills": [
+        "0cf5c6c6-2f8c-4caa-aa88-d27e318b5364",
+        "4ef13240-cd13-439f-b2c0-f94ee64616df",
+        "63711bd8-5cb0-49bd-aadf-9a76605c9f75"
+      ],
+      "criteriaForMeasuringPerformance": ""
+    },
+    {
+      "dutyID": "0187c7ab-2d93-4e74-a900-90c53d9480eb",
+      "dutyDetail": "Handle, secure and restrain the equine using safe and ethical methods. ",
+      "isThisACoreDuty": 1,
+      "mappedBehaviour": [
+        "1fe7e677-6332-41ad-a2b4-73f1c47b1b62",
+        "f8c2ebb6-ba5b-49fb-ab8f-f92daa84b66a",
+        "d38a80c7-b7e9-4bec-af5f-b6f2d8dd0361",
+        "b669b734-0edc-472b-afcc-3e2f8770e864",
+        "51807c50-7216-48d5-b1ef-827da0cfed18"
+      ],
+      "mappedKnowledge": [
+        "a2ace93c-7846-4419-a022-6676be8e5ae9",
+        "573b2ed4-9508-4cc3-a5d1-fac357808905",
+        "d44bae76-4eb1-4f27-9905-3ce01c60d460",
+        "a986aa11-4614-4b1d-aa41-ddd65728c1e2",
+        "1526b1e5-33b7-4318-bee4-a8032c6e64ac",
+        "71423408-ff20-4e6b-8268-c8ca54bff6ee",
+        "d5cbc33b-b60c-4b97-b0a2-808a28a9dede",
+        "8b05a9d3-e1ab-4ed5-b1dc-ab1167439955",
+        "82d64d73-119c-4c8a-adb0-202c07a33c51",
+        "00e03b91-1a50-4224-b22d-22f06cf5c9b2",
+        "bf4d02f3-0f04-43b0-ac41-f118a3161778",
+        "6b900057-e180-4384-93e3-791cb94250e3"
+      ],
+      "mappedOptions": [],
+      "mappedSkills": [
+        "0cf5c6c6-2f8c-4caa-aa88-d27e318b5364",
+        "63711bd8-5cb0-49bd-aadf-9a76605c9f75",
+        "fd08bf7f-2003-496a-a2eb-6a5f7cde7f94"
+      ],
+      "criteriaForMeasuringPerformance": ""
+    },
+    {
+      "dutyID": "9e54a95f-3c2f-4da8-848e-e07760be9d90",
+      "dutyDetail": "Appraise the individual equine using static and dynamic assessment methods. ",
+      "isThisACoreDuty": 1,
+      "mappedBehaviour": [
+        "1fe7e677-6332-41ad-a2b4-73f1c47b1b62",
+        "f8c2ebb6-ba5b-49fb-ab8f-f92daa84b66a",
+        "d38a80c7-b7e9-4bec-af5f-b6f2d8dd0361",
+        "84c5803c-f7e7-4c2f-b4ae-86b1801dd87c",
+        "b669b734-0edc-472b-afcc-3e2f8770e864",
+        "51807c50-7216-48d5-b1ef-827da0cfed18"
+      ],
+      "mappedKnowledge": [
+        "a2ace93c-7846-4419-a022-6676be8e5ae9",
+        "573b2ed4-9508-4cc3-a5d1-fac357808905",
+        "d44bae76-4eb1-4f27-9905-3ce01c60d460",
+        "a986aa11-4614-4b1d-aa41-ddd65728c1e2",
+        "1526b1e5-33b7-4318-bee4-a8032c6e64ac",
+        "71423408-ff20-4e6b-8268-c8ca54bff6ee",
+        "d5cbc33b-b60c-4b97-b0a2-808a28a9dede",
+        "8b05a9d3-e1ab-4ed5-b1dc-ab1167439955",
+        "82d64d73-119c-4c8a-adb0-202c07a33c51",
+        "06717f1b-dca5-4df8-a9bd-0bffc6268d90",
+        "99342902-c29f-45ce-97b4-c07e247c51a5",
+        "48a59d3e-d87c-4d10-9e2f-9e1bc502784f",
+        "779b276a-90fc-4797-872f-7f359df2514e",
+        "465f6f2d-5d5d-4a03-95d3-f1a517eb4ee1",
+        "00e03b91-1a50-4224-b22d-22f06cf5c9b2",
+        "bf4d02f3-0f04-43b0-ac41-f118a3161778",
+        "1f99217a-071b-47e8-be53-c4a216272305",
+        "f3de1a1e-c0f3-4284-9d13-88442c665c41",
+        "6b900057-e180-4384-93e3-791cb94250e3"
+      ],
+      "mappedOptions": [],
+      "mappedSkills": [
+        "63711bd8-5cb0-49bd-aadf-9a76605c9f75",
+        "7b9fedec-26af-4efd-aa27-f7d39cabcd39",
+        "3c78bad3-4023-4c52-86b4-bd8bf4e8b234",
+        "fd08bf7f-2003-496a-a2eb-6a5f7cde7f94",
+        "4ed5065b-28db-4ec3-9318-8cf40e1fcaa1",
+        "a2d6d493-c9fb-4277-88b8-2b18bc1949f3"
+      ],
+      "criteriaForMeasuringPerformance": ""
+    },
+    {
+      "dutyID": "71b05fae-81d3-4be7-abb4-c85e85a2f4b8",
+      "dutyDetail": "Safely remove shoes from the equine.",
+      "isThisACoreDuty": 1,
+      "mappedBehaviour": [
+        "1fe7e677-6332-41ad-a2b4-73f1c47b1b62",
+        "f8c2ebb6-ba5b-49fb-ab8f-f92daa84b66a",
+        "d38a80c7-b7e9-4bec-af5f-b6f2d8dd0361",
+        "84c5803c-f7e7-4c2f-b4ae-86b1801dd87c",
+        "b669b734-0edc-472b-afcc-3e2f8770e864",
+        "51807c50-7216-48d5-b1ef-827da0cfed18"
+      ],
+      "mappedKnowledge": [
+        "a2ace93c-7846-4419-a022-6676be8e5ae9",
+        "573b2ed4-9508-4cc3-a5d1-fac357808905",
+        "d44bae76-4eb1-4f27-9905-3ce01c60d460",
+        "a986aa11-4614-4b1d-aa41-ddd65728c1e2",
+        "1526b1e5-33b7-4318-bee4-a8032c6e64ac",
+        "71423408-ff20-4e6b-8268-c8ca54bff6ee",
+        "4f480044-2eda-44fa-b866-5d7c2a05dc7e",
+        "d5cbc33b-b60c-4b97-b0a2-808a28a9dede",
+        "8b05a9d3-e1ab-4ed5-b1dc-ab1167439955",
+        "82d64d73-119c-4c8a-adb0-202c07a33c51",
+        "06717f1b-dca5-4df8-a9bd-0bffc6268d90",
+        "48a59d3e-d87c-4d10-9e2f-9e1bc502784f",
+        "6bee826e-f38a-49cb-8678-0bf964e8e0c8",
+        "bf4d02f3-0f04-43b0-ac41-f118a3161778",
+        "6b900057-e180-4384-93e3-791cb94250e3",
+        "47e50b1d-31c8-4dcf-bb50-ec4e0782a122"
+      ],
+      "mappedOptions": [],
+      "mappedSkills": [
+        "63711bd8-5cb0-49bd-aadf-9a76605c9f75",
+        "7b9fedec-26af-4efd-aa27-f7d39cabcd39",
+        "fd08bf7f-2003-496a-a2eb-6a5f7cde7f94",
+        "3cceb09d-3ba1-4692-a7a1-505d72c1326b",
+        "a2d6d493-c9fb-4277-88b8-2b18bc1949f3"
+      ],
+      "criteriaForMeasuringPerformance": ""
+    },
+    {
+      "dutyID": "c41e45fc-2b11-4319-9300-a864f855451f",
+      "dutyDetail": "Prepare individual trimming foot care plans for both unshod and shod equines to meet their individual welfare and work needs.",
+      "isThisACoreDuty": 1,
+      "mappedBehaviour": [
+        "1fe7e677-6332-41ad-a2b4-73f1c47b1b62",
+        "f8c2ebb6-ba5b-49fb-ab8f-f92daa84b66a",
+        "d38a80c7-b7e9-4bec-af5f-b6f2d8dd0361",
+        "84c5803c-f7e7-4c2f-b4ae-86b1801dd87c",
+        "b669b734-0edc-472b-afcc-3e2f8770e864",
+        "51807c50-7216-48d5-b1ef-827da0cfed18"
+      ],
+      "mappedKnowledge": [
+        "a2ace93c-7846-4419-a022-6676be8e5ae9",
+        "573b2ed4-9508-4cc3-a5d1-fac357808905",
+        "d44bae76-4eb1-4f27-9905-3ce01c60d460",
+        "a986aa11-4614-4b1d-aa41-ddd65728c1e2",
+        "1526b1e5-33b7-4318-bee4-a8032c6e64ac",
+        "71423408-ff20-4e6b-8268-c8ca54bff6ee",
+        "d5cbc33b-b60c-4b97-b0a2-808a28a9dede",
+        "8b05a9d3-e1ab-4ed5-b1dc-ab1167439955",
+        "82d64d73-119c-4c8a-adb0-202c07a33c51",
+        "06717f1b-dca5-4df8-a9bd-0bffc6268d90",
+        "0313f9b4-4070-4d56-80b4-c6b7db51efd2",
+        "48a59d3e-d87c-4d10-9e2f-9e1bc502784f",
+        "00e03b91-1a50-4224-b22d-22f06cf5c9b2",
+        "bf4d02f3-0f04-43b0-ac41-f118a3161778",
+        "6b900057-e180-4384-93e3-791cb94250e3",
+        "47e50b1d-31c8-4dcf-bb50-ec4e0782a122"
+      ],
+      "mappedOptions": [],
+      "mappedSkills": [
+        "63711bd8-5cb0-49bd-aadf-9a76605c9f75",
+        "7b9fedec-26af-4efd-aa27-f7d39cabcd39",
+        "f36b424d-146c-49c4-871e-92c35b2eeced",
+        "fd08bf7f-2003-496a-a2eb-6a5f7cde7f94",
+        "4ed5065b-28db-4ec3-9318-8cf40e1fcaa1",
+        "a2d6d493-c9fb-4277-88b8-2b18bc1949f3"
+      ],
+      "criteriaForMeasuringPerformance": ""
+    },
+    {
+      "dutyID": "e684439b-6521-4dc9-8a27-7e93120beba5",
+      "dutyDetail": "Prepare and trim the sole, frog, and bars of the hoof.",
+      "isThisACoreDuty": 1,
+      "mappedBehaviour": [
+        "1fe7e677-6332-41ad-a2b4-73f1c47b1b62",
+        "f8c2ebb6-ba5b-49fb-ab8f-f92daa84b66a",
+        "d38a80c7-b7e9-4bec-af5f-b6f2d8dd0361",
+        "84c5803c-f7e7-4c2f-b4ae-86b1801dd87c",
+        "b669b734-0edc-472b-afcc-3e2f8770e864",
+        "51807c50-7216-48d5-b1ef-827da0cfed18"
+      ],
+      "mappedKnowledge": [
+        "a2ace93c-7846-4419-a022-6676be8e5ae9",
+        "573b2ed4-9508-4cc3-a5d1-fac357808905",
+        "d44bae76-4eb1-4f27-9905-3ce01c60d460",
+        "a986aa11-4614-4b1d-aa41-ddd65728c1e2",
+        "1526b1e5-33b7-4318-bee4-a8032c6e64ac",
+        "71423408-ff20-4e6b-8268-c8ca54bff6ee",
+        "d5cbc33b-b60c-4b97-b0a2-808a28a9dede",
+        "8b05a9d3-e1ab-4ed5-b1dc-ab1167439955",
+        "82d64d73-119c-4c8a-adb0-202c07a33c51",
+        "06717f1b-dca5-4df8-a9bd-0bffc6268d90",
+        "0313f9b4-4070-4d56-80b4-c6b7db51efd2",
+        "48a59d3e-d87c-4d10-9e2f-9e1bc502784f",
+        "bf4d02f3-0f04-43b0-ac41-f118a3161778",
+        "6b900057-e180-4384-93e3-791cb94250e3"
+      ],
+      "mappedOptions": [],
+      "mappedSkills": [
+        "63711bd8-5cb0-49bd-aadf-9a76605c9f75",
+        "7b9fedec-26af-4efd-aa27-f7d39cabcd39",
+        "fd08bf7f-2003-496a-a2eb-6a5f7cde7f94",
+        "8b3b7fa6-ce8c-4888-be29-824231354d51",
+        "a2d6d493-c9fb-4277-88b8-2b18bc1949f3"
+      ],
+      "criteriaForMeasuringPerformance": ""
+    },
+    {
+      "dutyID": "637690e5-1fb3-4640-aa48-f9285fa04443",
+      "dutyDetail": "Choose the correct shoe material, size, and length based on the equine's individual needs.",
+      "isThisACoreDuty": 1,
+      "mappedBehaviour": [
+        "1fe7e677-6332-41ad-a2b4-73f1c47b1b62",
+        "f8c2ebb6-ba5b-49fb-ab8f-f92daa84b66a",
+        "d38a80c7-b7e9-4bec-af5f-b6f2d8dd0361",
+        "84c5803c-f7e7-4c2f-b4ae-86b1801dd87c",
+        "b669b734-0edc-472b-afcc-3e2f8770e864",
+        "51807c50-7216-48d5-b1ef-827da0cfed18"
+      ],
+      "mappedKnowledge": [
+        "573b2ed4-9508-4cc3-a5d1-fac357808905",
+        "d44bae76-4eb1-4f27-9905-3ce01c60d460",
+        "a986aa11-4614-4b1d-aa41-ddd65728c1e2",
+        "1526b1e5-33b7-4318-bee4-a8032c6e64ac",
+        "71423408-ff20-4e6b-8268-c8ca54bff6ee",
+        "4f480044-2eda-44fa-b866-5d7c2a05dc7e",
+        "8b05a9d3-e1ab-4ed5-b1dc-ab1167439955",
+        "82d64d73-119c-4c8a-adb0-202c07a33c51",
+        "06717f1b-dca5-4df8-a9bd-0bffc6268d90",
+        "48a59d3e-d87c-4d10-9e2f-9e1bc502784f",
+        "6bee826e-f38a-49cb-8678-0bf964e8e0c8",
+        "bf4d02f3-0f04-43b0-ac41-f118a3161778",
+        "6b900057-e180-4384-93e3-791cb94250e3",
+        "47e50b1d-31c8-4dcf-bb50-ec4e0782a122"
+      ],
+      "mappedOptions": [],
+      "mappedSkills": [
+        "63711bd8-5cb0-49bd-aadf-9a76605c9f75",
+        "7b9fedec-26af-4efd-aa27-f7d39cabcd39",
+        "3c78bad3-4023-4c52-86b4-bd8bf4e8b234",
+        "fd08bf7f-2003-496a-a2eb-6a5f7cde7f94",
+        "4ed5065b-28db-4ec3-9318-8cf40e1fcaa1",
+        "a2d6d493-c9fb-4277-88b8-2b18bc1949f3"
+      ],
+      "criteriaForMeasuringPerformance": ""
+    },
+    {
+      "dutyID": "eb26c252-a890-4f24-8de5-1b08c508560c",
+      "dutyDetail": "Forge, fabricate, and modify shoes for equines.",
+      "isThisACoreDuty": 1,
+      "mappedBehaviour": [
+        "1fe7e677-6332-41ad-a2b4-73f1c47b1b62",
+        "f8c2ebb6-ba5b-49fb-ab8f-f92daa84b66a",
+        "d38a80c7-b7e9-4bec-af5f-b6f2d8dd0361",
+        "84c5803c-f7e7-4c2f-b4ae-86b1801dd87c",
+        "51807c50-7216-48d5-b1ef-827da0cfed18"
+      ],
+      "mappedKnowledge": [
+        "a2ace93c-7846-4419-a022-6676be8e5ae9",
+        "573b2ed4-9508-4cc3-a5d1-fac357808905",
+        "d44bae76-4eb1-4f27-9905-3ce01c60d460",
+        "a986aa11-4614-4b1d-aa41-ddd65728c1e2",
+        "1526b1e5-33b7-4318-bee4-a8032c6e64ac",
+        "71423408-ff20-4e6b-8268-c8ca54bff6ee",
+        "4f480044-2eda-44fa-b866-5d7c2a05dc7e",
+        "d5cbc33b-b60c-4b97-b0a2-808a28a9dede",
+        "06717f1b-dca5-4df8-a9bd-0bffc6268d90",
+        "48a59d3e-d87c-4d10-9e2f-9e1bc502784f",
+        "6bee826e-f38a-49cb-8678-0bf964e8e0c8",
+        "3e073e1e-dae0-491e-b076-499eae556110",
+        "bf4d02f3-0f04-43b0-ac41-f118a3161778",
+        "6b900057-e180-4384-93e3-791cb94250e3",
+        "47e50b1d-31c8-4dcf-bb50-ec4e0782a122"
+      ],
+      "mappedOptions": [],
+      "mappedSkills": [
+        "63711bd8-5cb0-49bd-aadf-9a76605c9f75",
+        "3c78bad3-4023-4c52-86b4-bd8bf4e8b234",
+        "3aacad59-d450-45b4-a045-14e2ade99611",
+        "a2d6d493-c9fb-4277-88b8-2b18bc1949f3"
+      ],
+      "criteriaForMeasuringPerformance": ""
+    },
+    {
+      "dutyID": "8d808a4b-ec0f-46e6-84de-e0a1fc65766e",
+      "dutyDetail": "Prepare and trim the hoof wall for unshod horses or those requiring shoes.",
+      "isThisACoreDuty": 1,
+      "mappedBehaviour": [
+        "1fe7e677-6332-41ad-a2b4-73f1c47b1b62",
+        "f8c2ebb6-ba5b-49fb-ab8f-f92daa84b66a",
+        "d38a80c7-b7e9-4bec-af5f-b6f2d8dd0361",
+        "84c5803c-f7e7-4c2f-b4ae-86b1801dd87c",
+        "b669b734-0edc-472b-afcc-3e2f8770e864",
+        "51807c50-7216-48d5-b1ef-827da0cfed18"
+      ],
+      "mappedKnowledge": [
+        "a2ace93c-7846-4419-a022-6676be8e5ae9",
+        "573b2ed4-9508-4cc3-a5d1-fac357808905",
+        "d44bae76-4eb1-4f27-9905-3ce01c60d460",
+        "a986aa11-4614-4b1d-aa41-ddd65728c1e2",
+        "1526b1e5-33b7-4318-bee4-a8032c6e64ac",
+        "71423408-ff20-4e6b-8268-c8ca54bff6ee",
+        "d5cbc33b-b60c-4b97-b0a2-808a28a9dede",
+        "8b05a9d3-e1ab-4ed5-b1dc-ab1167439955",
+        "82d64d73-119c-4c8a-adb0-202c07a33c51",
+        "06717f1b-dca5-4df8-a9bd-0bffc6268d90",
+        "48a59d3e-d87c-4d10-9e2f-9e1bc502784f",
+        "6bee826e-f38a-49cb-8678-0bf964e8e0c8",
+        "bf4d02f3-0f04-43b0-ac41-f118a3161778",
+        "6b900057-e180-4384-93e3-791cb94250e3"
+      ],
+      "mappedOptions": [],
+      "mappedSkills": [
+        "63711bd8-5cb0-49bd-aadf-9a76605c9f75",
+        "7b9fedec-26af-4efd-aa27-f7d39cabcd39",
+        "3c78bad3-4023-4c52-86b4-bd8bf4e8b234",
+        "fd08bf7f-2003-496a-a2eb-6a5f7cde7f94",
+        "02b20f83-4871-47b1-90eb-6569c6cac942",
+        "a2d6d493-c9fb-4277-88b8-2b18bc1949f3"
+      ],
+      "criteriaForMeasuringPerformance": ""
+    },
+    {
+      "dutyID": "90af57a7-7930-49ea-9482-c0bb6c6b3b8b",
+      "dutyDetail": "Ensure appropriate fit of shoes prior to affixing.",
+      "isThisACoreDuty": 1,
+      "mappedBehaviour": [
+        "1fe7e677-6332-41ad-a2b4-73f1c47b1b62",
+        "f8c2ebb6-ba5b-49fb-ab8f-f92daa84b66a",
+        "d38a80c7-b7e9-4bec-af5f-b6f2d8dd0361",
+        "84c5803c-f7e7-4c2f-b4ae-86b1801dd87c",
+        "b669b734-0edc-472b-afcc-3e2f8770e864",
+        "51807c50-7216-48d5-b1ef-827da0cfed18"
+      ],
+      "mappedKnowledge": [
+        "a2ace93c-7846-4419-a022-6676be8e5ae9",
+        "573b2ed4-9508-4cc3-a5d1-fac357808905",
+        "d44bae76-4eb1-4f27-9905-3ce01c60d460",
+        "a986aa11-4614-4b1d-aa41-ddd65728c1e2",
+        "1526b1e5-33b7-4318-bee4-a8032c6e64ac",
+        "71423408-ff20-4e6b-8268-c8ca54bff6ee",
+        "4f480044-2eda-44fa-b866-5d7c2a05dc7e",
+        "d5cbc33b-b60c-4b97-b0a2-808a28a9dede",
+        "8b05a9d3-e1ab-4ed5-b1dc-ab1167439955",
+        "82d64d73-119c-4c8a-adb0-202c07a33c51",
+        "06717f1b-dca5-4df8-a9bd-0bffc6268d90",
+        "48a59d3e-d87c-4d10-9e2f-9e1bc502784f",
+        "6bee826e-f38a-49cb-8678-0bf964e8e0c8",
+        "bf4d02f3-0f04-43b0-ac41-f118a3161778",
+        "6b900057-e180-4384-93e3-791cb94250e3"
+      ],
+      "mappedOptions": [],
+      "mappedSkills": [
+        "63711bd8-5cb0-49bd-aadf-9a76605c9f75",
+        "7b9fedec-26af-4efd-aa27-f7d39cabcd39",
+        "3c78bad3-4023-4c52-86b4-bd8bf4e8b234",
+        "fd08bf7f-2003-496a-a2eb-6a5f7cde7f94",
+        "4ed5065b-28db-4ec3-9318-8cf40e1fcaa1",
+        "e7ce691a-3185-4d52-b346-472e66835bc2",
+        "f5342f0d-288c-4184-94a7-097ecf484224",
+        "a2d6d493-c9fb-4277-88b8-2b18bc1949f3"
+      ],
+      "criteriaForMeasuringPerformance": ""
+    },
+    {
+      "dutyID": "2c303779-643b-4f28-a2eb-6fe8a0b8b445",
+      "dutyDetail": "Affix the shoe securely with appropriate nailing and clenching techniques. ",
+      "isThisACoreDuty": 1,
+      "mappedBehaviour": [
+        "1fe7e677-6332-41ad-a2b4-73f1c47b1b62",
+        "f8c2ebb6-ba5b-49fb-ab8f-f92daa84b66a",
+        "d38a80c7-b7e9-4bec-af5f-b6f2d8dd0361",
+        "84c5803c-f7e7-4c2f-b4ae-86b1801dd87c",
+        "b669b734-0edc-472b-afcc-3e2f8770e864",
+        "51807c50-7216-48d5-b1ef-827da0cfed18"
+      ],
+      "mappedKnowledge": [
+        "a2ace93c-7846-4419-a022-6676be8e5ae9",
+        "573b2ed4-9508-4cc3-a5d1-fac357808905",
+        "d44bae76-4eb1-4f27-9905-3ce01c60d460",
+        "a986aa11-4614-4b1d-aa41-ddd65728c1e2",
+        "1526b1e5-33b7-4318-bee4-a8032c6e64ac",
+        "71423408-ff20-4e6b-8268-c8ca54bff6ee",
+        "4f480044-2eda-44fa-b866-5d7c2a05dc7e",
+        "d5cbc33b-b60c-4b97-b0a2-808a28a9dede",
+        "8b05a9d3-e1ab-4ed5-b1dc-ab1167439955",
+        "82d64d73-119c-4c8a-adb0-202c07a33c51",
+        "06717f1b-dca5-4df8-a9bd-0bffc6268d90",
+        "48a59d3e-d87c-4d10-9e2f-9e1bc502784f",
+        "6bee826e-f38a-49cb-8678-0bf964e8e0c8",
+        "bf4d02f3-0f04-43b0-ac41-f118a3161778",
+        "6b900057-e180-4384-93e3-791cb94250e3"
+      ],
+      "mappedOptions": [],
+      "mappedSkills": [
+        "63711bd8-5cb0-49bd-aadf-9a76605c9f75",
+        "7b9fedec-26af-4efd-aa27-f7d39cabcd39",
+        "3c78bad3-4023-4c52-86b4-bd8bf4e8b234",
+        "fd08bf7f-2003-496a-a2eb-6a5f7cde7f94",
+        "4ed5065b-28db-4ec3-9318-8cf40e1fcaa1",
+        "e7ce691a-3185-4d52-b346-472e66835bc2",
+        "f5342f0d-288c-4184-94a7-097ecf484224",
+        "a2d6d493-c9fb-4277-88b8-2b18bc1949f3"
+      ],
+      "criteriaForMeasuringPerformance": ""
+    },
+    {
+      "dutyID": "c8f6b2db-8e43-43be-87f1-edcc8153b830",
+      "dutyDetail": "Maintain business records in accordance with legislative and regulatory requirement.",
+      "isThisACoreDuty": 1,
+      "mappedBehaviour": [
+        "d38a80c7-b7e9-4bec-af5f-b6f2d8dd0361",
+        "b669b734-0edc-472b-afcc-3e2f8770e864"
+      ],
+      "mappedKnowledge": [
+        "a986aa11-4614-4b1d-aa41-ddd65728c1e2",
+        "1526b1e5-33b7-4318-bee4-a8032c6e64ac",
+        "71423408-ff20-4e6b-8268-c8ca54bff6ee",
+        "00e03b91-1a50-4224-b22d-22f06cf5c9b2",
+        "bf4d02f3-0f04-43b0-ac41-f118a3161778",
+        "1f99217a-071b-47e8-be53-c4a216272305",
+        "f3de1a1e-c0f3-4284-9d13-88442c665c41",
+        "a6fab938-37ac-47ae-9e91-510499e33bd2",
+        "c6dc7542-651c-4d78-8406-c9c8ea63a8a7"
+      ],
+      "mappedOptions": [],
+      "mappedSkills": [
+        "569751ca-2763-42d9-a17c-899f4fc3e642",
+        "08066f04-ce86-486a-8147-9a1803fb8206"
+      ],
+      "criteriaForMeasuringPerformance": ""
+    }
+  ],
+  "options": [],
+  "regulationDetail": [
+    {
+      "name": "Training provider",
+      "webLink": "",
+      "approved": true
+    },
+    {
+      "name": "EPAO",
+      "webLink": "",
+      "approved": true
+    }
+  ],
+  "optionsUnstructuredKsbMapping": [],
+  "careerStarter": false,
+  "coronationEmblem": false,
+  "publishDate": "2027-01-04T00:00:00"
+}
