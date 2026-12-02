@@ -1,23 +1,23 @@
 {
-  "templateType": "Apprenticeship Standard",
-  "shortAssessment": false,
+  "templateType": "Occupational Standard",
+  "shortAssessment": true,
   "larsCode": 0,
   "referenceNumber": "ST1446",
   "learningAimClassCode": "",
-  "title": "Veterinary Care Assistant",
+  "title": "Veterinary care assistant",
   "status": "In development",
   "approvedForDeliveryPausedStarts": null,
   "url": "https://skillsengland.education.gov.uk/api/apprenticeshipstandards/ST1446",
   "qualificationStandardUrl": null,
   "versionNumber": "",
   "change": "",
-  "changedDate": "2024-11-06T00:00:00",
+  "changedDate": "2026-12-01T00:00:00",
   "earliestStartDate": null,
   "latestStartDate": null,
   "latestEndDate": null,
-  "overviewOfRole": "",
+  "overviewOfRole": "The purpose of this occupation is to support the health and welfare needs of animals and assist with veterinary treatments and procedures.",
   "level": 2,
-  "ePALength": 0,
+  "ePALength": 3,
   "typicalDuration": 12,
   "minimumHoursForCompliance": "",
   "maxFunding": 0,
@@ -27,60 +27,238 @@
     "veterinary care",
     "veterinary assistant",
     "animal nursing",
-    "animal care"
+    "animal care",
+    "veterinary practice"
   ],
   "jobRoles": [
-    "Animal auxiliary nurse",
-    "Animal nursing assistant (ana)",
     "Patient care assistant (pca)",
     "Veterinary care assistant",
     "Veterinary care support (vcs)"
   ],
   "entryRequirements": "",
-  "assessmentPlanUrl": "",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/apprenticeships/st1446?view=epa",
   "ssa1": "3 Agriculture, Horticulture and Animal Care",
   "ssa2": "3.3 Animal care and veterinary science",
   "version": "0.0",
   "standardInformation": "",
-  "occupationalSummary": "",
-  "knowledges": [],
-  "behaviours": [],
-  "skills": [],
+  "occupationalSummary": "&lt;p class=&quot;MsoNormal&quot; style=&quot;margin-bottom: 0; line-height: normal&quot;&gt;This occupation is found in&amp;nbsp;a veterinary practice, hospital or within welfare centres who have on-site veterinary facilities.&lt;/p&gt;\n&lt;p class=&quot;MsoNormal&quot; style=&quot;margin-bottom: 0; line-height: normal&quot;&gt;The size and type of the employer can vary from small independent to larger national practices, animal charities, and welfare organisations. Practices can be primary care or referral, and could provide species specific, or mixed species veterinary care.&amp;nbsp;&lt;/p&gt;\n&lt;p class=&quot;MsoNormal&quot; style=&quot;margin-bottom: 0; line-height: normal&quot;&gt;&lt;br&gt;The broad purpose of the occupation is&amp;nbsp;to support with the provision of&amp;nbsp;the health and welfare needs of patients and assist with veterinary treatments and procedures.&lt;/p&gt;\n&lt;p class=&quot;MsoNormal&quot; style=&quot;margin-bottom: 0; line-height: normal&quot;&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p class=&quot;MsoNormal&quot; style=&quot;margin-bottom: 0; line-height: normal&quot;&gt;Typical tasks may include assisting and supporting with patient monitoring and providing care, preparing and maintaining the veterinary environment and relevant equipment, and liaising with external stakeholders.&lt;/p&gt;\n&lt;p class=&quot;MsoNormal&quot; style=&quot;margin-bottom: 0; line-height: normal&quot;&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p class=&quot;MsoNormal&quot; style=&quot;margin-bottom: 0; line-height: normal&quot;&gt;Veterinary care assistants need a flexible approach and may have to work out of hours or assist with emergency care. Their working hours can include weekends and unsociable hours due to the 24/7 nature of veterinary care.&lt;/p&gt;\n&lt;p class=&quot;MsoNormal&quot; style=&quot;margin-bottom: 0; line-height: normal&quot;&gt;&lt;br&gt;In their daily work, an employee in this occupation interacts with&amp;nbsp;all members of the veterinary team.&amp;nbsp;This will include interaction with receptionists, practice managers and support staff.&lt;/p&gt;\n&lt;p class=&quot;MsoNormal&quot; style=&quot;margin-bottom: 0; line-height: normal&quot;&gt;They will work under the direction of registered veterinary nurses and registered veterinary surgeons to prioritise the health and welfare requirements of a variety of patients with diverse needs. &amp;nbsp;They may work with members of the public and external partners such as paraprofessionals, animal charities, rehabilitators and other veterinary practices.&lt;/p&gt;\n&lt;p class=&quot;MsoNormal&quot; style=&quot;margin-bottom: 0; line-height: normal&quot;&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p class=&quot;MsoNormal&quot; style=&quot;margin-bottom: 0; line-height: normal&quot;&gt;When undertaking their duties they will make decisions within their scope of practice and role whilst adhering to legal, ethical, and professional practice.&amp;nbsp;&lt;/p&gt;",
+  "knowledges": [
+    {
+      "knowledgeId": "c736c95c-b275-4bf6-b04a-d5c6e572cc28",
+      "detail": "The principles of biosecurity and infection control within the veterinary environment."
+    },
+    {
+      "knowledgeId": "c1037e65-865b-4f7c-8b46-93050c93af1e",
+      "detail": "Structure and function of all major body systems, including cells and tissues, body cavities, musculoskeletal, respiratory, circulatory, lymphatic, digestive, excretory, integument, nervous, endocrine and reproductive."
+    },
+    {
+      "knowledgeId": "80c75cc6-afde-4b2c-be59-1a34f96e4cf6",
+      "detail": "Species-specific care and husbandry including breed characteristics and the five domains; nutrition, environment, health, behaviour and mental health. "
+    },
+    {
+      "knowledgeId": "07ed0a80-2e4e-4cdb-8ac1-ef499bb71be9",
+      "detail": "Normal and abnormal species-specific behaviour, in relation to health, disease, pain, life stage and nursing care."
+    },
+    {
+      "knowledgeId": "c4ce0ca6-1e82-4ca5-9f0c-3afb9cd051fa",
+      "detail": "The importance of monitoring and recording health and welfare in patients, including pain management, body condition scoring, wound management and preventative health care. "
+    },
+    {
+      "knowledgeId": "abb8a2d3-c11f-4866-a48e-0da5d7379ff9",
+      "detail": "Common conditions and disorders and the application of anatomy and physiology."
+    },
+    {
+      "knowledgeId": "bc293398-7187-4a26-8d17-74a9f9b59c02",
+      "detail": "Commonly used veterinary terminology and abbreviations."
+    },
+    {
+      "knowledgeId": "11930ff2-324b-4700-9640-bd7b95934b77",
+      "detail": "Admission and discharge processes."
+    },
+    {
+      "knowledgeId": "e3aaf0e4-f62d-4c45-8438-29f2bc46cbe9",
+      "detail": "Species-specific care of patients undergoing surgery, examinations, procedures and treatments, including support of routine sedation and anaesthesia, recovery protocols and handovers."
+    },
+    {
+      "knowledgeId": "66fc5af5-db2b-4da2-b4e3-28fbb334cabd",
+      "detail": "Species specific moving and handling techniques relevant to the situation to promote a stress-free experience."
+    },
+    {
+      "knowledgeId": "fcca86d0-e3ad-42ec-a032-f29467cfdfa9",
+      "detail": "The organisation’s policies and procedures for record keeping in line with relevant legislation."
+    },
+    {
+      "knowledgeId": "bfb014ea-80e8-440f-bf11-b12282b24c0f",
+      "detail": "Legal requirements for the provision of animal first aid emergency treatment."
+    },
+    {
+      "knowledgeId": "163c3fd7-9bbe-4750-b35d-78d5f1d750bd",
+      "detail": "The triage process for commonly occurring first aid emergencies."
+    },
+    {
+      "knowledgeId": "632f673c-4350-45ed-99f3-6d887e1ec9e3",
+      "detail": "Current legislation, standard operating procedures, and workplace policies to maintain health and safety, promote own well-being, animal welfare, ethical practice and environmental protection.  "
+    },
+    {
+      "knowledgeId": "77a5a031-2114-470b-83dd-753e6d46d4db",
+      "detail": "Awareness of sustainable approaches within the workplace and how individuals can contribute."
+    },
+    {
+      "knowledgeId": "d7d6d308-f4f0-43be-962d-ed320d8638e2",
+      "detail": "The scope of professional and personal limitations, roles and responsibilities within the multidisciplinary team and how to escalate concerns."
+    },
+    {
+      "knowledgeId": "4aa23bf6-f3ab-412e-b0b4-9b0e57ca3ffb",
+      "detail": "Communication styles, methods and modalities within the team and how to contribute to multidisciplinary team working."
+    },
+    {
+      "knowledgeId": "af28fe6b-97b3-4fc6-bbe7-c3368ee003eb",
+      "detail": "Communication methods and styles for dealing with animal guardians and clients in a variety of situations, and when to refer to senior members of the team."
+    },
+    {
+      "knowledgeId": "4255c1e3-73c0-4555-9db2-639f43b7de7c",
+      "detail": "Awareness of current veterinary medicines legislation and working within the dispensary area."
+    },
+    {
+      "knowledgeId": "d662aa49-8bb7-4f8c-a3c5-d8190972ac21",
+      "detail": "Processes for end-of-life care."
+    },
+    {
+      "knowledgeId": "4724c138-3488-404c-b96b-21762fcdb5fc",
+      "detail": "Processes for preparing, cleaning, disinfecting, sterilising, setting up, maintaining and storing veterinary practice equipment and consumables."
+    },
+    {
+      "knowledgeId": "43478752-ffb3-4726-85a1-7f8277d8cd08",
+      "detail": "Basic diagnostic equipment including laboratory and imaging."
+    }
+  ],
+  "behaviours": [
+    {
+      "behaviourId": "07ff9295-7e6d-494e-8c18-f30597303e4c",
+      "detail": "Animal welfare-focused, showing respect and empathy for animals in their care."
+    },
+    {
+      "behaviourId": "6cb57a8d-4e19-4fe6-a09e-c84de909a3c1",
+      "detail": "Takes ownership of work and has a willingness to learn."
+    },
+    {
+      "behaviourId": "7122367a-1eac-4a06-b1ee-10a5090594de",
+      "detail": "Foster safe working practices to ensure safety of self and others."
+    },
+    {
+      "behaviourId": "a96bed64-42a7-4dc0-8036-b9bfb3bcbbe2",
+      "detail": "Has a strong work ethic and conducts themselves in a professional and ethical manner."
+    },
+    {
+      "behaviourId": "9ba36ae1-7dd6-4857-84c5-3dd64726fb1b",
+      "detail": "Works co-operatively and collaboratively, embracing equity, diversity, civility and inclusion."
+    }
+  ],
+  "skills": [
+    {
+      "skillId": "89284466-9324-46ec-a139-6644598d4a6e",
+      "detail": "Maintain and apply biosecurity measures within the veterinary environment."
+    },
+    {
+      "skillId": "7de3fd25-35a5-49ba-8ebe-3c566a12c4e5",
+      "detail": "Assist with species-specific husbandry requirements. "
+    },
+    {
+      "skillId": "ab4aba8d-f527-4f28-ac33-5e9cb8cb5e7e",
+      "detail": "Assess, record and report normal and abnormal species-specific behaviour, health and welfare."
+    },
+    {
+      "skillId": "81c0b86f-8ffd-4cb6-ad15-c0ce23f2b70d",
+      "detail": "Assist with the admission or discharge of patients."
+    },
+    {
+      "skillId": "800e002e-6c37-48ba-9a8f-684d7f463a03",
+      "detail": "Assist with the care of patients pre, peri and post operatively."
+    },
+    {
+      "skillId": "a1eb342b-212a-4374-8d70-cc645f6e0bc2",
+      "detail": "Assist with the care of patients undergoing examinations, procedures or treatments."
+    },
+    {
+      "skillId": "cd896fce-6435-4b9b-b0ef-cf3bfd3d7eba",
+      "detail": "Handle and move patients according to their species and situation."
+    },
+    {
+      "skillId": "a607707d-7b02-4991-be6f-7a4530ad6bd7",
+      "detail": "Assist with the maintenance of records in accordance with the organisation’s policy and relevant legislation."
+    },
+    {
+      "skillId": "02751bab-b206-4357-a91c-8163a3ad1505",
+      "detail": "Work in a way that, promotes animal welfare, protects the environment and maintains health and safety.  "
+    },
+    {
+      "skillId": "32db28cc-af72-44ef-9e84-705173d9157b",
+      "detail": "Promote sustainable practices in the workplace."
+    },
+    {
+      "skillId": "d418c62a-e352-40d3-a9fd-1676bb6f7773",
+      "detail": "Work within professional and personal limitations and scope of the veterinary care assistant role."
+    },
+    {
+      "skillId": "c49fc94d-071e-4af7-85a7-582d4188237a",
+      "detail": "Collaborate and work within the veterinary team."
+    },
+    {
+      "skillId": "f152c1be-d3e6-4408-ac88-11f9285c9cdb",
+      "detail": "Apply different communication styles and methods when working within a multidisciplinary team."
+    },
+    {
+      "skillId": "607d2127-3267-4e8a-8a46-404f7e37e867",
+      "detail": "Apply different communication styles and methods when dealing with animal guardians and clients in a variety of situations."
+    },
+    {
+      "skillId": "628dcb1a-fce1-46ae-9294-322af9c3f20f",
+      "detail": "Assist within the dispensary area in line with current legislation."
+    },
+    {
+      "skillId": "657007b7-719e-46eb-bf1f-d9b2abea56f5",
+      "detail": "Prepare, clean, disinfect, sterilise, set up, maintain and store veterinary practice equipment and consumables. "
+    }
+  ],
   "optionsUnstructuredTemplate": [],
   "proposalApproved": "",
   "standardApproved": "",
-  "standardPublished": "false",
+  "standardPublished": "true",
   "epaApprovalDate": "",
-  "epaPublished": "false",
+  "epaPublished": "true",
   "fundingApprovalDate": "",
-  "eQAProvider": null,
+  "eQAProvider": {
+    "providerName": "Ofqual is the intended EQA provider",
+    "contactName": "",
+    "contactAddress": "Ofqual <br>Earlsdon Park, 53-55 Butts Road, Coventry, CV1 3BH",
+    "contactEmail": "",
+    "webLink": "https://contact.ofqual.gov.uk/"
+  },
   "approvedForDelivery": "",
   "integratedApprenticeship": null,
-  "integration": null,
+  "integration": "None",
   "integratedDegree": "",
   "tbReference": "TB0892",
   "tbMainContact": "skills.england@dwp.gov.uk",
-  "involvedEmployers": "",
-  "otherInvolvedStakeholders": "",
+  "involvedEmployers": "Abbeydale Vetlink Veterinary Training Limited, Bottle Green Training Ltd, Broomfield Hall, Derby College Group, City and Guilds, CVS Ltd, Dogs Trust, Federation of Independent veterinary practices, Greens Vocational Education Consultancy, Guide Dogs for the Blind, Haddon Training, IVC Evidensia, Lantra, Linnaeus, Lite Limited, Lynwood School of Veterinary Nursing, PDSA, Plumpton College, Redwings Horse Sanctuary, RSPCA, Solihull College, South Staffordshire College, The College of Animal Welfare, Vet Partners, Vet Skill Limited",
+  "otherInvolvedStakeholders": "Vet Skill, Solihull College and University Centre, Derby College, South Staffordshire College, Bottle Green Training, Abbeydale Vetlink Veterinary Training Limited, CVTC, Lynwood,  College of Animal Welfare (CAW), Haddon Training, Green's Vocational Education Consultancy, FIVP, Lantra, Lite.\n",
   "regulated": false,
   "regulatedBody": "",
   "coreAndOptions": false,
   "typicalJobTitles": [
-    "Animal auxiliary nurse",
-    "Animal nursing assistant (ana)",
     "Patient care assistant (pca)",
     "Veterinary care assistant",
     "Veterinary care support (vcs)"
   ],
   "greenJobTitles": [],
-  "englishAndMathsQualifications": "",
+  "englishAndMathsQualifications": "&lt;p&gt;English and maths qualifications must be completed in line with the &lt;a rel=&quot;noopener&quot; href=&quot;https://www.gov.uk/guidance/apprenticeship-funding-rules&quot; target=&quot;_blank&quot;&gt;apprenticeship funding rules&lt;/a&gt;.&lt;/p&gt;",
   "reviewDetails": "this apprenticeship will be reviewed in accordance with our change request policy.",
   "pathway": "Animal Care and Management",
   "cluster": "Animal care and welfare assistant",
   "clusterId": "148",
   "clusterDescription": "Routine and detailed care, handling and training of animals",
-  "createdDate": "2024-10-15T07:55:32 +00:00",
-  "lastUpdated": "2024-11-06T00:00:00 +00:00",
+  "createdDate": "2026-12-01T16:40:14 +00:00",
+  "lastUpdated": "2026-12-01T00:00:00 +00:00",
   "occupationalStandardApprovalDate": null,
   "banners": "",
   "occupationCode": "OCC1446",
@@ -91,60 +269,106 @@
   "duties": [
     {
       "dutyID": "118e827e-aafd-4d78-838c-6200744a7090",
-      "dutyDetail": "Assist in the provision of veterinary care to patients under the direction of registered veterinary professionals.",
+      "dutyDetail": "Maintain biosecurity throughout the veterinary environment.",
       "isThisACoreDuty": 1,
       "mappedBehaviour": [],
-      "mappedKnowledge": [],
+      "mappedKnowledge": [
+        "c736c95c-b275-4bf6-b04a-d5c6e572cc28"
+      ],
       "mappedOptions": [],
-      "mappedSkills": [],
+      "mappedSkills": [
+        "89284466-9324-46ec-a139-6644598d4a6e"
+      ],
       "criteriaForMeasuringPerformance": ""
     },
     {
       "dutyID": "14fd497a-3d55-4ca3-996e-9d7d8abd3aa9",
-      "dutyDetail": "Support with the care of patients pre, peri and post-surgery, including examinations, procedures and treatments.",
+      "dutyDetail": "Apply the basic principles of veterinary anatomy and physiology.  ",
       "isThisACoreDuty": 1,
       "mappedBehaviour": [],
-      "mappedKnowledge": [],
+      "mappedKnowledge": [
+        "c1037e65-865b-4f7c-8b46-93050c93af1e"
+      ],
       "mappedOptions": [],
       "mappedSkills": [],
+      "criteriaForMeasuringPerformance": ""
+    },
+    {
+      "dutyID": "8e395e60-c90c-47b8-a78a-5e219c714157",
+      "dutyDetail": "Assist in the provision of general medical care to patients under the direction of registered veterinary professionals.",
+      "isThisACoreDuty": 1,
+      "mappedBehaviour": [
+        "07ff9295-7e6d-494e-8c18-f30597303e4c",
+        "a96bed64-42a7-4dc0-8036-b9bfb3bcbbe2"
+      ],
+      "mappedKnowledge": [
+        "80c75cc6-afde-4b2c-be59-1a34f96e4cf6",
+        "07ed0a80-2e4e-4cdb-8ac1-ef499bb71be9",
+        "c4ce0ca6-1e82-4ca5-9f0c-3afb9cd051fa",
+        "abb8a2d3-c11f-4866-a48e-0da5d7379ff9",
+        "bc293398-7187-4a26-8d17-74a9f9b59c02"
+      ],
+      "mappedOptions": [],
+      "mappedSkills": [
+        "7de3fd25-35a5-49ba-8ebe-3c566a12c4e5",
+        "ab4aba8d-f527-4f28-ac33-5e9cb8cb5e7e"
+      ],
       "criteriaForMeasuringPerformance": ""
     },
     {
       "dutyID": "48d555ef-49ac-4e61-ae5e-5ee0d347f0cd",
-      "dutyDetail": "Support with patient centric handling, movement, and restraint throughout veterinary care activities.",
+      "dutyDetail": "Support with the care of patients pre, peri and post-surgery, including examinations, procedures and treatments.",
       "isThisACoreDuty": 1,
       "mappedBehaviour": [],
-      "mappedKnowledge": [],
+      "mappedKnowledge": [
+        "11930ff2-324b-4700-9640-bd7b95934b77",
+        "e3aaf0e4-f62d-4c45-8438-29f2bc46cbe9"
+      ],
       "mappedOptions": [],
-      "mappedSkills": [],
+      "mappedSkills": [
+        "81c0b86f-8ffd-4cb6-ad15-c0ce23f2b70d",
+        "800e002e-6c37-48ba-9a8f-684d7f463a03",
+        "a1eb342b-212a-4374-8d70-cc645f6e0bc2"
+      ],
       "criteriaForMeasuringPerformance": ""
     },
     {
       "dutyID": "ef79039d-bf68-47e3-86af-b9ded6663417",
-      "dutyDetail": "Maintain patient records as per data protection requirements and veterinary practice policy. ",
+      "dutyDetail": "Support with patient-centric handling and movement throughout veterinary care activities.",
       "isThisACoreDuty": 1,
       "mappedBehaviour": [],
-      "mappedKnowledge": [],
+      "mappedKnowledge": [
+        "66fc5af5-db2b-4da2-b4e3-28fbb334cabd"
+      ],
       "mappedOptions": [],
-      "mappedSkills": [],
+      "mappedSkills": [
+        "cd896fce-6435-4b9b-b0ef-cf3bfd3d7eba"
+      ],
       "criteriaForMeasuringPerformance": ""
     },
     {
       "dutyID": "1539cd04-c260-47c5-b282-ef1b3a7bc47c",
-      "dutyDetail": "Maintain biosecurity throughout the veterinary environment.",
+      "dutyDetail": "Maintain patient records as per data protection requirements and veterinary practice policy. ",
       "isThisACoreDuty": 1,
       "mappedBehaviour": [],
-      "mappedKnowledge": [],
+      "mappedKnowledge": [
+        "fcca86d0-e3ad-42ec-a032-f29467cfdfa9"
+      ],
       "mappedOptions": [],
-      "mappedSkills": [],
+      "mappedSkills": [
+        "a607707d-7b02-4991-be6f-7a4530ad6bd7"
+      ],
       "criteriaForMeasuringPerformance": ""
     },
     {
       "dutyID": "ffb32ba4-b314-43d6-9008-fdf084eb59e6",
-      "dutyDetail": "Assist with emergency veterinary care of patients. ",
+      "dutyDetail": "Follow emergency veterinary care procedure for patients. ",
       "isThisACoreDuty": 1,
       "mappedBehaviour": [],
-      "mappedKnowledge": [],
+      "mappedKnowledge": [
+        "bfb014ea-80e8-440f-bf11-b12282b24c0f",
+        "163c3fd7-9bbe-4750-b35d-78d5f1d750bd"
+      ],
       "mappedOptions": [],
       "mappedSkills": [],
       "criteriaForMeasuringPerformance": ""
@@ -153,50 +377,78 @@
       "dutyID": "d13bd485-adfa-4cbc-8545-4f23bda9b525",
       "dutyDetail": "Follow current legislation, standard operating procedures, and workplace policies relevant to veterinary practice.  ",
       "isThisACoreDuty": 1,
-      "mappedBehaviour": [],
-      "mappedKnowledge": [],
+      "mappedBehaviour": [
+        "7122367a-1eac-4a06-b1ee-10a5090594de",
+        "9ba36ae1-7dd6-4857-84c5-3dd64726fb1b"
+      ],
+      "mappedKnowledge": [
+        "632f673c-4350-45ed-99f3-6d887e1ec9e3"
+      ],
       "mappedOptions": [],
-      "mappedSkills": [],
+      "mappedSkills": [
+        "02751bab-b206-4357-a91c-8163a3ad1505"
+      ],
       "criteriaForMeasuringPerformance": ""
     },
     {
       "dutyID": "efc216ba-77f0-4695-b99e-af018b2509ff",
-      "dutyDetail": "Adopt sustainable practices to contribute to lowering the carbon footprint of the veterinary practice. ",
+      "dutyDetail": "Adopt sustainable practices.",
       "isThisACoreDuty": 1,
       "mappedBehaviour": [],
-      "mappedKnowledge": [],
+      "mappedKnowledge": [
+        "77a5a031-2114-470b-83dd-753e6d46d4db"
+      ],
       "mappedOptions": [],
-      "mappedSkills": [],
+      "mappedSkills": [
+        "32db28cc-af72-44ef-9e84-705173d9157b"
+      ],
       "criteriaForMeasuringPerformance": ""
     },
     {
       "dutyID": "723ec43f-a4b5-4ca4-80ee-69d6e2dc7979",
-      "dutyDetail": "Work independently within scope of practice and adopt an inclusive multidisciplinary veterinary team approach. ",
+      "dutyDetail": "Work independently and in a multidisciplinary team within scope of practice.",
       "isThisACoreDuty": 1,
-      "mappedBehaviour": [],
-      "mappedKnowledge": [],
+      "mappedBehaviour": [
+        "6cb57a8d-4e19-4fe6-a09e-c84de909a3c1"
+      ],
+      "mappedKnowledge": [
+        "d7d6d308-f4f0-43be-962d-ed320d8638e2"
+      ],
       "mappedOptions": [],
-      "mappedSkills": [],
+      "mappedSkills": [
+        "d418c62a-e352-40d3-a9fd-1676bb6f7773"
+      ],
       "criteriaForMeasuringPerformance": ""
     },
     {
       "dutyID": "ffbe0f64-fad3-4ab0-8a52-c7f1563966e0",
-      "dutyDetail": "Communicate appropriately with animal care givers or clients.",
+      "dutyDetail": "Communicate appropriately with animal guardian, clients and the multidisciplinary team.",
       "isThisACoreDuty": 1,
       "mappedBehaviour": [],
-      "mappedKnowledge": [],
+      "mappedKnowledge": [
+        "4aa23bf6-f3ab-412e-b0b4-9b0e57ca3ffb",
+        "af28fe6b-97b3-4fc6-bbe7-c3368ee003eb"
+      ],
       "mappedOptions": [],
-      "mappedSkills": [],
+      "mappedSkills": [
+        "c49fc94d-071e-4af7-85a7-582d4188237a",
+        "f152c1be-d3e6-4408-ac88-11f9285c9cdb",
+        "607d2127-3267-4e8a-8a46-404f7e37e867"
+      ],
       "criteriaForMeasuringPerformance": ""
     },
     {
       "dutyID": "77afb1df-3ca8-48ed-b327-6f5da8e847d4",
-      "dutyDetail": "Support with the management of veterinary medicinal products in line with current legal practice and scope.",
+      "dutyDetail": "Support with the management of veterinary medicinal products in line with current legislation.",
       "isThisACoreDuty": 1,
       "mappedBehaviour": [],
-      "mappedKnowledge": [],
+      "mappedKnowledge": [
+        "4255c1e3-73c0-4555-9db2-639f43b7de7c"
+      ],
       "mappedOptions": [],
-      "mappedSkills": [],
+      "mappedSkills": [
+        "628dcb1a-fce1-46ae-9294-322af9c3f20f"
+      ],
       "criteriaForMeasuringPerformance": ""
     },
     {
@@ -204,27 +456,35 @@
       "dutyDetail": "Support with end-of-life care processes. ",
       "isThisACoreDuty": 1,
       "mappedBehaviour": [],
-      "mappedKnowledge": [],
+      "mappedKnowledge": [
+        "d662aa49-8bb7-4f8c-a3c5-d8190972ac21"
+      ],
       "mappedOptions": [],
       "mappedSkills": [],
       "criteriaForMeasuringPerformance": ""
     },
     {
       "dutyID": "b895fc96-ec94-4e70-a79a-cb324acb2daf",
-      "dutyDetail": "Apply the principles of veterinary anatomy and physiology.  ",
+      "dutyDetail": "Prepare, maintain and store veterinary practice equipment and consumables. ",
       "isThisACoreDuty": 1,
       "mappedBehaviour": [],
-      "mappedKnowledge": [],
+      "mappedKnowledge": [
+        "4724c138-3488-404c-b96b-21762fcdb5fc"
+      ],
       "mappedOptions": [],
-      "mappedSkills": [],
+      "mappedSkills": [
+        "657007b7-719e-46eb-bf1f-d9b2abea56f5"
+      ],
       "criteriaForMeasuringPerformance": ""
     },
     {
       "dutyID": "bc802b42-d4d8-4089-b9af-db63308b46c5",
-      "dutyDetail": "Prepare, maintain and store veterinary practice equipment and consumables. ",
+      "dutyDetail": "Prepare, maintain and support with the use of common diagnostic equipment.",
       "isThisACoreDuty": 1,
       "mappedBehaviour": [],
-      "mappedKnowledge": [],
+      "mappedKnowledge": [
+        "43478752-ffb3-4726-85a1-7f8277d8cd08"
+      ],
       "mappedOptions": [],
       "mappedSkills": [],
       "criteriaForMeasuringPerformance": ""
@@ -235,5 +495,5 @@
   "optionsUnstructuredKsbMapping": [],
   "careerStarter": false,
   "coronationEmblem": false,
-  "publishDate": "2024-11-06T00:00:00"
+  "publishDate": "2026-12-01T00:00:00"
 }
