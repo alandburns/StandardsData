@@ -1,0 +1,673 @@
+{
+  "templateType": "Occupational Standard",
+  "shortAssessment": true,
+  "larsCode": 332,
+  "referenceNumber": "ST0397",
+  "learningAimClassCode": "",
+  "title": "Animal care and welfare assistant",
+  "status": "In development",
+  "approvedForDeliveryPausedStarts": null,
+  "url": "https://skillsengland.education.gov.uk/api/apprenticeshipstandards/ST0397",
+  "qualificationStandardUrl": null,
+  "versionNumber": "",
+  "change": "Occupational standard and assessment plan revised.",
+  "changedDate": "2026-12-01T00:00:00",
+  "earliestStartDate": null,
+  "latestStartDate": null,
+  "latestEndDate": null,
+  "overviewOfRole": "An Animal Care and Welfare Assistant ensures animals' health and well-being, provides care and supports animal welfare professionals.",
+  "level": 2,
+  "ePALength": 3,
+  "typicalDuration": 12,
+  "minimumHoursForCompliance": "300",
+  "maxFunding": 0,
+  "maxFundingAdditionalInformation": "",
+  "route": "Agriculture, environmental and animal care",
+  "keywords": [
+    "Animal care and welfare assistant",
+    "animals",
+    "animal care",
+    "animal handling",
+    "animal interaction",
+    "Dog handler",
+    "animal welfare"
+  ],
+  "jobRoles": [
+    "Animal day care assistant",
+    "Animal handler",
+    "Animal health officer",
+    "Animal technician",
+    "Animal welfare assistant",
+    "Equine centre team member",
+    "Farm park assistant",
+    "Kennel/cattery assistant",
+    "Pet retail assistant",
+    "Reptile care and sales assistant",
+    "Search and rescue dog handler",
+    "Security dog handler",
+    "Services dog handler",
+    "Stablehand",
+    "Wildlife rehabilitation assistant"
+  ],
+  "entryRequirements": "",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0397-in-revision?view=epa",
+  "ssa1": "3 Agriculture, Horticulture and Animal Care",
+  "ssa2": "3.3 Animal care and veterinary science",
+  "version": "2.0",
+  "standardInformation": "&lt;p&gt;&lt;strong&gt;Occupation:&lt;/strong&gt; Animal care and welfare assistant&lt;/p&gt;\n&lt;h3&gt;&lt;strong&gt;Occupational profile: &lt;/strong&gt;&lt;/h3&gt;\n&lt;p&gt;Animal Care and Welfare Assistants look after the routine day to day husbandry and care of domestic and/or wild animals under guidance in a variety of different settings.&amp;nbsp; The work is carried out individually or as part of a team in places such as kennels and catteries, laboratories, animal welfare centres, farm parks, rehabilitation centres, retail outlets and in the transportation of animals. &amp;nbsp;Animal Care and Welfare Assistants must have a strong work ethic and be prepared to work irregular hours in all weather conditions. They must maintain safe working practices and taking responsibility for themselves, animals and others.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;Typical job roles include: kennel/cattery assistant; animal technician, animal welfare assistant; animal day care assistant; animal collection officer; wildlife rehabilitation assistant; zoo keeper assistant, pet retail assistant, animal handler, veterinary care assistant, farm park assistant.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Individuals will need to achieve the core skills and knowledge, behaviours and one option from the following list: &lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Options: &lt;/strong&gt;Animal Interaction and Handling, Rehoming; Movement and Transportation; Operational/Reception Duties; Breeding; Working Dog Handler; Wildlife Rehabilitation, Veterinary Care Support.&lt;/p&gt;\n&lt;h3&gt;&lt;strong&gt;Knowledge (Core)&lt;/strong&gt;&lt;/h3&gt;\n&lt;p&gt;An Animal Care and Welfare Assistant will require a comprehensive understanding of:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;UK and EU Animal related legislation&lt;/li&gt;\n&lt;li&gt;current legislation, policies, procedures, guidelines, Codes of Practice and ethics relevant to the workplace and the health and welfare of animals&lt;/li&gt;\n&lt;li&gt;the species/breeds specific to your role and common characteristics&lt;/li&gt;\n&lt;li&gt;signs that indicate potential problems with animals’ health and welfare and the actions that should be taken&lt;/li&gt;\n&lt;li&gt;the types of basic medication, routes of administering medication, safe handling and disposal of medication&lt;/li&gt;\n&lt;li&gt;animal first aid, urgent, ongoing and preventive care&lt;/li&gt;\n&lt;li&gt;accommodation and environment requirements that are suitable and safe for animals&lt;/li&gt;\n&lt;li&gt;the use of different cleaning materials and equipment&lt;/li&gt;\n&lt;li&gt;feeding, watering and basic nutrition and characteristics of foodstuffs&lt;/li&gt;\n&lt;li&gt;how to safely approach/handle/restrain/move animals&lt;/li&gt;\n&lt;li&gt;the behaviours of the animal, applicable to the species and how it impacts its care and welfare such as stress/distress/pain/fear/frustration&lt;/li&gt;\n&lt;li&gt;how the animal you are working with learns and the basic principles of re-enforcement techniques&lt;/li&gt;\n&lt;li&gt;how an animal’s natural behaviour impacts its diet and feeding patterns&lt;/li&gt;\n&lt;li&gt;the different methods required to meet the animals’ need for enrichment/exercise opportunities, appropriate to species and individual animal&lt;/li&gt;\n&lt;li&gt;different skin and coat care requirements of animals in their care&lt;/li&gt;\n&lt;li&gt;basic anatomy and physiology&lt;/li&gt;\n&lt;li&gt;basic reproduction and obstetrics and reproductive behaviour, including neutering&lt;/li&gt;\n&lt;li&gt;Data Protection and records in line with legislation, codes of practice and workplace requirements&lt;/li&gt;\n&lt;li&gt;the importance of the human and animal bond&lt;/li&gt;\n&lt;li&gt;the changing needs of animals’ dependent on their life stage&lt;/li&gt;\n&lt;li&gt;basic awareness of capture techniques&lt;/li&gt;\n&lt;li&gt;hygiene, bio security procedures and infection controls when working with animals including quarantine, zoonoses, anthroponosis, isolation protocols&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h3&gt;&lt;strong&gt;Skills (Core)&lt;/strong&gt;&lt;/h3&gt;\n&lt;p&gt;An Animal Care and Welfare Assistant will be able to:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;comply with UK and EU Animal related legislation&lt;/li&gt;\n&lt;li&gt;work effectively in a safe and healthy working environment following current / relevant health and safety legislation and work place policies&lt;/li&gt;\n&lt;li&gt;identify and report potential hazards and breaches of security within animal accommodation/enclosures&lt;/li&gt;\n&lt;li&gt;clean and maintain animal accommodation/enclosures/environment and equipment and provide appropriate resources including species specific enrichment (e.g. hiding, perches and areas to dig)&lt;/li&gt;\n&lt;li&gt;maintain hygiene, bio security procedures and infection controls when working with animals including quarantine and isolation&lt;/li&gt;\n&lt;li&gt;dispose of waste in a safe and appropriate manner in line with legislative and workplace requirements&lt;/li&gt;\n&lt;li&gt;store, use and administer medication in line with legislative and veterinary instructions as appropriate&lt;/li&gt;\n&lt;li&gt;monitor, record and report the health and welfare of animals in line with animal welfare legislation and workplace policies&lt;/li&gt;\n&lt;li&gt;observe and be aware of the behaviour of animals and take appropriate actions&lt;/li&gt;\n&lt;li&gt;approach/handle/restrain/move/recapture animals as part of routine husbandry appropriate for the species and individual&lt;/li&gt;\n&lt;li&gt;exercise/socialise animals and provide appropriate enrichment relevant to their specific needs&lt;/li&gt;\n&lt;li&gt;provide appropriate care, for example coat, skin, scales, plumage and feet to ensure good health and appearance&lt;/li&gt;\n&lt;li&gt;provide food and water to animals and monitor the intake&lt;/li&gt;\n&lt;li&gt;store and care for foodstuffs&lt;/li&gt;\n&lt;li&gt;identify and describe animals using appropriate methods to the species involved (e.g. scanning for microchips)&lt;/li&gt;\n&lt;li&gt;maintain, update and reference correct records in accordance with current legislation&lt;/li&gt;\n&lt;li&gt;deliver customer experience (internal and external), where applicable, in line with workplace policies and procedures&lt;/li&gt;\n&lt;li&gt;respond to animal first aid, urgent, ongoing and preventive care requirements as appropriate&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h3&gt;&lt;strong&gt;Options&lt;/strong&gt;&lt;/h3&gt;\n&lt;table border=&quot;0&quot;&gt;\n&lt;tbody&gt;\n&lt;tr&gt;\n&lt;th&gt;&lt;strong&gt;Options&lt;/strong&gt;&lt;/th&gt;\n&lt;th&gt;&lt;strong&gt;Skills. &lt;/strong&gt;Will be able to:&lt;/th&gt;\n&lt;th&gt;&lt;strong&gt;Knowledge. &amp;nbsp;&lt;/strong&gt;Will require a comprehensive understanding of:&lt;/th&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;\n&lt;p&gt;&lt;strong&gt;Animal Interaction &amp;amp; Handling&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Typical job roles include:&lt;/p&gt;\n&lt;p&gt;Animal Technician&lt;/p&gt;\n&lt;p&gt;Animal Welfare Assistant&lt;/p&gt;\n&lt;p&gt;Animal Day Care Assistant&lt;/p&gt;\nFarm Park Assistant&lt;/td&gt;\n&lt;td&gt;\n&lt;ul&gt;\n&lt;li&gt;Beyond routine animal husbandry as listed in the core i.e. for animals with specific needs, unknown or unpredictable behaviour: i.e. animals recovering from routine operations such as neutering, or who may be obese, pregnant or fearful. Behaviour such as barking or pulling on the lead or who react unpredictably when meeting other animals.&lt;/li&gt;\n&lt;li&gt;follow a prepared interaction/handling plan to prepare the animal and resources required i.e. muzzle, collar leads, harnesses, head collars, crush cage, grasper, snake hook, hoods&lt;/li&gt;\n&lt;li&gt;undertake interaction/handling activities and use methods such as desensitisation and socialisation in accordance with the interaction/handling plan&lt;/li&gt;\n&lt;li&gt;handle the animal throughout the interaction/handling to promote the animal’s health, normal behaviour and physical and emotional welfare&lt;/li&gt;\n&lt;li&gt;monitor, report and record the response and welfare of the animal throughout interaction/handling activities&lt;/li&gt;\n&lt;li&gt;apply techniques which take into account the animal’s welfare and emotional wellbeing, such as positive reinforcement to interact/handle the animal&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;ul&gt;\n&lt;li&gt;the preparation of animals for interaction/handling, depending on the animal, the environment and the interaction/handling activities to be undertaken&lt;/li&gt;\n&lt;li&gt;signs which indicate mental and physical condition of the animal in response to handling/interactions&lt;/li&gt;\n&lt;li&gt;the importance of accurately assessing animal behaviour and welfare before, during and after interactions/handling activities&lt;/li&gt;\n&lt;li&gt;the importance of positive reinforcement to the animal and how to provide it&lt;/li&gt;\n&lt;li&gt;the monitoring, reporting and recording processes relating to animal responses and animal welfare during interaction and handling&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;\n&lt;p&gt;&lt;strong&gt;Rehoming &lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Typical job roles include:&lt;/p&gt;\n&lt;p&gt;Animal Welfare Assistant&lt;/p&gt;\nZoo Keeper Assistant&lt;/td&gt;\n&lt;td&gt;\n&lt;ul&gt;\n&lt;li&gt;contribute to the assessment of an animal’s readiness for rehoming&lt;/li&gt;\n&lt;li&gt;provide advice to customers/clients on the suitability of animals according to their circumstances and experience in line with the workplace policies and procedures&lt;/li&gt;\n&lt;li&gt;support customers/clients during the rehoming/intake process and provide direction to further sources of information and guidance following rehoming of an animal&lt;/li&gt;\n&lt;li&gt;contribute to the assessment of the animal during the intake process&lt;/li&gt;\n&lt;li&gt;contribute to the matching process&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;ul&gt;\n&lt;li&gt;the needs of an animal and factors to be assessed in relation to an animal’s readiness for rehoming&lt;/li&gt;\n&lt;li&gt;the facilities, care and attention required by different animals and how to explain these to customers/clients in relation to their circumstances and experience&lt;/li&gt;\n&lt;li&gt;the support appropriate and available to customers/clients during the rehoming/intake process and the sources of information and specialist advice following rehoming/intake of an animal&lt;/li&gt;\n&lt;li&gt;the animal intake processes in line with workplace policies and procedures&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;\n&lt;p&gt;&lt;strong&gt;Movement and Transportation&amp;nbsp; &lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Typical job roles include:&lt;/p&gt;\n&lt;p&gt;Animal Collection Officer&lt;/p&gt;\n&lt;p&gt;Animal Technician&lt;/p&gt;\nWildlife Rehabilitation Assistant&lt;/td&gt;\n&lt;td&gt;\n&lt;ul&gt;\n&lt;li&gt;prepare means of transport appropriate for animals, ensuring serviceability and cleanliness&lt;/li&gt;\n&lt;li&gt;prepare animals for movement and/or transportation taking into consideration their welfare potentially dealing with sick or injured animals&lt;/li&gt;\n&lt;li&gt;use of appropriate equipment and methods to move and transport animals ensuring their safety and security&lt;/li&gt;\n&lt;li&gt;monitor the physical and emotional health and welfare of animals during and after movement and transportation&lt;/li&gt;\n&lt;li&gt;identify route and contingency plans&lt;/li&gt;\n&lt;li&gt;identify if an animal required veterinary care and take appropriate action&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;ul&gt;\n&lt;li&gt;the legal requirements relating to the movement and transportation of animals&lt;/li&gt;\n&lt;li&gt;the different animals’ requirements, for example life stage, internal and external environmental factors, climate control and noise&lt;/li&gt;\n&lt;li&gt;the preparation required for the movement and/or transportation of animals&lt;/li&gt;\n&lt;li&gt;the appropriate equipment and methods to move and transport animals for example barriers, caging and restraint&lt;/li&gt;\n&lt;li&gt;the monitoring of physical and emotional health and welfare of animals during and after movement and transportation&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;\n&lt;p&gt;&lt;strong&gt;Operational/ Reception Duties&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Typical job roles include:&lt;/p&gt;\n&lt;p&gt;Animal Welfare Assistant&lt;/p&gt;\n&lt;p&gt;Kennel/Cattery Assistant&lt;/p&gt;\n&lt;p&gt;Pet Retail Assistant&lt;/p&gt;\nAnimal Day Care Assistant&lt;/td&gt;\n&lt;td&gt;\n&lt;ul&gt;\n&lt;li&gt;present a safe, friendly and welcoming reception for internal and external customers/clients/animals as appropriate&lt;/li&gt;\n&lt;li&gt;provide information, advice, support and guidance on a range of topics such as animal care and welfare to customers/clients and seek advice when necessary&lt;/li&gt;\n&lt;li&gt;use appropriate methods of technology for internal and external communication such as telephone, walkie talkies, email and scanning documents&lt;/li&gt;\n&lt;li&gt;prepare, receive and store deliveries of goods including animal related products such as food stuffs and sundry items&lt;/li&gt;\n&lt;li&gt;prepare and display stock for sale, including stock rotation&lt;/li&gt;\n&lt;li&gt;take payment for goods, services and charitable donations&lt;/li&gt;\n&lt;li&gt;process customer and animal registrations and bookings&lt;/li&gt;\n&lt;li&gt;keep records for individual animals and people in line with the organisation’s procedures&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;ul&gt;\n&lt;li&gt;the animal product and sundry items safe storage, display and stock rotation process&lt;/li&gt;\n&lt;li&gt;the extent of information, advice, support and guidance on a range of topics such as animal welfare given to customers within own responsibility&lt;/li&gt;\n&lt;li&gt;different methods of payment&lt;/li&gt;\n&lt;li&gt;customer enquiries, including complaints and appropriate action to take in line with organisational policies&lt;/li&gt;\n&lt;li&gt;the range of customers/clients/animals and how to respond appropriately to varied situations applicable to their job role&lt;/li&gt;\n&lt;li&gt;the organisation’s policies and procedures for making customer and animal registrations and bookings&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;\n&lt;p&gt;&lt;strong&gt;Breeding&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Typical job roles include:&lt;/p&gt;\n&lt;p&gt;Animal Welfare Assistant (Breeding Centre)&lt;/p&gt;\n&lt;p&gt;Animal Technician&lt;/p&gt;\nZoo Keeper Assistant (Breeding Programme)&lt;/td&gt;\n&lt;td&gt;\n&lt;ul&gt;\n&lt;li&gt;prepare animals and environment for mating&lt;/li&gt;\n&lt;li&gt;monitor animals during parturition, recognising signs of difficulty&lt;/li&gt;\n&lt;li&gt;carry out general care of animals through gestation&lt;/li&gt;\n&lt;li&gt;prepare and manage pregnant animals pre and post parturition&lt;/li&gt;\n&lt;li&gt;provide appropriate care and monitoring of neonates&lt;/li&gt;\n&lt;li&gt;carry out procedures for caring for the young (once weaned) and introducing them to new environments&lt;/li&gt;\n&lt;li&gt;socialise young animals appropriately&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;ul&gt;\n&lt;li&gt;the stages of gestation&lt;/li&gt;\n&lt;li&gt;behavioural changes&lt;/li&gt;\n&lt;li&gt;the changes to the dietary/nutritional and exercise requirements throughout the reproductive cycle&lt;/li&gt;\n&lt;li&gt;the various stages of parturition and issues that can occur&lt;/li&gt;\n&lt;li&gt;social and environmental factors which will impact on development&lt;/li&gt;\n&lt;li&gt;socialisation periods associated to species&lt;/li&gt;\n&lt;li&gt;signs and symptoms of common disorders associated with inbreeding/ conformation/exaggerated features and how to prevent them&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;\n&lt;p&gt;&lt;strong&gt;Working Dog Handler&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Typical job roles include:&lt;/p&gt;\n&lt;p&gt;Animal handler&lt;/p&gt;\n&lt;p&gt;Security Dog Handler&lt;/p&gt;\n&lt;p&gt;Services Dog Handler&lt;/p&gt;\n&lt;p&gt;Search and Rescue Dog Handler&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;ul&gt;\n&lt;li&gt;fit and maintain appropriate equipment, ensuring the dog can operate safely&lt;/li&gt;\n&lt;li&gt;conduct refresher/maintenance training with the support of a helper and dog trainer at an appropriate frequency to maintain the minimum standard of operational performance.&lt;/li&gt;\n&lt;li&gt;interpret the dog’s behaviour and indications and react accordingly to the operational situation&lt;/li&gt;\n&lt;li&gt;ensure that the dog team (handler and dog) maintains the minimum standard of operational performance as determined by national standards or the employers’ policies and procedures&lt;/li&gt;\n&lt;li&gt;operate the dog team within the legal and ethical framework associated with their employment&lt;/li&gt;\n&lt;li&gt;transport working dogs&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;ul&gt;\n&lt;li&gt;how the dogs’ characteristics (physical and sensory) are used by the dog to deliver the operational effect&lt;/li&gt;\n&lt;li&gt;issues involving the dogs’ stress and emotional responses, i.e. how to gauge and read the theoretical and practical applications of the characteristics and how this can affect the dog’s performance in its specific role&lt;/li&gt;\n&lt;li&gt;how to maintain trained behaviour to minimum operational standards&lt;/li&gt;\n&lt;li&gt;individual dog body language and behaviour traits&lt;/li&gt;\n&lt;li&gt;moving and transporting working dogs&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;\n&lt;p&gt;&lt;strong&gt;Wildlife Rehabilitation&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Typical job roles include:&lt;/p&gt;\n&lt;p&gt;Wildlife Rehabilitation Assistant&lt;/p&gt;\n&lt;p&gt;Zoo Keeper Assistant&lt;/p&gt;\nFarm Park Assistant&lt;/td&gt;\n&lt;td&gt;\n&lt;ul&gt;\n&lt;li&gt;respond to collection requests&lt;/li&gt;\n&lt;li&gt;identify wild animals that are suitable for rehabilitation and release&lt;/li&gt;\n&lt;li&gt;plan and undertake rehabilitation for release into the wild&lt;/li&gt;\n&lt;li&gt;capture and handle healthy and casualty wild animals&lt;/li&gt;\n&lt;li&gt;move and transport wild animals appropriately&lt;/li&gt;\n&lt;li&gt;release and monitor wild animals as appropriate&lt;/li&gt;\n&lt;li&gt;carry out the hand rearing of wildlife species&lt;/li&gt;\n&lt;li&gt;identify a range of different species (wildlife) or breeds (domestic) in order to understand the behavioural and ecological needs of the animal as well as be aware of the potential risks it may pose&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;ul&gt;\n&lt;li&gt;the differences between treating and interacting with domestic and wildlife species&lt;/li&gt;\n&lt;li&gt;rehabilitation policies and procedures including the need to record the specific location, date and time of collection of wildlife&lt;/li&gt;\n&lt;li&gt;the principles of releasing rehabilitated animals&lt;/li&gt;\n&lt;li&gt;post release monitoring&lt;/li&gt;\n&lt;li&gt;the basic legal and ethical implications pertaining to wildlife rehabilitation and transport&lt;/li&gt;\n&lt;li&gt;knowledge of legislation and licences specific to wildlife rehabilitation&lt;/li&gt;\n&lt;li&gt;abnormal behaviours in relation to stereotypic and imprinting&lt;/li&gt;\n&lt;li&gt;the principles and procedures in relation to orphan wildlife species hand rearing legislation and methods for identification of wildlife pre-release and for post-release monitoring&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;\n&lt;p&gt;&lt;strong&gt;Veterinary Care Support &lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Typical job roles include:&lt;/p&gt;\n&lt;p&gt;Veterinary Care Assistant&lt;/p&gt;\nAnimal Welfare Assistant&lt;/td&gt;\n&lt;td&gt;\n&lt;ul&gt;\n&lt;li&gt;support, as directed, a veterinary surgeon / veterinary nurse in a clinical environment with:\n&lt;ul&gt;\n&lt;li&gt;dealing with potential and actual emergency situations&lt;/li&gt;\n&lt;li&gt;pre and post-operative care&lt;/li&gt;\n&lt;li&gt;patient monitoring for example anaesthetic monitoring&lt;/li&gt;\n&lt;li&gt;in-patient care&lt;/li&gt;\n&lt;li&gt;diagnostic care/tests/X-rays – positioning and exposing&lt;/li&gt;\n&lt;li&gt;the dispensing and administration of medication&lt;/li&gt;\n&lt;li&gt;end of life care for pets and providing support for the owner&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;ul&gt;\n&lt;li&gt;common medical, behavioural and surgical care requirements&lt;/li&gt;\n&lt;li&gt;the principles of care and related procedures and how to deal with these&lt;/li&gt;\n&lt;li&gt;clinical parameters of common species seen in a veterinary environment&lt;/li&gt;\n&lt;li&gt;legislation and limitations in relation to role and responsibilities in a clinical environment&lt;/li&gt;\n&lt;li&gt;legislation in relation to the dispensing and administering of medication&lt;/li&gt;\n&lt;li&gt;end of life care processes, procedures and support&lt;/li&gt;\n&lt;li&gt;how to deal with emotional customers/clients&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;/tbody&gt;\n&lt;/table&gt;\n&lt;h3&gt;&amp;nbsp;Behaviours&lt;/h3&gt;\n&lt;table border=&quot;0&quot;&gt;\n&lt;tbody&gt;\n&lt;tr&gt;\n&lt;th style=&quot;width: 20%&quot;&gt;&lt;strong&gt;Safe Working &lt;/strong&gt;&lt;/th&gt;\n&lt;td&gt;Maintain safe working practices, which must be adhered to at all times with constant situational awareness and adaptability to ensure safety of the animal(s), themselves and others. Have the ability to work efficiently to meet time deadlines and workplace requirements.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;th&gt;&lt;strong&gt;Work Ethic &lt;/strong&gt;&lt;/th&gt;\n&lt;td&gt;Have a strong work ethic, a willingness to learn. Be respectful, punctual, reliable, trustworthy and diligent and prepared to work irregular hours, in all weathers. Take a pride in their work, showing commitment and loyalty, whilst conducting themselves in a professional manner.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;th&gt;&lt;strong&gt;Responsibility&lt;/strong&gt;&lt;/th&gt;\n&lt;td&gt;Have responsibility for themselves, others and the animal(s) in their care, showing respect, empathy, patience and tolerance in all situations. Work with methods that reduce any risk of physical injury and emotional stress to animal(s), themselves or others. Manage your own emotional wellbeing and resilience. Accurately report any concerns, incidents and abnormalities.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;th&gt;&lt;strong&gt;Team Work &lt;/strong&gt;&lt;/th&gt;\n&lt;td&gt;Have the ability to work both individually and as part of a diverse team as required, understanding their role and changing priorities when the situation dictates. Show respect to their fellow workers.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;th&gt;&lt;strong&gt;Communication &lt;/strong&gt;&lt;/th&gt;\n&lt;td&gt;Respect the need for confidentiality and adhere to data protection policies. Communicate effectively with colleagues, visitors and customers/clients. &amp;nbsp;Demonstrate good interpersonal and active listening skills.&amp;nbsp; Know when to ask for advice or guidance.&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;th&gt;&lt;strong&gt;Professionalism&lt;/strong&gt;&lt;/th&gt;\n&lt;td&gt;\n&lt;p&gt;Professional and ethical responsibilities and the values of your work place. The limits of your own authority, expertise, training, competence and experience.&amp;nbsp; Industry knowledge, respect and empathy for animals.&amp;nbsp; Awareness of new ideas and openness to develop skills and new ways of working. Use social media responsibly.&lt;/p&gt;\nThe legal duty of care under animal health and welfare legislation and codes of practice and other relevant legislation affecting the keeping of animals&lt;/td&gt;\n&lt;/tr&gt;\n&lt;/tbody&gt;\n&lt;/table&gt;\n&lt;h3&gt;&lt;strong&gt;Qualifications:&lt;/strong&gt;&lt;/h3&gt;\n&lt;p&gt;Apprentices without level 1 English and Maths will need to achieve this level and take the test for level 2 English and Maths prior to taking the end-point assessment&lt;/p&gt;\n&lt;h3&gt;&lt;strong&gt;Level:&lt;/strong&gt;&lt;/h3&gt;\n&lt;p&gt;This standard is at Level 2&lt;/p&gt;\n&lt;h3&gt;&lt;strong&gt;Duration:&lt;/strong&gt;&lt;/h3&gt;\n&lt;p&gt;Minimum 12 months, typically 18 months&lt;/p&gt;\n&lt;h3&gt;&lt;strong&gt;Review:&lt;/strong&gt;&lt;/h3&gt;\n&lt;p&gt;After 3 years&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;",
+  "occupationalSummary": "&lt;p class=&quot;MsoNormal&quot; style=&quot;margin-bottom: 0; line-height: normal&quot;&gt;This occupation involves working in different places where animals are cared for.&lt;br&gt;These places can include animal welfare charities, sanctuaries and rehoming centres, boarding and day care facilities, pet retail, wildlife rescue centres, zoos, farm parks, the armed forces, horse stables, research labs, and animal quarantine centres.&lt;/p&gt;\n&lt;p class=&quot;MsoNormal&quot; style=&quot;margin-bottom: 0; line-height: normal&quot;&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p class=&quot;MsoNormal&quot; style=&quot;margin-bottom: 0; line-height: normal&quot;&gt;People in this role may work for small local businesses or large national organisations and could specialise in one or more species. They might care for one or more different types of animals, such as dogs, cats, small mammals, birds, reptiles, fish, horses, or larger animals. They work with animals every day.&lt;/p&gt;\n&lt;p class=&quot;MsoNormal&quot; style=&quot;margin-bottom: 0; line-height: normal&quot;&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p class=&quot;MsoNormal&quot; style=&quot;margin-bottom: 0; line-height: normal&quot;&gt;The role includes feeding animals, checking their health, helping with treatments, keeping their environments clean and safe, and making sure the animals are mentally and socially stimulated.&lt;/p&gt;\n&lt;p class=&quot;MsoNormal&quot; style=&quot;margin-bottom: 0; line-height: normal&quot;&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p class=&quot;MsoNormal&quot; style=&quot;margin-bottom: 0; line-height: normal&quot;&gt;The main purpose of this role is to improve the animals’ lives through meeting their welfare needs, while supporting the goals of the organisation. Their responsibilities include daily animal care tasks, under a supervisor’s direction. They must follow safety rules and help use resources sustainably.&lt;/p&gt;\n&lt;p class=&quot;MsoNormal&quot; style=&quot;margin-bottom: 0; line-height: normal&quot;&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p class=&quot;MsoNormal&quot; style=&quot;margin-bottom: 0; line-height: normal&quot;&gt;Animal care assistants are responsible for providing nutrition, monitoring an animal’s health and responding appropriately when concerns are identified, providing appropriate accommodation and ensuring cleanliness and hygiene as well as updating necessary records. They work with others such as vets, other animal care staff, volunteers, and members of the public to share information and support animal welfare. Animal care workers often work unusual hours.&lt;/p&gt;\n&lt;p class=&quot;MsoNormal&quot; style=&quot;margin-bottom: 0; line-height: normal&quot;&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p class=&quot;MsoNormal&quot; style=&quot;margin-bottom: 0; line-height: normal&quot;&gt;Dog handlers are responsible for the training and operational performance of dogs.&amp;nbsp;Dog handlers may also work closely with other handlers, instructors, veterinary staff, law enforcement or military personnel and regulatory authorities.&lt;/p&gt;",
+  "knowledges": [
+    {
+      "knowledgeId": "92c6cfd4-df2e-428e-9a76-a0a2ac85de45",
+      "detail": "The role and importance of individual care plans for animals, and how they are shaped by species, age, life stage, seasonality, health, the five animal welfare needs and current scientific evidence."
+    },
+    {
+      "knowledgeId": "661c64e1-0f45-4038-adf0-5e5f491e23c4",
+      "detail": "Species specific and individual nutritional requirements and how these influence on diet selection and feeding processes."
+    },
+    {
+      "knowledgeId": "779ecb87-b37c-40b8-aa22-fc1bd61ce51f",
+      "detail": "How species and individual requirements influence the temporary or permanent accommodation. "
+    },
+    {
+      "knowledgeId": "4a67fa24-ae1d-44ce-b211-425216021c4e",
+      "detail": "How species and individual requirements influence exercise opportunities offered."
+    },
+    {
+      "knowledgeId": "1f0a7929-66d4-46fd-87a0-d22f5a624dd3",
+      "detail": "Sustainable approaches to feed, accommodation and waste management."
+    },
+    {
+      "knowledgeId": "163fe85b-5259-417e-a2a7-66e07c4596d2",
+      "detail": "Ways in which animals learn and how these techniques can be used to ethically shape animal behaviour."
+    },
+    {
+      "knowledgeId": "b44497c7-a2bb-4f8c-9d9a-eb3dff0eaa9f",
+      "detail": "The physical and behavioural characteristics of individuals, species and breeds and their normal and abnormal behaviours including indicators of distress. "
+    },
+    {
+      "knowledgeId": "e7c36422-01b0-4483-b338-a9f7fe0f7e2a",
+      "detail": "Methods to identify individual animals. "
+    },
+    {
+      "knowledgeId": "c3f9f07b-20c3-4443-8a63-243e18c02c09",
+      "detail": "Signs of good health, pain, injury and disease in animals and the actions that should be taken if welfare is compromised."
+    },
+    {
+      "knowledgeId": "8062ac14-c0f7-40ec-aea3-1c97d6128b17",
+      "detail": "Processes for working with infectious animals, including those with zoonotic or anthroponotic disease."
+    },
+    {
+      "knowledgeId": "eb31a410-773c-4c5e-a678-ccacc698b507",
+      "detail": "Methods used for safe approach, interaction, handling, moving and transporting animals"
+    },
+    {
+      "knowledgeId": "00cdb5e3-6366-4bb1-b910-326131793f73",
+      "detail": "Species-specific animal enrichment opportunities and methods."
+    },
+    {
+      "knowledgeId": "08f6386c-d9a2-441f-b8d0-b621967f559e",
+      "detail": "The social needs of animals and how these can be met through appropriate interactions with humans and or animals."
+    },
+    {
+      "knowledgeId": "e3415f92-f580-4a7a-92be-1f745d5c5e66",
+      "detail": "Types of records and the information to be recorded in relation to animal health, welfare, behaviour, and treatments, including how to use appropriate anatomical terminology."
+    },
+    {
+      "knowledgeId": "537b2751-bc53-4bd2-b524-451910b226fc",
+      "detail": "The importance of biosecurity and procedures for cleaning, disinfecting, cleaning and disposal of waste and maintenance checks."
+    },
+    {
+      "knowledgeId": "214ee318-0bec-476a-9a45-ec32512e6556",
+      "detail": "Types of species-specific preventative healthcare and their application methods, for example vaccinations, grooming and skin care, parasite treatment, beak, teeth, foot and nail care."
+    },
+    {
+      "knowledgeId": "84868b9b-2716-4926-bc37-9784d8fe1ead",
+      "detail": "Types of animal health emergency situations, including ill health and unexpected situations involving animals, and the actions to be taken."
+    },
+    {
+      "knowledgeId": "192f88f5-9a1a-4258-9e4e-4d6341dd5cd0",
+      "detail": "Animal related legislation, policies and procedures and how they influence ethical working practices."
+    },
+    {
+      "knowledgeId": "843fb3b9-768f-40f5-838f-4e554c18b63b",
+      "detail": "Health and safety related legislation, policies and procedures, and how they influence working practices, including use of risk assessments."
+    },
+    {
+      "knowledgeId": "f61db9ec-f7a5-4c8f-9a99-22bfa970c59f",
+      "detail": "The scope of personal and professional responsibility and how to escalate concerns."
+    },
+    {
+      "knowledgeId": "d83760dc-5215-4571-8188-fcb5548aba01",
+      "detail": "Communication methods and how to apply them to different situations and purposes."
+    },
+    {
+      "knowledgeId": "568c5345-0d7d-4bbe-a5c0-a2fc0299ec27",
+      "detail": "Benefits of teamwork and how to ensure effective teamwork."
+    },
+    {
+      "knowledgeId": "308bc498-a772-4c38-a0af-e9d428dcd4cf",
+      "detail": "How to use technical and non-technical language appropriate to the stakeholder."
+    },
+    {
+      "knowledgeId": "563be05d-6da6-40cb-a64c-ff6673ab47b0",
+      "detail": "Appropriate levels of advice, feedback or information to give to stakeholders in line with legal and professional limits and how to be clear, concise and accurate."
+    },
+    {
+      "knowledgeId": "bdd4f8c8-5725-4f11-8b37-b134d9436ad0",
+      "detail": "How to positively communicate with stakeholders to inform and improve animal welfare, ensuring professionalism and confidentiality."
+    },
+    {
+      "knowledgeId": "689d9bf3-6662-4e3c-bfcb-7aa87616e7b0",
+      "detail": "How a dog’s physical and sensory characteristics, and stress and emotional responses can affect the dog when training for a specific role."
+    },
+    {
+      "knowledgeId": "a731a8a8-6c6a-47bb-891f-02e61d5ed436",
+      "detail": "How to conduct refresher or maintenance training of a dog to meet minimum operational standards."
+    },
+    {
+      "knowledgeId": "17b23eb9-74f7-4c3c-94a6-858ef2f78219",
+      "detail": "How factors can affect operational performance when operating the dog, for example presence of the public and level of handler’s stress."
+    }
+  ],
+  "behaviours": [
+    {
+      "behaviourId": "96551834-5c83-40e3-820d-d2ffbe64b0ad",
+      "detail": "Animal welfare-focused, showing respect and empathy for animals in their care."
+    },
+    {
+      "behaviourId": "bde72e5a-0525-4135-b286-f101d335c6e2",
+      "detail": "Takes ownership of work and reflects on own performance."
+    },
+    {
+      "behaviourId": "82560542-991c-40fd-b082-6c701ff711bf",
+      "detail": "Puts safety first for self and others."
+    },
+    {
+      "behaviourId": "bf73de87-1b5b-4a3d-bb29-c2a0b1e66954",
+      "detail": "Has a strong work ethic and conducts themselves in a professional manner."
+    },
+    {
+      "behaviourId": "65418918-1c6f-40c1-9bb7-7d129073b99a",
+      "detail": "Team-focused and works effectively with stakeholders."
+    },
+    {
+      "behaviourId": "ba5cab73-3a01-410b-b0ad-9f5d60f005f3",
+      "detail": "Respectful of others by embracing equity, diversity and inclusion."
+    }
+  ],
+  "skills": [
+    {
+      "skillId": "7b63ff61-63d8-4efa-8479-8fbdd8dee2fc",
+      "detail": "Follow complete individual care plans to meet an animal’s specific welfare needs. "
+    },
+    {
+      "skillId": "0c581c8e-1e6e-4a83-b0f3-531f091e6f73",
+      "detail": "Select, prepare and provide food, for example a meal, reward-based training or food-based enrichment, to animals in a way that meets their dietary needs. "
+    },
+    {
+      "skillId": "c02d7cc8-a41d-4e50-a0d7-377deb05ffa5",
+      "detail": "Select, prepare and maintain accommodation, fixtures and fittings to animals in a way that meets their individual needs."
+    },
+    {
+      "skillId": "441505de-eaf0-46e9-9876-9bc653c2c175",
+      "detail": "Select, prepare and provide exercise to animals in a way that meets their individual needs."
+    },
+    {
+      "skillId": "2156b678-8f14-475c-9e31-93d595e76c24",
+      "detail": "Work in ways which minimise environmental impact and promote sustainability."
+    },
+    {
+      "skillId": "152f1501-bb9a-455a-bdf8-ce20e7ed07c2",
+      "detail": "Observe animal behaviour to identify factors that would influence approach and handling techniques, and which indicates the animal’s welfare may be compromised."
+    },
+    {
+      "skillId": "6fb8d055-69be-4037-9469-ab6b8cfd8192",
+      "detail": "Use appropriate methods to identify individual animals."
+    },
+    {
+      "skillId": "dae0b50b-529b-43fb-b1b6-e86db3360eeb",
+      "detail": "Assess and report animal health using methods suitable for the individual animal and situation, escalating health and welfare concerns where appropriate."
+    },
+    {
+      "skillId": "c9f686e6-45a1-47fa-8a16-ecda3b905382",
+      "detail": "Use and adapt techniques to move and handle animals for routine care using the least invasive, minimally aversive methods for the situation and individuals."
+    },
+    {
+      "skillId": "6870ac19-dc88-440d-b9bb-d6445dbf8ab2",
+      "detail": "Select, prepare and provide enrichment to animals in a way that meets their individual needs."
+    },
+    {
+      "skillId": "3df17f2f-946f-4202-92d4-7ff5e80e08df",
+      "detail": "Provide animal socialisation opportunities appropriate to the individual animal’s needs."
+    },
+    {
+      "skillId": "22995cf8-25e1-45e0-b6df-86c0d9982c45",
+      "detail": "Maintain clear and accurate records. "
+    },
+    {
+      "skillId": "347027b0-7bf3-44ed-a277-47e7b1d9b3ad",
+      "detail": "Maintain biosecurity by cleaning, disinfecting, disposing of waste and conducting maintenance checks in line with organisation procedures and legislation."
+    },
+    {
+      "skillId": "486ff991-0de9-456c-9786-b08b964b2a5c",
+      "detail": "Assist with the delivery of preventative healthcare in accordance with the animal’s individual care plan."
+    },
+    {
+      "skillId": "fcea00a1-b9a4-4921-9b5d-eb6757b53851",
+      "detail": "Care for animals to meet their welfare needs by following workplace policies, legal, ethical and regulatory requirements."
+    },
+    {
+      "skillId": "e5393206-db9e-4f62-a10e-cd5fc7ba54da",
+      "detail": "Work safely within personal and professional limitations, seeking support or escalating concerns as appropriate."
+    },
+    {
+      "skillId": "42ee1195-308d-4f43-b22b-69f6e8ed4296",
+      "detail": "Work in a way which maintains the health and safety of animals and people in accordance with workplace policies, regulations and risk assessments. "
+    },
+    {
+      "skillId": "41f2e0d8-135c-4b28-ad35-98e504a8bced",
+      "detail": "Communicate within the organisation using methods appropriate to the situation and purpose."
+    },
+    {
+      "skillId": "28ffb879-dc40-450c-85b5-c5b341492c16",
+      "detail": "Use technical and non-technical language appropriate to the stakeholder."
+    },
+    {
+      "skillId": "a6e5de16-fdc3-4ec5-ad17-9884393103a2",
+      "detail": "Deliver appropriate levels of advice, feedback or information to stakeholders in line with legal and professional limits and be clear, concise and accurate."
+    },
+    {
+      "skillId": "3d63da79-452d-4b4c-b6fd-8ef79374b941",
+      "detail": "Positively communicate with stakeholders to inform and improve animal welfare, ensuring professionalism and confidentiality."
+    },
+    {
+      "skillId": "e1e13641-2834-45bf-bc7e-b0ad233cc902",
+      "detail": "Assist with refresher or maintenance training, at an appropriate frequency, to maintain minimum operational standards."
+    },
+    {
+      "skillId": "742860ad-b077-4324-b2ae-389ce22f86e9",
+      "detail": "Operate, as a dog team, to the minimum standard of operational performance as determined by national standards or the employers’ policies and procedures."
+    },
+    {
+      "skillId": "07759d9e-aa25-4423-958c-d8ca6484fd66",
+      "detail": "Respond to factors affecting performance when operating the dog, for example presence of the public, levels of handler’s stress, environmental conditions."
+    }
+  ],
+  "optionsUnstructuredTemplate": [
+    "Animal Interaction and Handling",
+    "Rehoming",
+    "Movement and Transportation",
+    "Operational/Reception Duties",
+    "Breeding",
+    "Working Dog Handler",
+    "Wildlife Rehabilitation",
+    "Veterinary Care Support"
+  ],
+  "proposalApproved": "",
+  "standardApproved": "",
+  "standardPublished": "true",
+  "epaApprovalDate": "",
+  "epaPublished": "true",
+  "fundingApprovalDate": "",
+  "eQAProvider": {
+    "providerName": "Ofqual",
+    "contactName": "",
+    "contactAddress": "Ofqual <br>Earlsdon Park, 53-55 Butts Road, Coventry, CV1 3BH",
+    "contactEmail": "",
+    "webLink": "https://contact.ofqual.gov.uk/"
+  },
+  "approvedForDelivery": "",
+  "integratedApprenticeship": null,
+  "integration": "None",
+  "integratedDegree": "",
+  "tbReference": "TB0661",
+  "tbMainContact": "skills.england@dwp.gov.uk",
+  "involvedEmployers": "Scenterbarks, Look North grooming and training centre, Cats protection, City of London Corporation, Heathrow Animal Reception Centre, Essex Breeding Centre Ltd, Labcorp, Dogs Play Limited, Westmead Kennels, RSCPA, Four Paws Grooming Salons, Abbey country feeds, Ministry of Defence, Institute of Animal Technology (IAT), Redwings Horse Sanctuary, Kennelpak, Guide Dogs, Dogs Trust, The Ark Pet Centres, Medical Detection Dogs, Bluecross, Covance Laboratories Ltd, Heathers Pet Services.",
+  "otherInvolvedStakeholders": "Animal Focused, CVS Group, Haddon Training, KEITS, City & Guilds, Derby College, Sheldrake Training Ltd, Lynwood School of Veterinary Nursing, Greens Vocational Education Consultancy, Vetskill, Lantra, Canine groom school, iPet, Skills and Education Group, Myerscough College, Bridgewater and Taunton College, Moulton College, Lite Ltd ,The College of Animal Welfare.",
+  "regulated": false,
+  "regulatedBody": "",
+  "coreAndOptions": true,
+  "typicalJobTitles": [
+    "Animal day care assistant",
+    "Animal handler",
+    "Animal health officer",
+    "Animal technician",
+    "Animal welfare assistant",
+    "Equine centre team member",
+    "Farm park assistant",
+    "Kennel/cattery assistant",
+    "Pet retail assistant",
+    "Reptile care and sales assistant",
+    "Search and rescue dog handler",
+    "Security dog handler",
+    "Services dog handler",
+    "Stablehand",
+    "Wildlife rehabilitation assistant"
+  ],
+  "greenJobTitles": [],
+  "englishAndMathsQualifications": "&lt;p&gt;English and maths qualifications must be completed in line with the &lt;a rel=&quot;noopener&quot; href=&quot;https://www.gov.uk/guidance/apprenticeship-funding-rules&quot; target=&quot;_blank&quot;&gt;apprenticeship funding rules&lt;/a&gt;.&lt;/p&gt;",
+  "reviewDetails": "this apprenticeship will be reviewed in accordance with our change request policy.",
+  "pathway": "Animal Care and Management",
+  "cluster": "Animal care and welfare assistant",
+  "clusterId": "148",
+  "clusterDescription": "Routine and detailed care, handling and training of animals",
+  "createdDate": "2026-12-01T16:22:59 +00:00",
+  "lastUpdated": "2026-12-01T00:00:00 +00:00",
+  "occupationalStandardApprovalDate": "2018-08-08T00:00:00 +00:00",
+  "banners": "",
+  "occupationCode": "OCC0397",
+  "occupationalStandardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0397-in-revision?view=standard#OccupationalStandard",
+  "standardPageUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0397-in-revision",
+  "qualifications": [],
+  "professionalRecognition": [],
+  "duties": [
+    {
+      "dutyID": "2eb58b6a-61d1-4bae-b496-e5a5d27a62e8",
+      "dutyDetail": "Follow care plans to provide daily care, ensuring animals receive correct food, water, exercise opportunities and appropriate environments.",
+      "isThisACoreDuty": 1,
+      "mappedBehaviour": [
+        "96551834-5c83-40e3-820d-d2ffbe64b0ad"
+      ],
+      "mappedKnowledge": [
+        "92c6cfd4-df2e-428e-9a76-a0a2ac85de45",
+        "661c64e1-0f45-4038-adf0-5e5f491e23c4",
+        "779ecb87-b37c-40b8-aa22-fc1bd61ce51f",
+        "4a67fa24-ae1d-44ce-b211-425216021c4e",
+        "1f0a7929-66d4-46fd-87a0-d22f5a624dd3"
+      ],
+      "mappedOptions": [],
+      "mappedSkills": [
+        "7b63ff61-63d8-4efa-8479-8fbdd8dee2fc",
+        "0c581c8e-1e6e-4a83-b0f3-531f091e6f73",
+        "c02d7cc8-a41d-4e50-a0d7-377deb05ffa5",
+        "441505de-eaf0-46e9-9876-9bc653c2c175",
+        "2156b678-8f14-475c-9e31-93d595e76c24"
+      ],
+      "criteriaForMeasuringPerformance": ""
+    },
+    {
+      "dutyID": "c402a467-9a94-4db2-90c5-9a0fdf71d48a",
+      "dutyDetail": "Monitor health and behaviour through regular checks including detecting signs of illness or distress in animals. ",
+      "isThisACoreDuty": 1,
+      "mappedBehaviour": [
+        "96551834-5c83-40e3-820d-d2ffbe64b0ad"
+      ],
+      "mappedKnowledge": [
+        "163fe85b-5259-417e-a2a7-66e07c4596d2",
+        "b44497c7-a2bb-4f8c-9d9a-eb3dff0eaa9f",
+        "e7c36422-01b0-4483-b338-a9f7fe0f7e2a",
+        "c3f9f07b-20c3-4443-8a63-243e18c02c09",
+        "8062ac14-c0f7-40ec-aea3-1c97d6128b17"
+      ],
+      "mappedOptions": [],
+      "mappedSkills": [
+        "152f1501-bb9a-455a-bdf8-ce20e7ed07c2",
+        "6fb8d055-69be-4037-9469-ab6b8cfd8192",
+        "dae0b50b-529b-43fb-b1b6-e86db3360eeb"
+      ],
+      "criteriaForMeasuringPerformance": ""
+    },
+    {
+      "dutyID": "bcfabc4d-5e53-47b4-acd9-411d8181ffb9",
+      "dutyDetail": "Safely handle and move animals during routine care, examinations, treatments or transportation.",
+      "isThisACoreDuty": 1,
+      "mappedBehaviour": [
+        "96551834-5c83-40e3-820d-d2ffbe64b0ad"
+      ],
+      "mappedKnowledge": [
+        "eb31a410-773c-4c5e-a678-ccacc698b507"
+      ],
+      "mappedOptions": [],
+      "mappedSkills": [
+        "c9f686e6-45a1-47fa-8a16-ecda3b905382"
+      ],
+      "criteriaForMeasuringPerformance": ""
+    },
+    {
+      "dutyID": "25e95e8a-bbe5-4b49-857f-d94522f62eb8",
+      "dutyDetail": "Provide enrichment opportunities for animals to engage in natural behaviours and provide mental stimulation.",
+      "isThisACoreDuty": 1,
+      "mappedBehaviour": [
+        "96551834-5c83-40e3-820d-d2ffbe64b0ad"
+      ],
+      "mappedKnowledge": [
+        "00cdb5e3-6366-4bb1-b910-326131793f73"
+      ],
+      "mappedOptions": [],
+      "mappedSkills": [
+        "6870ac19-dc88-440d-b9bb-d6445dbf8ab2"
+      ],
+      "criteriaForMeasuringPerformance": ""
+    },
+    {
+      "dutyID": "da822a1c-9019-4338-9387-e8deade24b1f",
+      "dutyDetail": "Provide and monitor appropriate social interactions.",
+      "isThisACoreDuty": 1,
+      "mappedBehaviour": [
+        "96551834-5c83-40e3-820d-d2ffbe64b0ad"
+      ],
+      "mappedKnowledge": [
+        "08f6386c-d9a2-441f-b8d0-b621967f559e"
+      ],
+      "mappedOptions": [],
+      "mappedSkills": [
+        "3df17f2f-946f-4202-92d4-7ff5e80e08df"
+      ],
+      "criteriaForMeasuringPerformance": ""
+    },
+    {
+      "dutyID": "73ac26a5-d891-480f-8b30-178209fa024d",
+      "dutyDetail": "Maintain accurate records of animal health, welfare, behaviour, and treatments.",
+      "isThisACoreDuty": 1,
+      "mappedBehaviour": [],
+      "mappedKnowledge": [
+        "e3415f92-f580-4a7a-92be-1f745d5c5e66"
+      ],
+      "mappedOptions": [],
+      "mappedSkills": [
+        "22995cf8-25e1-45e0-b6df-86c0d9982c45"
+      ],
+      "criteriaForMeasuringPerformance": ""
+    },
+    {
+      "dutyID": "bb4b165e-75ad-4866-8bcc-e57f73a15909",
+      "dutyDetail": "Clean and maintain biosecurity of facilities, animal accommodation and equipment, and carry out maintenance checks.",
+      "isThisACoreDuty": 1,
+      "mappedBehaviour": [],
+      "mappedKnowledge": [
+        "537b2751-bc53-4bd2-b524-451910b226fc"
+      ],
+      "mappedOptions": [],
+      "mappedSkills": [
+        "347027b0-7bf3-44ed-a277-47e7b1d9b3ad"
+      ],
+      "criteriaForMeasuringPerformance": ""
+    },
+    {
+      "dutyID": "be54a72e-15ff-487f-8f87-6cf6768edecd",
+      "dutyDetail": "Assist and support colleagues in the delivery of animal care, preventative health care or   treatments.",
+      "isThisACoreDuty": 1,
+      "mappedBehaviour": [
+        "65418918-1c6f-40c1-9bb7-7d129073b99a"
+      ],
+      "mappedKnowledge": [
+        "214ee318-0bec-476a-9a45-ec32512e6556"
+      ],
+      "mappedOptions": [],
+      "mappedSkills": [
+        "486ff991-0de9-456c-9786-b08b964b2a5c"
+      ],
+      "criteriaForMeasuringPerformance": ""
+    },
+    {
+      "dutyID": "667e1d65-c636-4604-88a1-4a31164a9a2e",
+      "dutyDetail": "Respond to animal emergencies, ill health or unexpected situations involving animals.",
+      "isThisACoreDuty": 1,
+      "mappedBehaviour": [
+        "96551834-5c83-40e3-820d-d2ffbe64b0ad"
+      ],
+      "mappedKnowledge": [
+        "84868b9b-2716-4926-bc37-9784d8fe1ead"
+      ],
+      "mappedOptions": [],
+      "mappedSkills": [],
+      "criteriaForMeasuringPerformance": ""
+    },
+    {
+      "dutyID": "72e5883c-4154-4e83-b490-ae2e8120e59f",
+      "dutyDetail": "Ensure safe and effective performance in line with current legislation and workplace policies.",
+      "isThisACoreDuty": 1,
+      "mappedBehaviour": [
+        "82560542-991c-40fd-b082-6c701ff711bf",
+        "bf73de87-1b5b-4a3d-bb29-c2a0b1e66954"
+      ],
+      "mappedKnowledge": [
+        "192f88f5-9a1a-4258-9e4e-4d6341dd5cd0",
+        "843fb3b9-768f-40f5-838f-4e554c18b63b",
+        "f61db9ec-f7a5-4c8f-9a99-22bfa970c59f"
+      ],
+      "mappedOptions": [],
+      "mappedSkills": [
+        "fcea00a1-b9a4-4921-9b5d-eb6757b53851",
+        "e5393206-db9e-4f62-a10e-cd5fc7ba54da",
+        "42ee1195-308d-4f43-b22b-69f6e8ed4296"
+      ],
+      "criteriaForMeasuringPerformance": ""
+    },
+    {
+      "dutyID": "b1a7c1c2-2327-4d67-abf2-1c28edf9c848",
+      "dutyDetail": "Work independently and as part of a team to complete assigned tasks. ",
+      "isThisACoreDuty": 1,
+      "mappedBehaviour": [
+        "bde72e5a-0525-4135-b286-f101d335c6e2",
+        "bf73de87-1b5b-4a3d-bb29-c2a0b1e66954",
+        "65418918-1c6f-40c1-9bb7-7d129073b99a",
+        "ba5cab73-3a01-410b-b0ad-9f5d60f005f3"
+      ],
+      "mappedKnowledge": [
+        "d83760dc-5215-4571-8188-fcb5548aba01",
+        "568c5345-0d7d-4bbe-a5c0-a2fc0299ec27"
+      ],
+      "mappedOptions": [],
+      "mappedSkills": [
+        "41f2e0d8-135c-4b28-ad35-98e504a8bced"
+      ],
+      "criteriaForMeasuringPerformance": ""
+    },
+    {
+      "dutyID": "2d321d00-0db9-4444-a769-e327a58d5d7e",
+      "dutyDetail": "Provide information to stakeholders to inform and improve animal welfare.",
+      "isThisACoreDuty": 0,
+      "mappedBehaviour": [],
+      "mappedKnowledge": [
+        "308bc498-a772-4c38-a0af-e9d428dcd4cf",
+        "563be05d-6da6-40cb-a64c-ff6673ab47b0",
+        "bdd4f8c8-5725-4f11-8b37-b134d9436ad0"
+      ],
+      "mappedOptions": [
+        "a55397aa-4cf9-487d-90b2-4e7b72afc4d7"
+      ],
+      "mappedSkills": [
+        "28ffb879-dc40-450c-85b5-c5b341492c16",
+        "a6e5de16-fdc3-4ec5-ad17-9884393103a2",
+        "3d63da79-452d-4b4c-b6fd-8ef79374b941"
+      ],
+      "criteriaForMeasuringPerformance": ""
+    },
+    {
+      "dutyID": "007e07c6-650c-49c7-bfb0-fb460a155d3c",
+      "dutyDetail": "Assist in the training and operate the dog in accordance with regulations, legislation and organisational policies and procedures to meet operational performance.",
+      "isThisACoreDuty": 0,
+      "mappedBehaviour": [
+        "bf73de87-1b5b-4a3d-bb29-c2a0b1e66954"
+      ],
+      "mappedKnowledge": [
+        "689d9bf3-6662-4e3c-bfcb-7aa87616e7b0",
+        "a731a8a8-6c6a-47bb-891f-02e61d5ed436",
+        "17b23eb9-74f7-4c3c-94a6-858ef2f78219"
+      ],
+      "mappedOptions": [
+        "15377771-c1a5-4332-979b-a50b4b196ca1"
+      ],
+      "mappedSkills": [
+        "e1e13641-2834-45bf-bc7e-b0ad233cc902",
+        "742860ad-b077-4324-b2ae-389ce22f86e9",
+        "07759d9e-aa25-4423-958c-d8ca6484fd66"
+      ],
+      "criteriaForMeasuringPerformance": ""
+    }
+  ],
+  "options": [
+    {
+      "optionId": "a55397aa-4cf9-487d-90b2-4e7b72afc4d7",
+      "title": "Animal welfare assistant",
+      "occupationCode": "OCC0397I"
+    },
+    {
+      "optionId": "15377771-c1a5-4332-979b-a50b4b196ca1",
+      "title": "Dog handler",
+      "occupationCode": "OCC0397H"
+    }
+  ],
+  "regulationDetail": [],
+  "optionsUnstructuredKsbMapping": [
+    {
+      "coreOrOptionTitle": "Core",
+      "mappedBehaviour": [],
+      "mappedKnowledge": [],
+      "mappedSkills": []
+    },
+    {
+      "coreOrOptionTitle": "Animal Interaction and Handling",
+      "mappedBehaviour": [],
+      "mappedKnowledge": [],
+      "mappedSkills": []
+    },
+    {
+      "coreOrOptionTitle": "Rehoming",
+      "mappedBehaviour": [],
+      "mappedKnowledge": [],
+      "mappedSkills": []
+    },
+    {
+      "coreOrOptionTitle": "Movement and Transportation",
+      "mappedBehaviour": [],
+      "mappedKnowledge": [],
+      "mappedSkills": []
+    },
+    {
+      "coreOrOptionTitle": "Operational/Reception Duties",
+      "mappedBehaviour": [],
+      "mappedKnowledge": [],
+      "mappedSkills": []
+    },
+    {
+      "coreOrOptionTitle": "Breeding",
+      "mappedBehaviour": [],
+      "mappedKnowledge": [],
+      "mappedSkills": []
+    },
+    {
+      "coreOrOptionTitle": "Working Dog Handler",
+      "mappedBehaviour": [],
+      "mappedKnowledge": [],
+      "mappedSkills": []
+    },
+    {
+      "coreOrOptionTitle": "Wildlife Rehabilitation",
+      "mappedBehaviour": [],
+      "mappedKnowledge": [],
+      "mappedSkills": []
+    },
+    {
+      "coreOrOptionTitle": "Veterinary Care Support",
+      "mappedBehaviour": [],
+      "mappedKnowledge": [],
+      "mappedSkills": []
+    }
+  ],
+  "careerStarter": false,
+  "coronationEmblem": false,
+  "publishDate": "2026-12-01T00:00:00"
+}
