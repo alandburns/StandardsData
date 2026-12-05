@@ -1,60 +1,295 @@
 {
   "templateType": "Occupational Standard",
-  "shortAssessment": false,
+  "shortAssessment": true,
   "larsCode": 0,
   "referenceNumber": "ST1495",
   "learningAimClassCode": "",
   "title": "Sales representative",
-  "status": "Proposal in development",
+  "status": "In development",
   "approvedForDeliveryPausedStarts": null,
   "url": "https://skillsengland.education.gov.uk/api/apprenticeshipstandards/ST1495",
   "qualificationStandardUrl": null,
   "versionNumber": "",
   "change": "",
-  "changedDate": "0001-01-01T00:00:00",
+  "changedDate": "2026-12-04T00:00:00",
   "earliestStartDate": null,
   "latestStartDate": null,
   "latestEndDate": null,
-  "overviewOfRole": "",
+  "overviewOfRole": "Driving customer engagement, lead generation, and revenue growth across B2C and B2B sales.",
   "level": 3,
   "ePALength": 0,
-  "typicalDuration": 0,
+  "typicalDuration": 12,
   "minimumHoursForCompliance": "",
   "maxFunding": 0,
   "maxFundingAdditionalInformation": "",
   "route": "Sales, marketing and procurement",
-  "keywords": [],
-  "jobRoles": [],
+  "keywords": [
+    "Sales representative",
+    "Sales",
+    "Retail sector sales",
+    "Trade suppliers",
+    "consumer goods"
+  ],
+  "jobRoles": [
+    "Inbound telesales",
+    "Retail sales assistant",
+    "Sales advisor",
+    "Sales development representative",
+    "Salesperson",
+    "Tele sales marketer",
+    "Trade supplier (sales)"
+  ],
   "entryRequirements": "",
-  "assessmentPlanUrl": "",
-  "ssa1": "",
-  "ssa2": "",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/apprenticeships/st1495?view=epa",
+  "ssa1": "15 Business, Administration, Finance and Law",
+  "ssa2": "15.4 Marketing and sales",
   "version": "0.0",
   "standardInformation": "",
-  "occupationalSummary": "",
-  "knowledges": [],
-  "behaviours": [],
-  "skills": [],
+  "occupationalSummary": "&lt;p&gt;This occupation is found in organisations of all sizes across various sectors, including business-to-consumer (B2C) and business-to-business (B2B) markets. In B2C environments, they focus primarily on retail sector sales, trade suppliers and consumer goods. In B2B contexts, they engage with industries such as retail and e-commerce, manufacturing, technology, media, print, pharmaceuticals, utilities, distribution, logistics, finance, professional services, and public sector entities.&lt;/p&gt;\n&lt;p&gt;The broad purpose of the occupation is to drive customer engagement, lead generation, and revenue growth across B2C and B2B sales. This is typically a frontline sales role across retail and other sales markets. Sales representatives focus on generating meetings with prospects and customers, dealing with sales enquiries and progressing a potential sales journey and ensuring a seamless experience that fosters a good relationship between the selling organisation and the customer. Depending on the sector in which they operate – for example pharmaceutical, construction, technology, manufacturing or professional services – Sales representatives may also need to understand sector-specific technical, commercial or regulatory information well enough to explain it clearly and apply it to customer decision-making. This occupation includes sales roles in which the individual investigates customer needs, makes informed recommendations and takes responsibility for progressing sales within defined organisational and commercial parameters. It does not normally include roles limited to routine transactions or checkout activity but it does include roles solely required to create new sales opportunities and to generate appointments&lt;/p&gt;\n&lt;p&gt;In their daily work, an employee in this occupation interacts with prospective and current customers, either in one-off conversations or through a series of engagements, to complete the sales process. They will work as a point of contact for retail customers both online and in store for sales enquiries and retail purchases. They engage with retail or business customers for ongoing contact, communication, and relationship management. Sales representatives also work with their internal teams within their own organisation to manage and track sales activities.&lt;/p&gt;\n&lt;p&gt;An employee in this occupation will be responsible for a range of activities that drive sales performance and enhance customer relationships in B2C and B2B markets. They establish and build customer contacts and drive revenue growth to deliver exceptional service to build lasting customer relationships. Sales representatives undertake and manage sales activities across the end-to-end sales process, ensuring the sales function contributes to organisational success by working to sales targets, performance indicators and organisational metrics. They engage and communicate with a range of different customers, actively engaging with prospects through targeted outreach and personalised communication to build rapport, trust, understand needs and overcome objections. They identify and qualify potential leads, nurturing them through the sales funnel to ensure a steady pipeline of opportunities. Sales representatives sell and plan for the sales of specific products or services by leveraging product knowledge and insights into market dynamics across the end-to-end sales process. This could include preparing and presenting sales proposals, negotiating and closing sales, or specialising in discrete steps of the full sales process. They assist customers in making informed purchasing decisions by offering detailed product information, addressing inquiries and handling objections effectively. With their strong understanding of legal, regulatory and ethical frameworks and their industry expertise, Sales representatives ensure positive customer experiences and help to ensure those customers’ long-term loyalty.&lt;/p&gt;",
+  "knowledges": [
+    {
+      "knowledgeId": "1b50aca1-6573-4aa6-9a1f-c97edd7b3497",
+      "detail": "The structured stages of the sales process from prospecting to closing for commitment  across different sales channels."
+    },
+    {
+      "knowledgeId": "1d2b8b60-5426-4511-ab06-40b5ecce2bef",
+      "detail": "Sales activity planning and administration strategies and processes for example, customer segmentation, research methods, sales activity plans aligned to personal sales targets and the monitoring of progress."
+    },
+    {
+      "knowledgeId": "5c58eb04-907b-465b-85da-6ead5238a95a",
+      "detail": "Methods and approaches for setting, monitoring and evaluating sales targets."
+    },
+    {
+      "knowledgeId": "b6b4b010-45ce-4a4a-ba3d-2757ccd59219",
+      "detail": "Processes and criteria for generating and qualifying leads, including methods for accessing, storing and analysing customer, market and competitor data, and identifying customer operational, commercial or technical requirements."
+    },
+    {
+      "knowledgeId": "ea1d9282-0c08-4320-880c-a28efafd99e8",
+      "detail": "Principles, tools, and techniques used to prepare for and conduct in-person, remote and telephone-based sales meetings."
+    },
+    {
+      "knowledgeId": "23e1b805-eb02-4a75-ad72-59487055d53a",
+      "detail": "Personal performance tools and strategies, including methods for reviewing and developing own performance aligned to sales goals."
+    },
+    {
+      "knowledgeId": "1ef29ce2-88a5-471c-bb00-2d101df4bf62",
+      "detail": "Strategies and models for understanding different customer groups, interpreting customer engagement information and indicators, and how these motivations influence buying behaviour."
+    },
+    {
+      "knowledgeId": "1a6b73bf-8e33-4efb-b535-caac4197243b",
+      "detail": "Methods and strategies for researching, identifying and qualifying decision-makers, influencers and other stakeholders, including their roles, priorities and influence on purchasing decisions."
+    },
+    {
+      "knowledgeId": "ba8072e4-bf39-43e5-b5b3-16a3a7103835",
+      "detail": "Methods and systems for ensuring and monitoring service delivery, effectiveness and customer service throughout the sales process."
+    },
+    {
+      "knowledgeId": "86a89508-ae44-4659-aec1-25f9d02cac18",
+      "detail": "Communication methods, for example questioning and listening skills, and channels for targeting and engaging specific customers."
+    },
+    {
+      "knowledgeId": "54a22c5c-7844-4ec6-a32d-2b3a080c19bd",
+      "detail": "Organisational structures, stakeholder relationships and external business environments and their influence in managing sales opportunities and developing customer solutions."
+    },
+    {
+      "knowledgeId": "5feb9928-fd10-4f27-8308-f78cc619c226",
+      "detail": "Customer engagement strategies and methods to build rapport, trust and long-term relationships with customers, including approaches for identifying needs, understanding challenges and supporting informed purchasing decisions."
+    },
+    {
+      "knowledgeId": "a36d69f4-173b-4da6-8f06-eff7c171730e",
+      "detail": "Common sales objections, barriers and strategies for planning and delivering effective responses."
+    },
+    {
+      "knowledgeId": "8b01afd4-7656-4942-8803-1d2ac71d88aa",
+      "detail": "Principles of commercial value, including revenue, cost, margin, profitability, total cost of ownership and return on investment, and how these affect sales recommendations."
+    },
+    {
+      "knowledgeId": "7c09f51a-646e-4b68-9bae-1c4c9b83914a",
+      "detail": "The purposes, capabilities and limitations of CRM systems, digital communication platforms, automation, data-analysis and AI-enabled sales tools, including data quality, confidentiality, bias, accuracy, human oversight and responsible use."
+    },
+    {
+      "knowledgeId": "3815f481-3678-4dfa-b41a-ba499d379e8f",
+      "detail": "Legal, regulatory and ethical practices that govern sales activities, the consequences of non-compliance, and the requirements for secure and responsible digital communication and cyber security."
+    },
+    {
+      "knowledgeId": "9a974c4d-de14-4e48-8e8e-a685eebb0a82",
+      "detail": "Drivers and factors that influence sales performance, including product or service adoption, customer outcomes, retention and long-term value creation."
+    },
+    {
+      "knowledgeId": "6f42e215-d82c-4aa1-bdda-6eb7d34a1efc",
+      "detail": "Strategies for increasing customer and sales value through relevant cross-selling, upselling, bundling and retention, while maintaining suitability and long-term customer outcomes."
+    },
+    {
+      "knowledgeId": "fbc74334-8151-42a7-af34-81e3da30d578",
+      "detail": "Methods for evaluating customer needs, requirements, priorities and constraints against product, service or solution capabilities to make suitable, evidence-based recommendations. "
+    },
+    {
+      "knowledgeId": "f1db026b-231f-4d6d-afa0-7b4cd0bab0a0",
+      "detail": "Principles of negotiation within defined commercial parameters, including pricing, margin, concessions, trade-offs, authority limits and escalation points. "
+    },
+    {
+      "knowledgeId": "2cfd6b2f-32c3-4f36-95bd-3979c26c9baf",
+      "detail": "Tools for managing and optimising the sales pipeline, including lead qualification, conversion rates, and forecasting."
+    },
+    {
+      "knowledgeId": "1d222a5f-e0af-4845-80d1-bcea2458fd34",
+      "detail": "The concept of Customer Lifetime Value (CLV) and how it informs the prioritisation of sales efforts and long-term customer engagement."
+    },
+    {
+      "knowledgeId": "a21d34ac-2e66-4918-b61e-551a485af689",
+      "detail": "Sustainability principles and their influence on sales strategies. For example, product lifecycle awareness, circular economy, ethical procurement, resource efficiency and waste reduction."
+    },
+    {
+      "knowledgeId": "c9132ca4-2c94-438a-b3c7-7684f2eec2a9",
+      "detail": "Product, service and commercial models relevant to the sector, for example technical specifications, licensing, subscription or contract-based pricing, needed to explain value and support informed customer decisions.  "
+    }
+  ],
+  "behaviours": [
+    {
+      "behaviourId": "e5c9266c-756a-4d70-be76-d8e646180f6c",
+      "detail": "Takes responsibility for managing the sales process within their role, ensuring tasks are completed accurately, on time, and to a high standard. Organises workload effectively, follows up promptly, and maintains accurate documentation to support organisational goals."
+    },
+    {
+      "behaviourId": "5ea0a2df-0ade-4862-863d-aceafabcdd2c",
+      "detail": "Adapts style and approach to suit different audiences and business contexts, building trust, rapport and long-term customer relationships. Demonstrates active listening, curiosity and a consultative, customer-focused approach, seeking to understand customer needs, challenges and objectives before recommending solutions, with a focus on customer lifetime value (CLV)."
+    },
+    {
+      "behaviourId": "235acecb-8ae1-4ebb-91c3-c710520568a9",
+      "detail": "Maintains focus, motivation, and composure under pressure, adapting strategies and approaches to overcome obstacles and achieve sales goals. Seeks solutions, learns from challenges, and takes initiative to keep performance on track."
+    },
+    {
+      "behaviourId": "209cad8c-23d7-4cf6-a360-73724dd1db16",
+      "detail": "Demonstrates consistency by maintaining reliable service standards, regularly monitoring performance, and ensuring customer needs are met building trust and long-term relationships."
+    },
+    {
+      "behaviourId": "d057f088-91ee-4054-a9e7-e64dfa702e40",
+      "detail": "Demonstrates commercial focus by working persistently towards agreed sales objectives while protecting customer interests, organisational standards and long-term value."
+    },
+    {
+      "behaviourId": "1280bfc2-93ed-432f-9682-0484479dcb99",
+      "detail": "Commits to ongoing professional development, seeking feedback, reflecting on performance, and applying learning to improve sales effectiveness. Stays curious about emerging products, innovations and digital/AI sales tools that can enhance commercial outcomes.  "
+    },
+    {
+      "behaviourId": "067628da-14c5-4023-b795-a102ee053af2",
+      "detail": "Acts with professionalism, honesty, and transparency in all interactions, aligning sales practices with legal requirements, organisational values, and ethical standards. Embraces equality, diversity, and inclusion in the workplace, safeguarding both personal and organisational integrity."
+    },
+    {
+      "behaviourId": "f436af31-146f-4365-9c04-b1eb1c77bba9",
+      "detail": "Effectively manages time and priorities to maximise productivity, meet deadlines while maintaining quality customer relationships."
+    },
+    {
+      "behaviourId": "c5044c17-db0d-41e2-a3ba-8f67daf7242d",
+      "detail": "Collaborates effectively with colleagues across different departments and functions to achieve shared sales objectives, supporting team goals while contributing individual expertise and maintaining positive working relationships."
+    }
+  ],
+  "skills": [
+    {
+      "skillId": "b16452c2-7fcd-4351-8029-c607288740fe",
+      "detail": "Manage the sales process relevant to their sales role, for example identifying and qualifying prospects, building relationships, delivering tailored presentations, addressing objections and applying appropriate closing techniques."
+    },
+    {
+      "skillId": "c43777ef-b720-4316-82f1-9121302ac509",
+      "detail": "Plan and evaluate sales activities by creating structured multi-channelsales activity plans aligned to personal sales targets and monitoring progress."
+    },
+    {
+      "skillId": "ba464c99-5c85-44c7-978a-7487dda4a32c",
+      "detail": "Select and use approved digital and AI-enabled tools and CRM systems to support research, communication, record-keeping and sales decisions, checking outputs for accuracy, relevance and compliance."
+    },
+    {
+      "skillId": "5b6d3531-3a3d-4b4e-9b9b-e9a8e3444ffc",
+      "detail": "Gather, analyse and apply sales data to identify qualified leads to support sales planning."
+    },
+    {
+      "skillId": "8169c4d4-bdf7-4d15-bcc2-167112a8bebe",
+      "detail": "Prepare and deliver structured in-person and remote sales meetings that identify customer needs, requirements, challenges and priorities."
+    },
+    {
+      "skillId": "7ac66f94-278d-41c2-89f3-bcfc16e3130e",
+      "detail": "Use relevant commercial information to explain the value, cost and business implications of a proposed product, service or solution. "
+    },
+    {
+      "skillId": "e660382c-9bb5-4708-bd5e-71290be9a181",
+      "detail": "Set personal objectives and manage ongoing personal development and effectiveness."
+    },
+    {
+      "skillId": "f3caffc7-412b-4581-8f64-aedf9be61076",
+      "detail": "Evaluate customer requirements, challenges, motivations and organisational priorities to deliver personalised engagement strategies and recommendations to stakeholders involved in purchasing decisions."
+    },
+    {
+      "skillId": "75bc8211-166a-4655-9461-8a2328b3dc7d",
+      "detail": "Manage and monitor customer service relationships to suit different stages of the sales process."
+    },
+    {
+      "skillId": "e6c1ebbe-81fc-4117-a1b5-30865ab84bba",
+      "detail": "Adapt communication methods and channels based on customer feedback, buying or engagement signals, and market conditions to engage existing and new customers."
+    },
+    {
+      "skillId": "0eff5160-ac9a-4d0c-9385-ff509bd2a2a6",
+      "detail": "Manage sales objections to maintain engagement and progress sales opportunities."
+    },
+    {
+      "skillId": "a402e312-72b0-40b2-bc49-e718a03b9496",
+      "detail": "Prepare and deliver customer-focused presentations, demonstrations and proposals that align with buyer needs, requirements and decision-making processes."
+    },
+    {
+      "skillId": "562cb112-80d8-4c58-83b5-862bda85606b",
+      "detail": "Evaluate customer requirements and recommend suitable products, services or solutions, explaining how the recommendation addresses the customer’s priorities."
+    },
+    {
+      "skillId": "4572e67e-e8cd-4680-ace4-197bb6ff7450",
+      "detail": "Negotiate and agree sales within defined commercial parameters, identifying appropriate opportunities to increase value through relevant cross-selling, upselling or bundling. "
+    },
+    {
+      "skillId": "f2a82cb5-de9b-421f-ac7f-ab2b7a456b61",
+      "detail": "Analyse sales reports, performance data and dashboards to identify trends, gaps and areas for improvement."
+    },
+    {
+      "skillId": "7307c77a-121e-4e5e-a2f1-2b79c35d663c",
+      "detail": "Apply consumer protection laws and data protection regulations when conducting sales activities and handling customer information."
+    },
+    {
+      "skillId": "a27e199c-8df7-4e03-a98e-2848e99630c7",
+      "detail": "Demonstrate ethical selling practices through accurate product or service representation, suitable recommendations, transparent pricing and through avoiding misleading claims and inappropriate pressure."
+    },
+    {
+      "skillId": "335034cc-a859-4726-b41b-4e9262f97f7c",
+      "detail": "Collaborate with internal and external specialists to tailor, refine and communicate products, services or solutions to meet customer requirements.  "
+    }
+  ],
   "optionsUnstructuredTemplate": [],
   "proposalApproved": "",
   "standardApproved": "",
-  "standardPublished": "false",
+  "standardPublished": "true",
   "epaApprovalDate": "",
-  "epaPublished": "false",
+  "epaPublished": "true",
   "fundingApprovalDate": "",
-  "eQAProvider": null,
+  "eQAProvider": {
+    "providerName": "Ofqual is the intended EQA provider",
+    "contactName": "",
+    "contactAddress": "Ofqual <br>Earlsdon Park, 53-55 Butts Road, Coventry, CV1 3BH",
+    "contactEmail": "",
+    "webLink": "https://contact.ofqual.gov.uk/"
+  },
   "approvedForDelivery": "",
   "integratedApprenticeship": null,
-  "integration": null,
+  "integration": "None",
   "integratedDegree": "",
-  "tbReference": "",
+  "tbReference": "TB0921",
   "tbMainContact": "skills.england@dwp.gov.uk",
-  "involvedEmployers": "",
+  "involvedEmployers": "Adare SEC, Aptem, Bentley, BMS Progress, Cambridge Spark, Electrical Distributors' Association, HSS The Hire Service Company, Institute for Sales Professionals, JCB, Kuehne-Nagel, Lumenata, Mesma, OneAdvanced, Pareto, RideTandem, Royal Mail, Serco, TACS Training",
   "otherInvolvedStakeholders": "",
   "regulated": false,
   "regulatedBody": "",
   "coreAndOptions": false,
-  "typicalJobTitles": [],
+  "typicalJobTitles": [
+    "Inbound telesales",
+    "Retail sales assistant",
+    "Sales advisor",
+    "Sales development representative",
+    "Salesperson",
+    "Tele sales marketer",
+    "Trade supplier (sales)"
+  ],
   "greenJobTitles": [],
   "englishAndMathsQualifications": "&lt;p&gt;English and maths qualifications must be completed in line with the &lt;a rel=&quot;noopener&quot; href=&quot;https://www.gov.uk/guidance/apprenticeship-funding-rules&quot; target=&quot;_blank&quot;&gt;apprenticeship funding rules&lt;/a&gt;.&lt;/p&gt;",
   "reviewDetails": "this apprenticeship will be reviewed in accordance with our change request policy.",
@@ -62,20 +297,344 @@
   "cluster": "Business sales support",
   "clusterId": "278",
   "clusterDescription": "Provide support to sales teams/functions, meet business sales targets.",
-  "createdDate": "2025-05-20T08:26:20 +00:00",
-  "lastUpdated": "",
+  "createdDate": "2026-12-04T14:11:22 +00:00",
+  "lastUpdated": "2026-12-04T00:00:00 +00:00",
   "occupationalStandardApprovalDate": null,
   "banners": "",
-  "occupationCode": "OCC1495",
+  "occupationCode": "OCC1500",
   "occupationalStandardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st1495?view=standard#OccupationalStandard",
   "standardPageUrl": "https://skillsengland.education.gov.uk/apprenticeships/st1495",
   "qualifications": [],
-  "professionalRecognition": [],
-  "duties": [],
+  "professionalRecognition": [
+    {
+      "bodyName": "Institute of Sales Professionals (ISP)",
+      "level": "Level 3. Enrolment onto this apprenticeship entitles you to membership to the ISP throughout your apprenticeship.",
+      "isPartial": "full",
+      "partialFreeText": ""
+    }
+  ],
+  "duties": [
+    {
+      "dutyID": "2b1bb576-d4d1-4ddc-aa8b-d8ec9349b426",
+      "dutyDetail": "Manage and support the end-to-end sales process to contribute to organisational success.",
+      "isThisACoreDuty": 1,
+      "mappedBehaviour": [
+        "e5c9266c-756a-4d70-be76-d8e646180f6c",
+        "235acecb-8ae1-4ebb-91c3-c710520568a9",
+        "067628da-14c5-4023-b795-a102ee053af2",
+        "f436af31-146f-4365-9c04-b1eb1c77bba9",
+        "c5044c17-db0d-41e2-a3ba-8f67daf7242d"
+      ],
+      "mappedKnowledge": [
+        "1b50aca1-6573-4aa6-9a1f-c97edd7b3497",
+        "1d2b8b60-5426-4511-ab06-40b5ecce2bef",
+        "5c58eb04-907b-465b-85da-6ead5238a95a",
+        "ea1d9282-0c08-4320-880c-a28efafd99e8",
+        "23e1b805-eb02-4a75-ad72-59487055d53a",
+        "1a6b73bf-8e33-4efb-b535-caac4197243b",
+        "ba8072e4-bf39-43e5-b5b3-16a3a7103835",
+        "54a22c5c-7844-4ec6-a32d-2b3a080c19bd",
+        "a36d69f4-173b-4da6-8f06-eff7c171730e",
+        "8b01afd4-7656-4942-8803-1d2ac71d88aa",
+        "7c09f51a-646e-4b68-9bae-1c4c9b83914a",
+        "3815f481-3678-4dfa-b41a-ba499d379e8f",
+        "9a974c4d-de14-4e48-8e8e-a685eebb0a82",
+        "6f42e215-d82c-4aa1-bdda-6eb7d34a1efc",
+        "fbc74334-8151-42a7-af34-81e3da30d578",
+        "2cfd6b2f-32c3-4f36-95bd-3979c26c9baf",
+        "a21d34ac-2e66-4918-b61e-551a485af689",
+        "c9132ca4-2c94-438a-b3c7-7684f2eec2a9"
+      ],
+      "mappedOptions": [],
+      "mappedSkills": [
+        "b16452c2-7fcd-4351-8029-c607288740fe",
+        "c43777ef-b720-4316-82f1-9121302ac509",
+        "ba464c99-5c85-44c7-978a-7487dda4a32c",
+        "5b6d3531-3a3d-4b4e-9b9b-e9a8e3444ffc",
+        "7ac66f94-278d-41c2-89f3-bcfc16e3130e",
+        "e660382c-9bb5-4708-bd5e-71290be9a181",
+        "f3caffc7-412b-4581-8f64-aedf9be61076",
+        "75bc8211-166a-4655-9461-8a2328b3dc7d",
+        "0eff5160-ac9a-4d0c-9385-ff509bd2a2a6",
+        "a402e312-72b0-40b2-bc49-e718a03b9496",
+        "4572e67e-e8cd-4680-ace4-197bb6ff7450",
+        "f2a82cb5-de9b-421f-ac7f-ab2b7a456b61",
+        "7307c77a-121e-4e5e-a2f1-2b79c35d663c",
+        "a27e199c-8df7-4e03-a98e-2848e99630c7",
+        "335034cc-a859-4726-b41b-4e9262f97f7c"
+      ],
+      "criteriaForMeasuringPerformance": ""
+    },
+    {
+      "dutyID": "b2a4ef97-926a-49ad-83db-4a0863086fad",
+      "dutyDetail": "Work to sales targets, key performance indicators and metrics in line with the fundamental principles of the sales cycle.",
+      "isThisACoreDuty": 1,
+      "mappedBehaviour": [
+        "235acecb-8ae1-4ebb-91c3-c710520568a9",
+        "067628da-14c5-4023-b795-a102ee053af2",
+        "f436af31-146f-4365-9c04-b1eb1c77bba9"
+      ],
+      "mappedKnowledge": [
+        "1d2b8b60-5426-4511-ab06-40b5ecce2bef",
+        "5c58eb04-907b-465b-85da-6ead5238a95a",
+        "23e1b805-eb02-4a75-ad72-59487055d53a",
+        "ba8072e4-bf39-43e5-b5b3-16a3a7103835",
+        "54a22c5c-7844-4ec6-a32d-2b3a080c19bd",
+        "a36d69f4-173b-4da6-8f06-eff7c171730e",
+        "8b01afd4-7656-4942-8803-1d2ac71d88aa",
+        "9a974c4d-de14-4e48-8e8e-a685eebb0a82",
+        "6f42e215-d82c-4aa1-bdda-6eb7d34a1efc",
+        "fbc74334-8151-42a7-af34-81e3da30d578",
+        "f1db026b-231f-4d6d-afa0-7b4cd0bab0a0",
+        "2cfd6b2f-32c3-4f36-95bd-3979c26c9baf",
+        "a21d34ac-2e66-4918-b61e-551a485af689",
+        "c9132ca4-2c94-438a-b3c7-7684f2eec2a9"
+      ],
+      "mappedOptions": [],
+      "mappedSkills": [
+        "b16452c2-7fcd-4351-8029-c607288740fe",
+        "c43777ef-b720-4316-82f1-9121302ac509",
+        "ba464c99-5c85-44c7-978a-7487dda4a32c",
+        "7ac66f94-278d-41c2-89f3-bcfc16e3130e",
+        "e660382c-9bb5-4708-bd5e-71290be9a181",
+        "f3caffc7-412b-4581-8f64-aedf9be61076",
+        "0eff5160-ac9a-4d0c-9385-ff509bd2a2a6",
+        "562cb112-80d8-4c58-83b5-862bda85606b",
+        "4572e67e-e8cd-4680-ace4-197bb6ff7450",
+        "f2a82cb5-de9b-421f-ac7f-ab2b7a456b61",
+        "335034cc-a859-4726-b41b-4e9262f97f7c"
+      ],
+      "criteriaForMeasuringPerformance": ""
+    },
+    {
+      "dutyID": "0319f345-b220-4d43-a797-947f5b03fc1d",
+      "dutyDetail": "Engage with prospects and customers through targeted outreach and personalised communication to develop understanding of their needs, build long-term relationships and ensure a positive customer experience.",
+      "isThisACoreDuty": 1,
+      "mappedBehaviour": [
+        "5ea0a2df-0ade-4862-863d-aceafabcdd2c",
+        "209cad8c-23d7-4cf6-a360-73724dd1db16",
+        "d057f088-91ee-4054-a9e7-e64dfa702e40",
+        "067628da-14c5-4023-b795-a102ee053af2"
+      ],
+      "mappedKnowledge": [
+        "b6b4b010-45ce-4a4a-ba3d-2757ccd59219",
+        "ea1d9282-0c08-4320-880c-a28efafd99e8",
+        "1ef29ce2-88a5-471c-bb00-2d101df4bf62",
+        "1a6b73bf-8e33-4efb-b535-caac4197243b",
+        "ba8072e4-bf39-43e5-b5b3-16a3a7103835",
+        "86a89508-ae44-4659-aec1-25f9d02cac18",
+        "54a22c5c-7844-4ec6-a32d-2b3a080c19bd",
+        "5feb9928-fd10-4f27-8308-f78cc619c226",
+        "a36d69f4-173b-4da6-8f06-eff7c171730e",
+        "6f42e215-d82c-4aa1-bdda-6eb7d34a1efc",
+        "fbc74334-8151-42a7-af34-81e3da30d578",
+        "f1db026b-231f-4d6d-afa0-7b4cd0bab0a0",
+        "1d222a5f-e0af-4845-80d1-bcea2458fd34",
+        "c9132ca4-2c94-438a-b3c7-7684f2eec2a9"
+      ],
+      "mappedOptions": [],
+      "mappedSkills": [
+        "b16452c2-7fcd-4351-8029-c607288740fe",
+        "ba464c99-5c85-44c7-978a-7487dda4a32c",
+        "8169c4d4-bdf7-4d15-bcc2-167112a8bebe",
+        "7ac66f94-278d-41c2-89f3-bcfc16e3130e",
+        "f3caffc7-412b-4581-8f64-aedf9be61076",
+        "75bc8211-166a-4655-9461-8a2328b3dc7d",
+        "e6c1ebbe-81fc-4117-a1b5-30865ab84bba",
+        "0eff5160-ac9a-4d0c-9385-ff509bd2a2a6",
+        "a402e312-72b0-40b2-bc49-e718a03b9496",
+        "562cb112-80d8-4c58-83b5-862bda85606b",
+        "4572e67e-e8cd-4680-ace4-197bb6ff7450",
+        "7307c77a-121e-4e5e-a2f1-2b79c35d663c",
+        "a27e199c-8df7-4e03-a98e-2848e99630c7",
+        "335034cc-a859-4726-b41b-4e9262f97f7c"
+      ],
+      "criteriaForMeasuringPerformance": ""
+    },
+    {
+      "dutyID": "41a4dfc3-4945-4a36-aa6f-45edd5e8f5f2",
+      "dutyDetail": "Generate, qualify and nurture leads based on customer needs and potential to ensure and manage opportunities.",
+      "isThisACoreDuty": 1,
+      "mappedBehaviour": [
+        "5ea0a2df-0ade-4862-863d-aceafabcdd2c",
+        "209cad8c-23d7-4cf6-a360-73724dd1db16",
+        "d057f088-91ee-4054-a9e7-e64dfa702e40",
+        "067628da-14c5-4023-b795-a102ee053af2"
+      ],
+      "mappedKnowledge": [
+        "1d2b8b60-5426-4511-ab06-40b5ecce2bef",
+        "b6b4b010-45ce-4a4a-ba3d-2757ccd59219",
+        "ea1d9282-0c08-4320-880c-a28efafd99e8",
+        "1ef29ce2-88a5-471c-bb00-2d101df4bf62",
+        "1a6b73bf-8e33-4efb-b535-caac4197243b",
+        "86a89508-ae44-4659-aec1-25f9d02cac18",
+        "54a22c5c-7844-4ec6-a32d-2b3a080c19bd",
+        "5feb9928-fd10-4f27-8308-f78cc619c226",
+        "a36d69f4-173b-4da6-8f06-eff7c171730e",
+        "8b01afd4-7656-4942-8803-1d2ac71d88aa",
+        "6f42e215-d82c-4aa1-bdda-6eb7d34a1efc",
+        "fbc74334-8151-42a7-af34-81e3da30d578",
+        "f1db026b-231f-4d6d-afa0-7b4cd0bab0a0",
+        "2cfd6b2f-32c3-4f36-95bd-3979c26c9baf",
+        "1d222a5f-e0af-4845-80d1-bcea2458fd34",
+        "c9132ca4-2c94-438a-b3c7-7684f2eec2a9"
+      ],
+      "mappedOptions": [],
+      "mappedSkills": [
+        "b16452c2-7fcd-4351-8029-c607288740fe",
+        "ba464c99-5c85-44c7-978a-7487dda4a32c",
+        "5b6d3531-3a3d-4b4e-9b9b-e9a8e3444ffc",
+        "8169c4d4-bdf7-4d15-bcc2-167112a8bebe",
+        "7ac66f94-278d-41c2-89f3-bcfc16e3130e",
+        "f3caffc7-412b-4581-8f64-aedf9be61076",
+        "75bc8211-166a-4655-9461-8a2328b3dc7d",
+        "e6c1ebbe-81fc-4117-a1b5-30865ab84bba",
+        "0eff5160-ac9a-4d0c-9385-ff509bd2a2a6",
+        "a402e312-72b0-40b2-bc49-e718a03b9496",
+        "562cb112-80d8-4c58-83b5-862bda85606b",
+        "4572e67e-e8cd-4680-ace4-197bb6ff7450",
+        "f2a82cb5-de9b-421f-ac7f-ab2b7a456b61",
+        "a27e199c-8df7-4e03-a98e-2848e99630c7",
+        "335034cc-a859-4726-b41b-4e9262f97f7c"
+      ],
+      "criteriaForMeasuringPerformance": ""
+    },
+    {
+      "dutyID": "efbb40a3-1e43-4536-aff8-7ad162c9cbce",
+      "dutyDetail": "Maximise sales potential to support revenue growth and overall sales goals.",
+      "isThisACoreDuty": 1,
+      "mappedBehaviour": [
+        "d057f088-91ee-4054-a9e7-e64dfa702e40",
+        "1280bfc2-93ed-432f-9682-0484479dcb99",
+        "067628da-14c5-4023-b795-a102ee053af2",
+        "f436af31-146f-4365-9c04-b1eb1c77bba9",
+        "c5044c17-db0d-41e2-a3ba-8f67daf7242d"
+      ],
+      "mappedKnowledge": [
+        "1d2b8b60-5426-4511-ab06-40b5ecce2bef",
+        "5c58eb04-907b-465b-85da-6ead5238a95a",
+        "b6b4b010-45ce-4a4a-ba3d-2757ccd59219",
+        "23e1b805-eb02-4a75-ad72-59487055d53a",
+        "1a6b73bf-8e33-4efb-b535-caac4197243b",
+        "ba8072e4-bf39-43e5-b5b3-16a3a7103835",
+        "54a22c5c-7844-4ec6-a32d-2b3a080c19bd",
+        "a36d69f4-173b-4da6-8f06-eff7c171730e",
+        "8b01afd4-7656-4942-8803-1d2ac71d88aa",
+        "9a974c4d-de14-4e48-8e8e-a685eebb0a82",
+        "6f42e215-d82c-4aa1-bdda-6eb7d34a1efc",
+        "fbc74334-8151-42a7-af34-81e3da30d578",
+        "f1db026b-231f-4d6d-afa0-7b4cd0bab0a0",
+        "2cfd6b2f-32c3-4f36-95bd-3979c26c9baf"
+      ],
+      "mappedOptions": [],
+      "mappedSkills": [
+        "c43777ef-b720-4316-82f1-9121302ac509",
+        "ba464c99-5c85-44c7-978a-7487dda4a32c",
+        "5b6d3531-3a3d-4b4e-9b9b-e9a8e3444ffc",
+        "7ac66f94-278d-41c2-89f3-bcfc16e3130e",
+        "e660382c-9bb5-4708-bd5e-71290be9a181",
+        "f3caffc7-412b-4581-8f64-aedf9be61076",
+        "75bc8211-166a-4655-9461-8a2328b3dc7d",
+        "0eff5160-ac9a-4d0c-9385-ff509bd2a2a6",
+        "a402e312-72b0-40b2-bc49-e718a03b9496",
+        "4572e67e-e8cd-4680-ace4-197bb6ff7450",
+        "f2a82cb5-de9b-421f-ac7f-ab2b7a456b61",
+        "335034cc-a859-4726-b41b-4e9262f97f7c"
+      ],
+      "criteriaForMeasuringPerformance": ""
+    },
+    {
+      "dutyID": "13398aa0-896d-495b-9e16-d04f4c5afb24",
+      "dutyDetail": "Comply with the laws and regulatory frameworks that affect selling and ensure ethical selling practices",
+      "isThisACoreDuty": 1,
+      "mappedBehaviour": [
+        "5ea0a2df-0ade-4862-863d-aceafabcdd2c",
+        "235acecb-8ae1-4ebb-91c3-c710520568a9",
+        "209cad8c-23d7-4cf6-a360-73724dd1db16",
+        "d057f088-91ee-4054-a9e7-e64dfa702e40",
+        "1280bfc2-93ed-432f-9682-0484479dcb99",
+        "067628da-14c5-4023-b795-a102ee053af2",
+        "c5044c17-db0d-41e2-a3ba-8f67daf7242d"
+      ],
+      "mappedKnowledge": [
+        "1ef29ce2-88a5-471c-bb00-2d101df4bf62",
+        "ba8072e4-bf39-43e5-b5b3-16a3a7103835",
+        "86a89508-ae44-4659-aec1-25f9d02cac18",
+        "54a22c5c-7844-4ec6-a32d-2b3a080c19bd",
+        "a36d69f4-173b-4da6-8f06-eff7c171730e",
+        "7c09f51a-646e-4b68-9bae-1c4c9b83914a",
+        "3815f481-3678-4dfa-b41a-ba499d379e8f",
+        "6f42e215-d82c-4aa1-bdda-6eb7d34a1efc",
+        "f1db026b-231f-4d6d-afa0-7b4cd0bab0a0",
+        "a21d34ac-2e66-4918-b61e-551a485af689",
+        "c9132ca4-2c94-438a-b3c7-7684f2eec2a9"
+      ],
+      "mappedOptions": [],
+      "mappedSkills": [
+        "ba464c99-5c85-44c7-978a-7487dda4a32c",
+        "5b6d3531-3a3d-4b4e-9b9b-e9a8e3444ffc",
+        "7ac66f94-278d-41c2-89f3-bcfc16e3130e",
+        "e660382c-9bb5-4708-bd5e-71290be9a181",
+        "f3caffc7-412b-4581-8f64-aedf9be61076",
+        "e6c1ebbe-81fc-4117-a1b5-30865ab84bba",
+        "f2a82cb5-de9b-421f-ac7f-ab2b7a456b61",
+        "7307c77a-121e-4e5e-a2f1-2b79c35d663c",
+        "a27e199c-8df7-4e03-a98e-2848e99630c7",
+        "335034cc-a859-4726-b41b-4e9262f97f7c"
+      ],
+      "criteriaForMeasuringPerformance": ""
+    },
+    {
+      "dutyID": "473dd6a0-b804-49a6-b15b-bb08cbdfc07b",
+      "dutyDetail": "Implement effective self-management processes and tools when operating in sales and dealing with customers.",
+      "isThisACoreDuty": 1,
+      "mappedBehaviour": [
+        "e5c9266c-756a-4d70-be76-d8e646180f6c",
+        "5ea0a2df-0ade-4862-863d-aceafabcdd2c",
+        "235acecb-8ae1-4ebb-91c3-c710520568a9",
+        "209cad8c-23d7-4cf6-a360-73724dd1db16",
+        "d057f088-91ee-4054-a9e7-e64dfa702e40",
+        "1280bfc2-93ed-432f-9682-0484479dcb99",
+        "067628da-14c5-4023-b795-a102ee053af2",
+        "f436af31-146f-4365-9c04-b1eb1c77bba9"
+      ],
+      "mappedKnowledge": [
+        "1d2b8b60-5426-4511-ab06-40b5ecce2bef",
+        "ea1d9282-0c08-4320-880c-a28efafd99e8",
+        "23e1b805-eb02-4a75-ad72-59487055d53a",
+        "1ef29ce2-88a5-471c-bb00-2d101df4bf62",
+        "1a6b73bf-8e33-4efb-b535-caac4197243b",
+        "ba8072e4-bf39-43e5-b5b3-16a3a7103835",
+        "86a89508-ae44-4659-aec1-25f9d02cac18",
+        "5feb9928-fd10-4f27-8308-f78cc619c226",
+        "a36d69f4-173b-4da6-8f06-eff7c171730e",
+        "7c09f51a-646e-4b68-9bae-1c4c9b83914a",
+        "6f42e215-d82c-4aa1-bdda-6eb7d34a1efc",
+        "1d222a5f-e0af-4845-80d1-bcea2458fd34",
+        "a21d34ac-2e66-4918-b61e-551a485af689"
+      ],
+      "mappedOptions": [],
+      "mappedSkills": [
+        "b16452c2-7fcd-4351-8029-c607288740fe",
+        "c43777ef-b720-4316-82f1-9121302ac509",
+        "ba464c99-5c85-44c7-978a-7487dda4a32c",
+        "5b6d3531-3a3d-4b4e-9b9b-e9a8e3444ffc",
+        "8169c4d4-bdf7-4d15-bcc2-167112a8bebe",
+        "e660382c-9bb5-4708-bd5e-71290be9a181",
+        "f3caffc7-412b-4581-8f64-aedf9be61076",
+        "75bc8211-166a-4655-9461-8a2328b3dc7d",
+        "e6c1ebbe-81fc-4117-a1b5-30865ab84bba",
+        "562cb112-80d8-4c58-83b5-862bda85606b",
+        "7307c77a-121e-4e5e-a2f1-2b79c35d663c",
+        "335034cc-a859-4726-b41b-4e9262f97f7c"
+      ],
+      "criteriaForMeasuringPerformance": ""
+    }
+  ],
   "options": [],
   "regulationDetail": [],
   "optionsUnstructuredKsbMapping": [],
   "careerStarter": false,
   "coronationEmblem": false,
-  "publishDate": "2025-05-20T08:26:20.283"
+  "publishDate": "2026-12-04T00:00:00"
 }
