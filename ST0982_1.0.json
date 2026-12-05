@@ -11,9 +11,9 @@
   "qualificationStandardUrl": null,
   "versionNumber": "1.0",
   "change": "Approved for delivery",
-  "changedDate": "2024-09-06T00:00:00",
+  "changedDate": "2026-12-04T00:00:00",
   "earliestStartDate": "2024-08-22T00:00:00",
-  "latestStartDate": null,
+  "latestStartDate": "2027-05-13T00:00:00",
   "latestEndDate": null,
   "overviewOfRole": "Make both mass-produced products and individually designed furniture and manufacture the various components needed to produce fitted kitchens, bathrooms or bedrooms.",
   "level": 2,
@@ -376,7 +376,7 @@
   "clusterId": "262",
   "clusterDescription": "Assemble and construct complex engineering products",
   "createdDate": "2024-07-08T11:47:23 +00:00",
-  "lastUpdated": "2024-09-06T00:00:00 +00:00",
+  "lastUpdated": "2026-12-04T00:00:00 +00:00",
   "occupationalStandardApprovalDate": "2024-08-22T00:00:00 +00:00",
   "banners": "",
   "occupationCode": "OCC0982",
@@ -1077,5 +1077,5 @@
   "optionsUnstructuredKsbMapping": [],
   "careerStarter": false,
   "coronationEmblem": false,
-  "publishDate": "2024-09-06T00:00:00"
+  "publishDate": "2027-05-13T00:00:00"
 }
