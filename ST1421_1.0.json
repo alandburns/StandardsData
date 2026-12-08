@@ -11,9 +11,9 @@
   "qualificationStandardUrl": null,
   "versionNumber": "1.0",
   "change": "Approved for delivery",
-  "changedDate": "2024-09-10T00:00:00",
+  "changedDate": "2026-12-07T00:00:00",
   "earliestStartDate": "2024-08-20T00:00:00",
-  "latestStartDate": null,
+  "latestStartDate": "2027-03-24T00:00:00",
   "latestEndDate": null,
   "overviewOfRole": "Manage resourcing activities that drive the recruitment of candidates and matching them to temporary, fixed term, or permanent job positions within an organisation. They manage the end-to-end recruitment process which typically involves planning, identifying, attracting, assessing, shortlisting, and onboarding candidates to fulfil the current and future requirements of the organisation.",
   "level": 3,
@@ -298,7 +298,7 @@
   "clusterId": "96",
   "clusterDescription": "Provision of largely transactional human resource services e.g. recruitment, HR administration, rewards and recognition, training and development, etc",
   "createdDate": "2024-08-20T13:16:20 +00:00",
-  "lastUpdated": "2024-09-10T00:00:00 +00:00",
+  "lastUpdated": "2026-12-07T00:00:00 +00:00",
   "occupationalStandardApprovalDate": "2024-08-20T00:00:00 +00:00",
   "banners": "",
   "occupationCode": "OCC1421",
@@ -855,5 +855,5 @@
   "optionsUnstructuredKsbMapping": [],
   "careerStarter": false,
   "coronationEmblem": false,
-  "publishDate": "2024-09-10T00:00:00"
+  "publishDate": "2027-03-24T00:00:00"
 }
