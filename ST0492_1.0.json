@@ -11,7 +11,7 @@
   "qualificationStandardUrl": null,
   "versionNumber": "1.0",
   "change": "Approved for delivery",
-  "changedDate": "2026-01-08T00:00:00",
+  "changedDate": "2026-12-07T00:00:00",
   "earliestStartDate": "2018-03-27T00:00:00",
   "latestStartDate": null,
   "latestEndDate": null,
@@ -219,9 +219,9 @@
   "clusterId": null,
   "clusterDescription": null,
   "createdDate": "2017-11-14T17:09:27 +00:00",
-  "lastUpdated": "2026-01-08T00:00:00 +00:00",
+  "lastUpdated": "2026-12-07T00:00:00 +00:00",
   "occupationalStandardApprovalDate": "2018-03-27T00:00:00 +00:00",
-  "banners": "A temporary dispensation has been applied to the ST0492 end-point assessment plan version AP01 for this apprenticeship. The dispensation will remain live until the apprentices identified in the dispensation request have completed their EPA, including any resits and retakes, it will then be withdrawn.; This revised version of this apprenticeship has been agreed and is available for information. It will be approved for delivery and replace the current version for new starts following a notice period that will be decided when the revised funding band is agreed.",
+  "banners": "This revised version of this apprenticeship has been agreed and is available for information. It will be approved for delivery and replace the current version for new starts following a notice period that will be decided when the revised funding band is agreed.",
   "occupationCode": "OCC0492",
   "occupationalStandardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0492-v1-0?view=standard#OccupationalStandard",
   "standardPageUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0492-v1-0",
@@ -330,5 +330,5 @@
   ],
   "careerStarter": false,
   "coronationEmblem": false,
-  "publishDate": "2026-01-08T00:00:00"
+  "publishDate": "2026-12-07T00:00:00"
 }
