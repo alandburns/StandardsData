@@ -11,9 +11,9 @@
   "qualificationStandardUrl": null,
   "versionNumber": "1.1",
   "change": "Occupational standard, end-point assessment and funding band revised",
-  "changedDate": "2025-03-05T00:00:00",
+  "changedDate": "2026-12-07T00:00:00",
   "earliestStartDate": "2025-02-28T00:00:00",
-  "latestStartDate": null,
+  "latestStartDate": "2027-05-03T00:00:00",
   "latestEndDate": null,
   "overviewOfRole": "",
   "level": 6,
@@ -304,7 +304,7 @@
   "clusterId": "40",
   "clusterDescription": "Building/structure design, research, commercial cost management, contracts management with a wide range of knowledge of current technology developments and options, contracts, procurement and tracking. Consults with clients to determine functional and spatial requirements of new or renovated structures",
   "createdDate": "2025-08-26T13:24:08 +00:00",
-  "lastUpdated": "2025-03-05T00:00:00 +00:00",
+  "lastUpdated": "2026-12-07T00:00:00 +00:00",
   "occupationalStandardApprovalDate": "2017-10-04T00:00:00 +00:00",
   "banners": "",
   "occupationCode": "OCC0372",
@@ -701,5 +701,5 @@
   "optionsUnstructuredKsbMapping": [],
   "careerStarter": false,
   "coronationEmblem": false,
-  "publishDate": "2025-03-05T00:00:00"
+  "publishDate": "2027-05-03T00:00:00"
 }
