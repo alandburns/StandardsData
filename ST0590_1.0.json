@@ -11,9 +11,9 @@
   "qualificationStandardUrl": null,
   "versionNumber": "1.0",
   "change": "Approved for delivery",
-  "changedDate": "2026-09-15T00:00:00",
+  "changedDate": "2026-12-07T00:00:00",
   "earliestStartDate": "2020-02-03T00:00:00",
-  "latestStartDate": null,
+  "latestStartDate": "2027-06-24T00:00:00",
   "latestEndDate": null,
   "overviewOfRole": "Enable access and enjoyment of cultural heritage by public and other audiences now and in the future.",
   "level": 6,
@@ -368,7 +368,7 @@
   "clusterId": "183",
   "clusterDescription": "Manage the physical and digital preservation of collections of cultural collections",
   "createdDate": "2017-11-14T17:10:29 +00:00",
-  "lastUpdated": "2026-09-15T00:00:00 +00:00",
+  "lastUpdated": "2026-12-07T00:00:00 +00:00",
   "occupationalStandardApprovalDate": "2020-02-03T00:00:00 +00:00",
   "banners": "This apprenticeship standard is approved for delivery by Skills England. However, starts on the apprenticeship will only be possible once a suitable assessment organisation is in place. Once an assessment organisation is in place, funding for apprentice starts will be permitted and this message will be removed.",
   "occupationCode": "OCC0590",
@@ -382,5 +382,5 @@
   "optionsUnstructuredKsbMapping": [],
   "careerStarter": false,
   "coronationEmblem": false,
-  "publishDate": "2026-09-15T00:00:00"
+  "publishDate": "2027-06-24T00:00:00"
 }
