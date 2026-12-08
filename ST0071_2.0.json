@@ -1,0 +1,501 @@
+{
+  "templateType": "Occupational Standard",
+  "shortAssessment": true,
+  "larsCode": 278,
+  "referenceNumber": "ST0071",
+  "learningAimClassCode": "",
+  "title": "Customer service specialist",
+  "status": "In development",
+  "approvedForDeliveryPausedStarts": null,
+  "url": "https://skillsengland.education.gov.uk/api/apprenticeshipstandards/ST0071",
+  "qualificationStandardUrl": null,
+  "versionNumber": "",
+  "change": "Occupational standard and assessment plan revised.",
+  "changedDate": "2026-12-07T00:00:00",
+  "earliestStartDate": null,
+  "latestStartDate": null,
+  "latestEndDate": null,
+  "overviewOfRole": "Dealing with customer queries, issues and complaints.",
+  "level": 3,
+  "ePALength": 0,
+  "typicalDuration": 15,
+  "minimumHoursForCompliance": "348",
+  "maxFunding": 0,
+  "maxFundingAdditionalInformation": "",
+  "route": "Sales, marketing and procurement",
+  "keywords": [
+    "Customer service specialist",
+    "Customer service",
+    "service",
+    "sales",
+    "business",
+    "complaints",
+    "procurement"
+  ],
+  "jobRoles": [
+    "Client services executive",
+    "Customer experience lead",
+    "Customer relationship officer",
+    "Customer service specialist",
+    "Customer support analyst",
+    "Escalation adviser",
+    "Resolution specialist",
+    "Service quality coordinator"
+  ],
+  "entryRequirements": "",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0071-in-revision?view=epa",
+  "ssa1": "15 Business, Administration, Finance and Law",
+  "ssa2": "15.3 Business management",
+  "version": "2.0",
+  "standardInformation": "&lt;p&gt;&lt;strong&gt;Role / Occupation: &lt;/strong&gt;Customer Service Specialist&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Overview: &lt;/strong&gt;The main purpose of a customer service specialist is to be a ‘professional’ for direct customer support within all sectors and organisation types. You are an advocate of Customer Service who acts as a referral point for dealing with more complex or technical customer requests, complaints, and queries. You are often an escalation point for complicated or ongoing customer problems. As an expert in your organisation’s products and/or services, you share knowledge with your wider team and colleagues. You gather and analyse data and customer information that influences change and improvements in service. Utilising both organisational and generic IT systems to carry out your role with an awareness of other digital technologies. This could be in many types of environment including contact centres, retail, webchat, service industry or any customer service point.&lt;/p&gt;\n&lt;h3&gt;&lt;strong&gt;Knowledge&lt;/strong&gt;&lt;/h3&gt;\n&lt;p&gt;&lt;strong&gt;Business Knowledge and Understanding&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Understand what continuous improvement means in a service environment and how your recommendations for change impact your organisation&lt;/li&gt;\n&lt;li&gt;Understand the impact your service provision has on the wider organisation and the value it adds&lt;/li&gt;\n&lt;li&gt;Understand your organisation’s current business strategy in relation to customers and make recommendations for its future&lt;/li&gt;\n&lt;li&gt;Understand the principles and benefits of being able to think about the future when taking action or making service related decisions&lt;/li&gt;\n&lt;li&gt;Understand a range of leadership styles and apply them successfully in a customer service environment&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Customer Journey knowledge&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Understand and critically evaluate the possible journeys of your customers, including challenges and the end-to-end experience&lt;/li&gt;\n&lt;li&gt;Understand the reasons why customer issues and complex situations sometimes need referral or escalation for specialist attention&lt;/li&gt;\n&lt;li&gt;Understand the underpinning business processes that support you in bringing about the best outcome for customers and your organisation&lt;/li&gt;\n&lt;li&gt;Understand commercial factors and authority limits for delivering the required customer experience&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Knowing your customers and their needs/ Customer Insight&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Know your internal and external customers and how their behaviour may require different approaches from you&lt;/li&gt;\n&lt;li&gt;Understand how to analyse, use and present a range of information to provide customer insight&lt;/li&gt;\n&lt;li&gt;Understand what drives loyalty, retention and satisfaction and how they impact on your organisation&lt;/li&gt;\n&lt;li&gt;Understand different customer types and the role of emotions in bringing about a successful outcome&lt;/li&gt;\n&lt;li&gt;Understand how customer expectations can differ between cultures, ages and social profiles&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Customer service culture and environment awareness&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Keep current, knowledge and understanding of regulatory considerations, drivers and impacts in relation to how you deliver for customers&lt;/li&gt;\n&lt;li&gt;Understand your business environment and culture and the position of customer service within it&lt;/li&gt;\n&lt;li&gt;Understand your organisation structure and what role each department needs to play in delivering Customer Service and what the consequences are should things go wrong&lt;/li&gt;\n&lt;li&gt;Understand how to find and use industry best practice to enhance your own knowledge&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h3&gt;&lt;strong&gt;Skills&lt;/strong&gt;&lt;/h3&gt;\n&lt;p&gt;&lt;strong&gt;Business-focused service delivery&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Demonstrate a continuous improvement and future focussed approach to customer service delivery including decision making and providing recommendations or advice&lt;/li&gt;\n&lt;li&gt;Resolve complex issues by being able to choose from and successfully apply a wide range of approaches&lt;/li&gt;\n&lt;li&gt;Find solutions that meet your organisations needs as well as the customer requirements&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Providing a positive customer experience&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Through advanced questioning, listening and summarising negotiate mutually beneficial outcomes&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;- Providing a positive customer experience (cont.)&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Manage challenging and complicated situations within your level of authority and make recommendations to enable and deliver change to service or strategy&lt;/li&gt;\n&lt;li&gt;Use clear explanations, provide options and solutions to influence and help customers make choices and agree next steps&lt;/li&gt;\n&lt;li&gt;Explore and interpret the customer experience to inform and influence achieving a positive result for customer satisfaction&lt;/li&gt;\n&lt;li&gt;Demonstrate a cost conscious mind-set when meeting customer and the business needs&lt;/li&gt;\n&lt;li&gt;Identifying where highs and lows of the customer journey produce a range of emotions in the customer&lt;/li&gt;\n&lt;li&gt;Use written and verbal communication to simplify and provide complex information in a way that supports positive customer outcome in the relevant format&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Working with your customers / customer insights&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Proactively gather customer feedback, through a variety of methods. Critically analyse, and evaluate the meaning, implication and facts and act upon it&lt;/li&gt;\n&lt;li&gt;Analyse your customer types, to identify or anticipate their potential needs and expectations when providing your service&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Customer service performance&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Maintain a positive relationship even when you are unable to deliver the customer’s expected outcome&lt;/li&gt;\n&lt;li&gt;When managing referrals or escalations take into account historical interactions and challenges to determine next steps&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Service improvement&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Analyse the end to end service experience, seeking input from others where required, supporting development of solutions&lt;/li&gt;\n&lt;li&gt;Make recommendations based on your findings to enable improvement&lt;/li&gt;\n&lt;li&gt;Make recommendations and implement where possible, changes in line with new and relevant legislation, regulations and industry best practice&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h3&gt;&lt;strong&gt;Behaviours / Attitude&lt;/strong&gt;&lt;/h3&gt;\n&lt;p&gt;&lt;strong&gt;Develop self&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Proactively keep your service, industry and best practice knowledge and skills up-to-date&lt;/li&gt;\n&lt;li&gt;Consider personal goals related to service and take action towards achieving them&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Ownership/ Responsibility&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Personally commit to and take ownership for actions to resolve customer issues to the satisfaction of the customer and your organisation&lt;/li&gt;\n&lt;li&gt;Exercises proactivity and creativity when identifying solutions to customer and organisational issues&lt;/li&gt;\n&lt;li&gt;Make realistic promises and deliver on them&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Team working&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Work effectively and collaboratively with colleagues at all levels to achieve results.&lt;/li&gt;\n&lt;li&gt;Recognise colleagues as internal customers&lt;/li&gt;\n&lt;li&gt;Share knowledge and experience with others to support colleague development&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Equality&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Adopt a positive and enthusiastic attitude being open minded and able to tailor your service to each customer&lt;/li&gt;\n&lt;li&gt;Be adaptable and flexible to your customer needs whilst continuing to work within the agreed customer service environment&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Presentation&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Demonstrate brand advocacy, values and belief when dealing with customer requests to build trust, credibility and satisfaction&lt;/li&gt;\n&lt;li&gt;Ensure your personal presentation, in all forms of communication, reflects positively on your organisation’s brand&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Duration: &lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;The apprenticeship will take typically 15 months to complete depending on experience.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Entry Requirements: &lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Organisations will set their own entry criteria and are more likely to select individuals with more advanced inter- personal skills, experience of working with customers in some capacity. You must achieve level 2 English and maths prior to taking the end point assessment.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Link to professional registration: &lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Completion of this apprenticeship will lead to eligibility to join the Institute of Customer Service as an Individual member at Professional level. Should you choose to progress on a customer service career path, you may be eligible for further professional membership including management.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Level: &lt;/strong&gt;Level 3.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Review: &lt;/strong&gt;&lt;a name=&quot;ST0071&quot;&gt;&lt;/a&gt;The apprenticeship should be reviewed after a maximum of 3 years.&lt;/p&gt;",
+  "occupationalSummary": "&lt;p&gt;Customer service specialists are highly skilled professionals who deliver, coordinate and influence outstanding customer service within an organisation.&amp;nbsp; They typically act as an escalation point for complex or sensitive customer queries and take ownership for resolving a wide range of service-related issues.&amp;nbsp; Working across all sectors, they are expected to operate effectively and independently within their authority limits and make informed decisions that balance customer satisfaction with business priorities.&lt;/p&gt;\n&lt;p&gt;Customer service specialists provide a key interface between the customer and the organisation.&amp;nbsp; They have a deep understanding of their organisation&#39;s products, services, policies, and values and use this knowledge to deliver tailored support across multiple channels such as face-to-face, by phone, digital or written channels.&amp;nbsp; Their work may include managing service recovery, applying remedial actions such as refunds or compensation, or recommending service improvements based on customer insight.&lt;/p&gt;\n&lt;p&gt;As specialists, they are also responsible for interpreting and analysing data from customer feedback, behaviours and journey mapping.&amp;nbsp; They use this insight to propose changes that improve the service experience and contribute to wider service strategy.&amp;nbsp; They may work across teams or departments to support continuous improvement and help coach others in customer service best practice.&amp;nbsp;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;Customer service specialists act in line with legal, regulatory and organisational requirements, including those relating to data protection, safeguarding, and equity, diversity and inclusion - EDI.&amp;nbsp; They are brand ambassadors who uphold organisational values and demonstrate professional behaviours that build trust, loyalty and long-term customer relationships.&amp;nbsp;&amp;nbsp;&lt;/p&gt;",
+  "knowledges": [
+    {
+      "knowledgeId": "35915c3b-6531-41b9-96f4-900b6667eb72",
+      "detail": "Organisational purpose, structure, and strategic goals, and how these relate to customer experience and satisfaction."
+    },
+    {
+      "knowledgeId": "ab2562f4-e20b-4c00-a2e3-98ed530661ae",
+      "detail": "How customer service delivery contributes to organisational success, including reputation, revenue, retention, and compliance.  "
+    },
+    {
+      "knowledgeId": "5cf94735-3cbd-429e-a81b-98811ddfb890",
+      "detail": "The impact of the role on customer satisfaction, organisational performance, and the team or colleagues.  "
+    },
+    {
+      "knowledgeId": "e15f1e47-2a30-4fcd-b6d7-82bf3dd65a2e",
+      "detail": "Communication techniques and methods to adapt for audience and situation."
+    },
+    {
+      "knowledgeId": "4cc26bfe-d64d-4ce5-b0e7-3b60f8ca2997",
+      "detail": "Cultural, generational, and situational factors that influence customer expectations and service perceptions.  "
+    },
+    {
+      "knowledgeId": "5516d286-14b8-4997-939e-94af91acf720",
+      "detail": "Legal, regulatory, and organisational procedures for customer service delivery, including how these help to protect organisational interests and mitigate reputational, legal, and compliance risks such as cybercrime, fraud, and whistleblowing.  "
+    },
+    {
+      "knowledgeId": "49f8bb2e-33f8-4037-bec3-d9235d730b57",
+      "detail": "Techniques for managing challenging situations, including conflict resolution and personal safety.  "
+    },
+    {
+      "knowledgeId": "2659d4ed-e33d-4da9-90c5-cccf4104b0b2",
+      "detail": "Continuous improvement methods for customer service, including analysis of service trends, root cause identification, and performance metrics."
+    },
+    {
+      "knowledgeId": "f14640de-d454-40ed-82f5-af4f2955ee92",
+      "detail": "Techniques for evaluating customer journeys, touchpoints, and pain points to improve service delivery.  "
+    },
+    {
+      "knowledgeId": "53c11cb4-c66e-4d51-88fe-cf4c925749fb",
+      "detail": "Methods to identify and propose changes to improve service strategy or operations, for example remedial actions such as goodwill, refunds, or corrective processes.  "
+    },
+    {
+      "knowledgeId": "e339b7d7-c187-42a4-b769-57d9723fbdc8",
+      "detail": "Techniques to manage different customer groups, including vulnerable customers and those with accessibility needs.  "
+    },
+    {
+      "knowledgeId": "199719ad-cb43-4326-88f7-dc52b380b533",
+      "detail": "Techniques to address problems including escalation procedures for complex, sensitive, or unresolved issues, including referral pathways and limitations of authority.  "
+    },
+    {
+      "knowledgeId": "0bda4750-7bec-498b-a4d4-b9ad103d33e9",
+      "detail": "Commercial and operational constraints, for example cost, recourses and regulation including proposing solutions."
+    },
+    {
+      "knowledgeId": "21d41dd8-03ca-4a9e-90db-7c28e8b3aa4c",
+      "detail": "Data handling principles for customer service: Data Protection Act, including GDPR, confidentiality and secure record keeping. "
+    },
+    {
+      "knowledgeId": "edf6c207-1224-4432-ad1c-816795d32ed4",
+      "detail": "The capabilities, benefits and risks of AI and digital tools within the role including their responsible use and their ethical considerations. "
+    },
+    {
+      "knowledgeId": "008b16bb-63b5-4d9f-a777-b72e0884ce3c",
+      "detail": "Digital footprint.  The impact of online activity and how this can make an individual or organisation vulnerable.  "
+    },
+    {
+      "knowledgeId": "80f45055-9be9-4541-bece-8ccd01163cba",
+      "detail": "Methods to gather, analyse, and present customer feedback and behavioural data to inform service improvements.  "
+    },
+    {
+      "knowledgeId": "332ea868-a5b8-4f0d-b1ea-08ab5ad43e0e",
+      "detail": "Drivers of customer loyalty, satisfaction, and retention, and how to influence them through service design and behaviour.  "
+    },
+    {
+      "knowledgeId": "296264b1-b1c1-424d-b4dc-6e7ae3a91144",
+      "detail": "The role of emotional intelligence and customer behaviour patterns in resolving service issues and managing customer relationships."
+    },
+    {
+      "knowledgeId": "e6479ce9-e9b1-4bdb-836d-64557dfc3fc3",
+      "detail": "The value of continuing professional development for service improvement and personal growth."
+    },
+    {
+      "knowledgeId": "17d3e44c-3475-4b3b-a694-2b80fe790e90",
+      "detail": "Industry best practice, customer service standards and how these can be applied or adapted within organisations such as Institute for Customer Service - ICS."
+    },
+    {
+      "knowledgeId": "eb69fcda-da99-4c41-b0af-a8ccae670bb0",
+      "detail": "Time, task, and workload management. Methods for balancing priorities and meeting Service Level Agreements - SLA. "
+    },
+    {
+      "knowledgeId": "f8f56ba5-65ce-4394-b48a-f551b8908012",
+      "detail": "The impact of sustainable customer service practices on business operations and reputation."
+    },
+    {
+      "knowledgeId": "b5d4a1d5-be38-4677-ae21-c1481907d0d7",
+      "detail": "Principles of equity, diversity and inclusion in delivering inclusive and accessible customer service.  "
+    }
+  ],
+  "behaviours": [
+    {
+      "behaviourId": "81b08773-455a-459e-aae3-9d336aee8407",
+      "detail": "Act as a brand advocate, upholding organisational values and ethics.  "
+    },
+    {
+      "behaviourId": "1b0b518d-1dee-4588-85f6-929f526664c6",
+      "detail": "Take ownership of service delivery within limits of their authority. Displaying empathy, resilience and sensitivity.  "
+    },
+    {
+      "behaviourId": "2ea384d2-dbb6-4c42-bd05-7524d2001c57",
+      "detail": "Champion equity, diversity and inclusion to support an inclusive and respectful environment. "
+    },
+    {
+      "behaviourId": "9472c5c7-5a3a-4517-a59c-9fd4019948bb",
+      "detail": "Take ownership of personal wellbeing."
+    },
+    {
+      "behaviourId": "f36f1e40-9543-4d74-b5b8-3d3712127506",
+      "detail": "Respond positively to changes within the organisation. "
+    }
+  ],
+  "skills": [
+    {
+      "skillId": "16364975-9cfd-4e78-97af-8a66f4ab7547",
+      "detail": "Manage time, tasks and priorities to deliver consistent service standards and meet performance targets.  "
+    },
+    {
+      "skillId": "40fe61ce-d7a9-4160-9f75-a33959e1023a",
+      "detail": "Resolve complex or emotionally charged issues by applying structured problem-solving techniques and following escalation protocols.  "
+    },
+    {
+      "skillId": "c88c2df8-3cc5-4577-a12a-92c611a60797",
+      "detail": "Use questioning and listening techniques to clarify needs, overcome objections, and negotiate outcomes.  "
+    },
+    {
+      "skillId": "c9024715-d397-4362-8c61-e40abba29d12",
+      "detail": "Manage referrals or escalations, ensuring context, history, and impact are considered to achieve resolution.  "
+    },
+    {
+      "skillId": "40107143-70e7-4d90-a1cc-2462329403ff",
+      "detail": "Evaluate service journeys and customer feedback to identify causes of dissatisfaction and areas for improvement.  "
+    },
+    {
+      "skillId": "a1cced8e-0f4d-4f90-b185-ac1e5593be81",
+      "detail": "Propose and or implement remedial actions, for example refunds, goodwill gestures, process changes or data corrections within the limits of authority. "
+    },
+    {
+      "skillId": "e3d13a77-460c-43d4-ad56-29f6304a4959",
+      "detail": "Clearly and professionally communicate to enable the customer to make informed decisions. "
+    },
+    {
+      "skillId": "bb7eb66f-a2b0-4749-99b3-b4a731047062",
+      "detail": "Interpret customer behaviour and feedback to influence satisfaction, recovery, and loyalty outcomes.  "
+    },
+    {
+      "skillId": "e5c53cff-bb4d-48b7-9788-0eb2b327e040",
+      "detail": "Balance customer satisfaction against organisational policies, cost, and feasibility.  "
+    },
+    {
+      "skillId": "1ec7582e-a25f-401b-99f5-66dda75b2fac",
+      "detail": "Use customer journey mapping or feedback analysis to evidence emotional responses and influence future service design.  "
+    },
+    {
+      "skillId": "e16469e0-c31e-4617-b9e0-1148ca53169a",
+      "detail": "Translate complex or technical information into accessible formats to support customer understanding and satisfaction.  "
+    },
+    {
+      "skillId": "c47c6394-53cd-429c-89ed-8d01ed299858",
+      "detail": "Proactively seek, interpret, and act on customer insight from multiple sources.  "
+    },
+    {
+      "skillId": "33f4f280-a5e1-4cc8-8f62-f2b2e1bcfc39",
+      "detail": "Anticipate customer needs based on data trends, service history, and behaviour patterns."
+    },
+    {
+      "skillId": "0de1b69b-ee9f-4a57-a344-0f395d78ba90",
+      "detail": "Follow organisational protocols and or procedures for working safely including conflict resolution, wellbeing and personal safety.  "
+    },
+    {
+      "skillId": "1fd48a3d-d221-4824-853b-ae60a0800b3b",
+      "detail": "Adhere to organisational policy and procedures. For example legal frameworks, organisational standards, data protection, safeguarding and ethical standards."
+    },
+    {
+      "skillId": "2e96b8f2-7073-425e-a066-a11d702b168f",
+      "detail": "Select and use digital applications, tools and or systems to complete tasks, for example CRMs, software packages, hardware or AI."
+    },
+    {
+      "skillId": "20f86d26-c21f-402e-99f7-c951b5ae5364",
+      "detail": "Use continuing professional development tools such as self-reflection, peer feedback, or performance data to enhance professional competence.  "
+    },
+    {
+      "skillId": "a301ca71-5bdb-44dc-85f5-1e87cae1b660",
+      "detail": "Recommend or apply sustainable practices in customer service to reduce waste, time, or resource use.  "
+    }
+  ],
+  "optionsUnstructuredTemplate": [],
+  "proposalApproved": "",
+  "standardApproved": "",
+  "standardPublished": "true",
+  "epaApprovalDate": "",
+  "epaPublished": "true",
+  "fundingApprovalDate": "",
+  "eQAProvider": {
+    "providerName": "Ofqual",
+    "contactName": "",
+    "contactAddress": "Ofqual <br>Earlsdon Park, 53-55 Butts Road, Coventry, CV1 3BH",
+    "contactEmail": "",
+    "webLink": "https://contact.ofqual.gov.uk/"
+  },
+  "approvedForDelivery": "",
+  "integratedApprenticeship": null,
+  "integration": "None",
+  "integratedDegree": "",
+  "tbReference": "",
+  "tbMainContact": "skills.england@dwp.gov.uk",
+  "involvedEmployers": "Boots UK, Centrica, Institute of Customer Service, Accelerator Solutions, bpi.recycled products, BT, Eon Energy, Osbourne Property Services, Capita, Northern Power Grid",
+  "otherInvolvedStakeholders": "",
+  "regulated": false,
+  "regulatedBody": "",
+  "coreAndOptions": false,
+  "typicalJobTitles": [
+    "Client services executive",
+    "Customer experience lead",
+    "Customer relationship officer",
+    "Customer service specialist",
+    "Customer support analyst",
+    "Escalation adviser",
+    "Resolution specialist",
+    "Service quality coordinator"
+  ],
+  "greenJobTitles": [],
+  "englishAndMathsQualifications": "&lt;p&gt;English and maths qualifications must be completed in line with the &lt;a rel=&quot;noopener&quot; href=&quot;https://www.gov.uk/guidance/apprenticeship-funding-rules&quot; target=&quot;_blank&quot;&gt;apprenticeship funding rules&lt;/a&gt;.&lt;/p&gt;",
+  "reviewDetails": "this apprenticeship will be reviewed in accordance with our change request policy.",
+  "pathway": "Customer service",
+  "cluster": "Customer service assistant",
+  "clusterId": "14",
+  "clusterDescription": "Provide direct customer support by handling requests, complaints and queries and seeking to improve services through analysis",
+  "createdDate": "2026-12-07T15:11:37 +00:00",
+  "lastUpdated": "2026-12-07T00:00:00 +00:00",
+  "occupationalStandardApprovalDate": "2018-05-10T00:00:00 +00:00",
+  "banners": "",
+  "occupationCode": "OCC0071",
+  "occupationalStandardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0071-in-revision?view=standard#OccupationalStandard",
+  "standardPageUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0071-in-revision",
+  "qualifications": [],
+  "professionalRecognition": [],
+  "duties": [
+    {
+      "dutyID": "23e67fec-8127-4a4d-bbc0-1081617daa39",
+      "dutyDetail": "Lead the delivery of complex customer service interactions",
+      "isThisACoreDuty": 1,
+      "mappedBehaviour": [
+        "1b0b518d-1dee-4588-85f6-929f526664c6"
+      ],
+      "mappedKnowledge": [
+        "35915c3b-6531-41b9-96f4-900b6667eb72",
+        "ab2562f4-e20b-4c00-a2e3-98ed530661ae",
+        "5cf94735-3cbd-429e-a81b-98811ddfb890",
+        "49f8bb2e-33f8-4037-bec3-d9235d730b57",
+        "f14640de-d454-40ed-82f5-af4f2955ee92",
+        "0bda4750-7bec-498b-a4d4-b9ad103d33e9",
+        "21d41dd8-03ca-4a9e-90db-7c28e8b3aa4c",
+        "eb69fcda-da99-4c41-b0af-a8ccae670bb0"
+      ],
+      "mappedOptions": [],
+      "mappedSkills": [
+        "40fe61ce-d7a9-4160-9f75-a33959e1023a",
+        "c88c2df8-3cc5-4577-a12a-92c611a60797",
+        "c9024715-d397-4362-8c61-e40abba29d12",
+        "e3d13a77-460c-43d4-ad56-29f6304a4959",
+        "2e96b8f2-7073-425e-a066-a11d702b168f"
+      ],
+      "criteriaForMeasuringPerformance": ""
+    },
+    {
+      "dutyID": "448319f8-f64e-4e2c-b2f2-d2eaedf031fa",
+      "dutyDetail": "Analyse customer insight to inform service improvements",
+      "isThisACoreDuty": 1,
+      "mappedBehaviour": [
+        "9472c5c7-5a3a-4517-a59c-9fd4019948bb"
+      ],
+      "mappedKnowledge": [
+        "4cc26bfe-d64d-4ce5-b0e7-3b60f8ca2997",
+        "e339b7d7-c187-42a4-b769-57d9723fbdc8",
+        "199719ad-cb43-4326-88f7-dc52b380b533",
+        "332ea868-a5b8-4f0d-b1ea-08ab5ad43e0e",
+        "296264b1-b1c1-424d-b4dc-6e7ae3a91144"
+      ],
+      "mappedOptions": [],
+      "mappedSkills": [
+        "40107143-70e7-4d90-a1cc-2462329403ff",
+        "bb7eb66f-a2b0-4749-99b3-b4a731047062",
+        "1ec7582e-a25f-401b-99f5-66dda75b2fac",
+        "c47c6394-53cd-429c-89ed-8d01ed299858",
+        "33f4f280-a5e1-4cc8-8f62-f2b2e1bcfc39",
+        "2e96b8f2-7073-425e-a066-a11d702b168f"
+      ],
+      "criteriaForMeasuringPerformance": ""
+    },
+    {
+      "dutyID": "4179286c-ebfd-4d10-b80c-6f5c9bbf8964",
+      "dutyDetail": "Recommend or implement service recovery and remedial actions",
+      "isThisACoreDuty": 1,
+      "mappedBehaviour": [
+        "9472c5c7-5a3a-4517-a59c-9fd4019948bb"
+      ],
+      "mappedKnowledge": [
+        "5516d286-14b8-4997-939e-94af91acf720",
+        "2659d4ed-e33d-4da9-90c5-cccf4104b0b2",
+        "f14640de-d454-40ed-82f5-af4f2955ee92"
+      ],
+      "mappedOptions": [],
+      "mappedSkills": [
+        "40fe61ce-d7a9-4160-9f75-a33959e1023a",
+        "a1cced8e-0f4d-4f90-b185-ac1e5593be81",
+        "e5c53cff-bb4d-48b7-9788-0eb2b327e040"
+      ],
+      "criteriaForMeasuringPerformance": ""
+    },
+    {
+      "dutyID": "3c8d0746-f8d4-4b81-bb86-0644e3327ca0",
+      "dutyDetail": "Communicate confidently across a range of formats and audiences",
+      "isThisACoreDuty": 1,
+      "mappedBehaviour": [],
+      "mappedKnowledge": [
+        "53c11cb4-c66e-4d51-88fe-cf4c925749fb",
+        "0bda4750-7bec-498b-a4d4-b9ad103d33e9",
+        "edf6c207-1224-4432-ad1c-816795d32ed4",
+        "296264b1-b1c1-424d-b4dc-6e7ae3a91144"
+      ],
+      "mappedOptions": [],
+      "mappedSkills": [
+        "c88c2df8-3cc5-4577-a12a-92c611a60797",
+        "e3d13a77-460c-43d4-ad56-29f6304a4959",
+        "e16469e0-c31e-4617-b9e0-1148ca53169a"
+      ],
+      "criteriaForMeasuringPerformance": ""
+    },
+    {
+      "dutyID": "0e51c55a-2805-4fa8-9de9-358511a73a7c",
+      "dutyDetail": "Manage escalations and influence service outcomes",
+      "isThisACoreDuty": 1,
+      "mappedBehaviour": [
+        "1b0b518d-1dee-4588-85f6-929f526664c6"
+      ],
+      "mappedKnowledge": [
+        "e15f1e47-2a30-4fcd-b6d7-82bf3dd65a2e",
+        "49f8bb2e-33f8-4037-bec3-d9235d730b57",
+        "2659d4ed-e33d-4da9-90c5-cccf4104b0b2",
+        "0bda4750-7bec-498b-a4d4-b9ad103d33e9",
+        "296264b1-b1c1-424d-b4dc-6e7ae3a91144",
+        "eb69fcda-da99-4c41-b0af-a8ccae670bb0"
+      ],
+      "mappedOptions": [],
+      "mappedSkills": [
+        "16364975-9cfd-4e78-97af-8a66f4ab7547",
+        "40fe61ce-d7a9-4160-9f75-a33959e1023a",
+        "c9024715-d397-4362-8c61-e40abba29d12",
+        "0de1b69b-ee9f-4a57-a344-0f395d78ba90"
+      ],
+      "criteriaForMeasuringPerformance": ""
+    },
+    {
+      "dutyID": "783c1773-fe9c-4a80-9e61-e44ca0741906",
+      "dutyDetail": "Apply commercial awareness to customer service decisions",
+      "isThisACoreDuty": 1,
+      "mappedBehaviour": [
+        "9472c5c7-5a3a-4517-a59c-9fd4019948bb"
+      ],
+      "mappedKnowledge": [
+        "ab2562f4-e20b-4c00-a2e3-98ed530661ae",
+        "f14640de-d454-40ed-82f5-af4f2955ee92",
+        "199719ad-cb43-4326-88f7-dc52b380b533",
+        "eb69fcda-da99-4c41-b0af-a8ccae670bb0"
+      ],
+      "mappedOptions": [],
+      "mappedSkills": [
+        "16364975-9cfd-4e78-97af-8a66f4ab7547",
+        "a1cced8e-0f4d-4f90-b185-ac1e5593be81",
+        "e5c53cff-bb4d-48b7-9788-0eb2b327e040",
+        "2e96b8f2-7073-425e-a066-a11d702b168f"
+      ],
+      "criteriaForMeasuringPerformance": ""
+    },
+    {
+      "dutyID": "1a5ad0bd-a79a-47f4-9fff-fc1d09bee946",
+      "dutyDetail": "Uphold compliance, legal and ethical standards in service delivery",
+      "isThisACoreDuty": 1,
+      "mappedBehaviour": [],
+      "mappedKnowledge": [
+        "53c11cb4-c66e-4d51-88fe-cf4c925749fb",
+        "21d41dd8-03ca-4a9e-90db-7c28e8b3aa4c",
+        "008b16bb-63b5-4d9f-a777-b72e0884ce3c",
+        "17d3e44c-3475-4b3b-a694-2b80fe790e90"
+      ],
+      "mappedOptions": [],
+      "mappedSkills": [
+        "0de1b69b-ee9f-4a57-a344-0f395d78ba90"
+      ],
+      "criteriaForMeasuringPerformance": ""
+    },
+    {
+      "dutyID": "fc7a8431-7277-4ff3-aaba-1fc06b3a2ad9",
+      "dutyDetail": "Champion inclusive, accessible and sustainable customer service",
+      "isThisACoreDuty": 1,
+      "mappedBehaviour": [
+        "2ea384d2-dbb6-4c42-bd05-7524d2001c57"
+      ],
+      "mappedKnowledge": [
+        "21d41dd8-03ca-4a9e-90db-7c28e8b3aa4c",
+        "e6479ce9-e9b1-4bdb-836d-64557dfc3fc3",
+        "17d3e44c-3475-4b3b-a694-2b80fe790e90",
+        "f8f56ba5-65ce-4394-b48a-f551b8908012",
+        "b5d4a1d5-be38-4677-ae21-c1481907d0d7"
+      ],
+      "mappedOptions": [],
+      "mappedSkills": [
+        "33f4f280-a5e1-4cc8-8f62-f2b2e1bcfc39",
+        "a301ca71-5bdb-44dc-85f5-1e87cae1b660"
+      ],
+      "criteriaForMeasuringPerformance": ""
+    },
+    {
+      "dutyID": "23bde353-aef8-418b-bf86-d0d83614db66",
+      "dutyDetail": "Support continuous improvement through reflection and development",
+      "isThisACoreDuty": 1,
+      "mappedBehaviour": [
+        "81b08773-455a-459e-aae3-9d336aee8407",
+        "9472c5c7-5a3a-4517-a59c-9fd4019948bb",
+        "f36f1e40-9543-4d74-b5b8-3d3712127506"
+      ],
+      "mappedKnowledge": [
+        "80f45055-9be9-4541-bece-8ccd01163cba",
+        "332ea868-a5b8-4f0d-b1ea-08ab5ad43e0e"
+      ],
+      "mappedOptions": [],
+      "mappedSkills": [
+        "1fd48a3d-d221-4824-853b-ae60a0800b3b",
+        "2e96b8f2-7073-425e-a066-a11d702b168f",
+        "20f86d26-c21f-402e-99f7-c951b5ae5364"
+      ],
+      "criteriaForMeasuringPerformance": ""
+    }
+  ],
+  "options": [],
+  "regulationDetail": [],
+  "optionsUnstructuredKsbMapping": [],
+  "careerStarter": false,
+  "coronationEmblem": false,
+  "publishDate": "2026-12-07T00:00:00"
+}
