@@ -11,9 +11,9 @@
   "qualificationStandardUrl": null,
   "versionNumber": "1.1",
   "change": "Occupational standard, end-point assessment plan and funding band revised but funding remained the same. ",
-  "changedDate": "2025-08-04T00:00:00",
+  "changedDate": "2026-12-08T00:00:00",
   "earliestStartDate": "2025-08-01T00:00:00",
-  "latestStartDate": null,
+  "latestStartDate": "2027-06-09T00:00:00",
   "latestEndDate": null,
   "overviewOfRole": "Carrying out quality control and welding inspections for the nuclear industry, to ensure the safety and robustness of nuclear sites.",
   "level": 4,
@@ -282,7 +282,7 @@
   "clusterId": "265",
   "clusterDescription": "Develop and improve technology of the manufacturing plant and equipment for a whole process",
   "createdDate": "2025-01-13T14:18:34 +00:00",
-  "lastUpdated": "2025-08-04T00:00:00 +00:00",
+  "lastUpdated": "2026-12-08T00:00:00 +00:00",
   "occupationalStandardApprovalDate": "2015-08-27T00:00:00 +00:00",
   "banners": "",
   "occupationCode": "OCC0292",
@@ -780,5 +780,5 @@
   "optionsUnstructuredKsbMapping": [],
   "careerStarter": false,
   "coronationEmblem": false,
-  "publishDate": "2025-08-04T00:00:00"
+  "publishDate": "2027-06-09T00:00:00"
 }
