@@ -11,9 +11,9 @@
   "qualificationStandardUrl": null,
   "versionNumber": "1.1",
   "change": "Occupational standard and end-point assessment plan revised.",
-  "changedDate": "2025-04-17T00:00:00",
+  "changedDate": "2026-12-08T00:00:00",
   "earliestStartDate": "2025-04-17T00:00:00",
-  "latestStartDate": null,
+  "latestStartDate": "2027-06-09T00:00:00",
   "latestEndDate": null,
   "overviewOfRole": "Machine and manufacture wood components in the furniture industry.",
   "level": 2,
@@ -362,7 +362,7 @@
   "clusterId": "262",
   "clusterDescription": "Assemble and construct complex engineering products",
   "createdDate": "2025-04-17T08:39:59 +00:00",
-  "lastUpdated": "2025-04-17T00:00:00 +00:00",
+  "lastUpdated": "2026-12-08T00:00:00 +00:00",
   "occupationalStandardApprovalDate": "2025-02-19T00:00:00 +00:00",
   "banners": "",
   "occupationCode": "OCC0976",
@@ -876,5 +876,5 @@
   "optionsUnstructuredKsbMapping": [],
   "careerStarter": false,
   "coronationEmblem": false,
-  "publishDate": "2025-04-17T00:00:00"
+  "publishDate": "2027-06-09T00:00:00"
 }
