@@ -11,9 +11,9 @@
   "qualificationStandardUrl": null,
   "versionNumber": "1.0",
   "change": "Approved for delivery",
-  "changedDate": "2022-09-27T00:00:00",
+  "changedDate": "2026-12-10T00:00:00",
   "earliestStartDate": "2020-07-10T00:00:00",
-  "latestStartDate": null,
+  "latestStartDate": "2027-08-12T00:00:00",
   "latestEndDate": null,
   "overviewOfRole": "Take data on individual or population health and use of services and other forms of evidence and turn it into health and care intelligence.",
   "level": 7,
@@ -359,7 +359,7 @@
   "clusterId": "21",
   "clusterDescription": "Provide direct patient contact along with high quality diagnosis and care working independently and with other health professionals",
   "createdDate": "2020-07-10T14:37:01 +00:00",
-  "lastUpdated": "2022-09-27T00:00:00 +00:00",
+  "lastUpdated": "2026-12-10T00:00:00 +00:00",
   "occupationalStandardApprovalDate": "2020-07-10T00:00:00 +00:00",
   "banners": "From 1 January 2026, Level 7 apprenticeships will only be government-funded for apprentices who, at the start of their apprenticeship training, are either aged 16-21, or aged under 25 and have an Education, Health and Care (EHC) plan and/or have been, or are, in the care of their local authority. Any individual who started a level 7 apprenticeship before 1 January 2026 will continue to be funded through to completion.",
   "occupationCode": "OCC0830",
@@ -952,5 +952,5 @@
   "optionsUnstructuredKsbMapping": [],
   "careerStarter": false,
   "coronationEmblem": false,
-  "publishDate": "2022-09-27T00:00:00"
+  "publishDate": "2027-08-12T00:00:00"
 }
