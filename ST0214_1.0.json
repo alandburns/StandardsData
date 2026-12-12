@@ -5,13 +5,13 @@
   "referenceNumber": "ST0214",
   "learningAimClassCode": "",
   "title": "Advanced and creative hair professional",
-  "status": "Approved for delivery",
-  "approvedForDeliveryPausedStarts": false,
+  "status": "Retired",
+  "approvedForDeliveryPausedStarts": null,
   "url": "https://skillsengland.education.gov.uk/api/apprenticeshipstandards/ST0214",
   "qualificationStandardUrl": null,
   "versionNumber": "1.0",
   "change": "Approved for delivery",
-  "changedDate": "2026-06-23T00:00:00",
+  "changedDate": "2026-12-11T00:00:00",
   "earliestStartDate": "2020-02-03T00:00:00",
   "latestStartDate": "2026-12-10T00:00:00",
   "latestEndDate": null,
@@ -185,7 +185,7 @@
   "clusterId": "113",
   "clusterDescription": "Clean, condition, cut, style, finish, and colour hair including facial hair",
   "createdDate": "2017-11-14T17:09:10 +00:00",
-  "lastUpdated": "2026-06-23T00:00:00 +00:00",
+  "lastUpdated": "2026-12-11T00:00:00 +00:00",
   "occupationalStandardApprovalDate": "2020-02-03T00:00:00 +00:00",
   "banners": "",
   "occupationCode": "OCC0214",
@@ -199,5 +199,5 @@
   "optionsUnstructuredKsbMapping": [],
   "careerStarter": false,
   "coronationEmblem": false,
-  "publishDate": "2026-12-10T00:00:00"
+  "publishDate": "2026-12-11T00:00:00"
 }
