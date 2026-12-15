@@ -11,9 +11,9 @@
   "qualificationStandardUrl": null,
   "versionNumber": "1.0",
   "change": "Approved for delivery",
-  "changedDate": "2025-03-21T00:00:00",
+  "changedDate": "2026-12-14T00:00:00",
   "earliestStartDate": "2025-02-19T00:00:00",
-  "latestStartDate": null,
+  "latestStartDate": "2027-06-17T00:00:00",
   "latestEndDate": null,
   "overviewOfRole": "A Forestry Works Manager oversees safe forestry operations, including tree felling, timber harvesting and habitat management.",
   "level": 4,
@@ -322,7 +322,7 @@
   "clusterId": "156",
   "clusterDescription": "Supervise the establishment, maintenance, management and removal or harvesting of trees and/or woodland",
   "createdDate": "2025-06-06T08:14:22 +00:00",
-  "lastUpdated": "2025-03-21T00:00:00 +00:00",
+  "lastUpdated": "2026-12-14T00:00:00 +00:00",
   "occupationalStandardApprovalDate": "2025-02-19T00:00:00 +00:00",
   "banners": "",
   "occupationCode": "OCC1427",
@@ -551,5 +551,5 @@
   "optionsUnstructuredKsbMapping": [],
   "careerStarter": false,
   "coronationEmblem": false,
-  "publishDate": "2025-03-21T00:00:00"
+  "publishDate": "2027-06-17T00:00:00"
 }
