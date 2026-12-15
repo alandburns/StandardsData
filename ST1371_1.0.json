@@ -11,9 +11,9 @@
   "qualificationStandardUrl": null,
   "versionNumber": "1.0",
   "change": "Approved for delivery",
-  "changedDate": "2024-07-23T00:00:00",
+  "changedDate": "2026-12-14T00:00:00",
   "earliestStartDate": "2024-07-23T00:00:00",
-  "latestStartDate": null,
+  "latestStartDate": "2027-09-12T00:00:00",
   "latestEndDate": null,
   "overviewOfRole": "Design, fabricate and assemble models of all scales, styles and complexities – from prototypes to finished products, for use across a range of industries including architectural and building, product design, engineering, museums and exhibitions, film, TV, video games and digital media, props and costumes, advertising and sculpture",
   "level": 6,
@@ -343,7 +343,7 @@
   "clusterId": "178",
   "clusterDescription": "Apply advanced creative skills and industry expertise to lead the design and development of original products, graphics and concepts.",
   "createdDate": "2024-10-08T10:19:23 +00:00",
-  "lastUpdated": "2024-07-23T00:00:00 +00:00",
+  "lastUpdated": "2026-12-14T00:00:00 +00:00",
   "occupationalStandardApprovalDate": "2024-07-23T00:00:00 +00:00",
   "banners": "",
   "occupationCode": "OCC1371",
@@ -575,5 +575,5 @@
   "optionsUnstructuredKsbMapping": [],
   "careerStarter": false,
   "coronationEmblem": false,
-  "publishDate": "2024-07-23T00:00:00"
+  "publishDate": "2027-09-12T00:00:00"
 }
