@@ -1,0 +1,333 @@
+{
+  "templateType": "Partial Structured Standard",
+  "shortAssessment": true,
+  "larsCode": 371,
+  "referenceNumber": "ST0586",
+  "learningAimClassCode": "",
+  "title": "Regulatory affairs specialist",
+  "status": "In development",
+  "approvedForDeliveryPausedStarts": null,
+  "url": "https://skillsengland.education.gov.uk/api/apprenticeshipstandards/ST0586",
+  "qualificationStandardUrl": null,
+  "versionNumber": "",
+  "change": "Occupational standards and assessment plan revised.",
+  "changedDate": "2026-12-16T00:00:00",
+  "earliestStartDate": "2027-08-27T00:00:00",
+  "latestStartDate": null,
+  "latestEndDate": null,
+  "overviewOfRole": "Ensuring healthcare products for human and animal use are licensed before being sold or supplied.",
+  "level": 7,
+  "ePALength": 0,
+  "typicalDuration": 30,
+  "minimumHoursForCompliance": "744",
+  "maxFunding": 21000,
+  "maxFundingAdditionalInformation": "",
+  "route": "Health and science",
+  "keywords": [
+    "regulatory affairs specialist",
+    "degree",
+    "regulatory",
+    "law",
+    "legal",
+    "healthcare",
+    "science"
+  ],
+  "jobRoles": [
+    "Executive",
+    "Medical device competent person",
+    "Regulatory affairs manager",
+    "Regulatory associate",
+    "Regulatory compliance professional",
+    "Strategist"
+  ],
+  "entryRequirements": "",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/media/pfectgaa/st0586-regulatory-affairs-specialist-level-7-ap-for-publication-19112025.pdf",
+  "ssa1": "15 Business, Administration, Finance and Law",
+  "ssa2": "15.3 Business management",
+  "version": "2.0",
+  "standardInformation": "&lt;h3&gt;&lt;strong&gt;Occupational profile&lt;/strong&gt;&lt;/h3&gt;\n&lt;p&gt;Regulatory affairs is the role within an organization that ensures all medicines for human or veterinary use and medical devices are appropriately licensed before being sold or supplied.&#160; This licence is either:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;granted by the relevant competent authority e.g. the UK Medicines and Healthcare Products Regulatory Agency or the European Medicines Agency based on an evaluation of scientific data submitted by the supplier, or&lt;/li&gt;\n&lt;li&gt;demonstrated by compliance with the appropriate laws through a system of conformity assessment, declaration of conformity and involvement of Notified Bodies e.g. British Standards Institute.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;The processes, data requirements and formats to present the data to obtain a licence are established in law.&#160;Regulatory Affairs Specialists also update the licence particulars during the product’s lifecycle.&lt;/p&gt;\n&lt;p&gt;A Regulatory Affairs Specialist is responsible for developing and implementing strategies that allow a company to legally develop, manufacture, market and supply healthcare and or veterinary products. The role critically evaluates the evidence generated during the development and use of the product for its suitability to support obtaining and managing marketing authorizations, CE marks and approvals for clinical studies in line with legal requirements. This role may be performed within an organisation that may range in size from innovative SME businesses to major multinational companies. A Regulatory Affairs Specialist may also work within service companies offering consultancy support to manufacturers or in the relevant competent authorities or Notified Bodies where they will be assisting in the review and assessment of regulatory and technical dossiers prior to issuing a licence.&lt;/p&gt;\n&lt;p&gt;By meeting their responsibilities, a Regulatory Affairs Specialist takes a leading role to ensure products comply with the regulatory requirements to receive an initial licence for marketing. They also develop and manage the regulatory strategy that ensures further changes to the licenced product continue to meet the regulatory requirements. Failure to meet these responsibilities could result in the product either not getting to the market or the product having to be withdrawn from the market. This could result in significant financial, legal and reputational implications for the company and impacts the availability of healthcare products for patients or animals.&lt;/p&gt;\n&lt;p&gt;Depending on technical field e.g. human or animal pharmaceutical or medical device, key responsibilities of a Regulatory Affairs Specialist would include:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Creating and implementing regulatory strategies in agreement with key stakeholders&lt;/li&gt;\n&lt;li&gt;Carrying out research to create and contribute solutions to regulatory issues&lt;/li&gt;\n&lt;li&gt;Project managing license applications to agreed targets&lt;/li&gt;\n&lt;li&gt;Providing guidance on regulatory information and input across functional teams&lt;/li&gt;\n&lt;li&gt;Preparing and delivering regulatory operational plans&lt;/li&gt;\n&lt;li&gt;Being accountable for ensuring optimal interactions between stakeholders&lt;/li&gt;\n&lt;li&gt;Complying with processes, data requirements and standards&lt;/li&gt;\n&lt;li&gt;Mitigating and managing risks&lt;/li&gt;\n&lt;li&gt;Using professional knowledge and judgement to evaluate data to determine its suitability for use and to identify gaps in the data provided&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&#160;&lt;/p&gt;\n&lt;h3&gt;&#160;&lt;/h3&gt;\n&lt;h3&gt;&lt;strong&gt;Entry requirements&lt;/strong&gt;&lt;/h3&gt;\n&lt;p&gt;Individual employers will set their own selection criteria but entrants will typically already have a degree in science, engineering or law.&lt;/p&gt;\n&lt;h3&gt;&#160;&lt;/h3&gt;\n&lt;h4&gt;&#160;&lt;/h4&gt;\n&lt;p&gt;&#160;&lt;/p&gt;",
+  "occupationalSummary": "&lt;p&gt;Regulatory affairs is the role within an organization that ensures all medicines for human or veterinary use and medical devices are appropriately licensed before being sold or supplied.&#160; This licence is either: granted by the relevant competent authority (e.g. the UK Medicines and Healthcare Products Regulatory Agency or the European Medicines Agency) based on an evaluation of scientific data submitted by the supplier, or demonstrated by compliance with the appropriate laws through a system of conformity assessment, declaration of conformity and involvement of Notified Bodies (e.g. British Standards Institute) The processes, data requirements and formats to present the data to obtain a licence are established in law.&#160; Regulatory affairs also update the licence particulars during the product’s lifecycle. A Regulatory Affairs Specialist is responsible for developing and implementing strategies that allow a company to legally develop, manufacture, market and supply healthcare and/ or veterinary products. The role critically evaluates the evidence generated during the development and use of the product for its suitability to support obtaining and managing marketing authorizations, CE marks and approvals for clinical studies in line with legal requirements. This role may be performed within an organisation that may range in size from innovative SME businesses to major multinational companies. A Regulatory Affairs Specialist may also work within service companies offering consultancy support to manufacturers or in the relevant competent authorities or Notified Bodies where they will be assisting in the review and assessment of regulatory and technical dossiers prior to issuing a licence. By meeting their responsibilities, a Regulatory Affairs Specialist takes a leading role to ensure products comply with the regulatory requirements to receive an initial licence for marketing. They also develop and manage the regulatory strategy that ensures further changes to the licenced product continue to meet the regulatory requirements. Failure to meet these responsibilities could result in the product either not getting to the market or the product having to be withdrawn from the market. This could result in significant financial, legal and reputational implications for the company and impacts the availability of healthcare products for patients or animals.&lt;/p&gt;",
+  "knowledges": [
+    {
+      "knowledgeId": "d32ad71c-a73d-49c4-a58e-d2ae042d8393",
+      "detail": "The regulatory environment in which they work, the organisations involved and how legislation is developed. "
+    },
+    {
+      "knowledgeId": "269b800c-a7da-460c-af3d-b43b9211cef5",
+      "detail": "The differences and similarities between the major regulatory environments, be they sectoral e.g. medicines or devices or geographic e.g. UK, EU or other regions. "
+    },
+    {
+      "knowledgeId": "bbb2eb11-ee98-40e4-97d0-a679592f3a57",
+      "detail": "Potential and actual future developments in the regulatory environment and their implications."
+    },
+    {
+      "knowledgeId": "128e1c0f-c582-46a3-aab1-7ed6f6370dad",
+      "detail": "The role and importance of the Regulatory Affairs function and how it fits into the product lifecycle. "
+    },
+    {
+      "knowledgeId": "3e11377b-03d9-439c-960a-69b3b1cb0ed7",
+      "detail": "The optimum development pathway which may include expedited pathways. "
+    },
+    {
+      "knowledgeId": "3fb86bee-8d07-4a10-a111-d541b19ee06f",
+      "detail": "Regulatory strategy in a global environment. "
+    },
+    {
+      "knowledgeId": "58126b60-9108-4b82-bd19-22c75fba62b3",
+      "detail": "How to enable successful interactions between the relevant regulatory authorities and industry. "
+    },
+    {
+      "knowledgeId": "15be75e7-9c1e-4f80-80f8-7c8bac5732b5",
+      "detail": "The importance of other key functions such as quality management systems, risk assessment, health economics, marketing, commercial, their product lifecycle expectations and the impact on patient access to products. "
+    },
+    {
+      "knowledgeId": "62c53dc3-c3b9-40ea-9bf3-7cf94285b4b2",
+      "detail": "The post-marketing requirements. "
+    },
+    {
+      "knowledgeId": "49dcf9ba-8575-4a49-b7ab-57d4ea77eb93",
+      "detail": "The requirements and procedures for product lifecycle management. "
+    },
+    {
+      "knowledgeId": "161d0929-e4aa-4eb9-b0f1-facd50393f1c",
+      "detail": "The importance of vigilance or pharmacovigilance and risk management. "
+    },
+    {
+      "knowledgeId": "70584785-fcdc-4bea-9203-a3fcf56115b7",
+      "detail": "Quality and compliance standards."
+    },
+    {
+      "knowledgeId": "e8d00393-654c-4bba-ae17-f9d3c9d630d5",
+      "detail": "The fundamentals of drug and device development and the regulatory requirements. "
+    },
+    {
+      "knowledgeId": "e8cafe8a-3bdd-482c-a44a-0f1bd1417d02",
+      "detail": "The importance of good manufacturing, laboratory and clinical practice and quality systems. "
+    },
+    {
+      "knowledgeId": "c729c7ab-9ca9-4f52-823b-9dfe3c717555",
+      "detail": "The need for scientific data for example clinical evaluation or toxicology, its evaluation, interpretation and drawing conclusions.\u00A0"
+    },
+    {
+      "knowledgeId": "4421a3c7-77ff-47a4-b081-d262ae578c06",
+      "detail": " The identification of gaps in data, their implications and proposing solutions. "
+    },
+    {
+      "knowledgeId": "0d1a33c7-4253-42b2-8260-82f02b88deb8",
+      "detail": "The rationale for the choice of scientific technique, procedures and methods used."
+    },
+    {
+      "knowledgeId": "6a2a4559-8c95-4234-a05d-089a19f04545",
+      "detail": " The requirements for clinical development and the conduct of clinical trials. "
+    },
+    {
+      "knowledgeId": "62ee4396-175a-46ea-baed-2edf8dedb42c",
+      "detail": "The content and structure of the regulatory documentation and technical files. "
+    },
+    {
+      "knowledgeId": "9b3e8140-8214-439c-be81-b986fa483026",
+      "detail": "The importance of product information for example labelling and patient information and identification."
+    },
+    {
+      "knowledgeId": "dbc291db-e1db-4657-b57e-a23cf8a47a65",
+      "detail": " The differences in the regulatory documentation between major regulatory markets. "
+    },
+    {
+      "knowledgeId": "927d138b-16c4-454f-a92e-2e29e45b19f4",
+      "detail": "How the benefit risk of a product is determined."
+    },
+    {
+      "knowledgeId": "700d06dd-86c0-4718-9312-72bceac4c49f",
+      "detail": "The theory and practical reality of different regulatory procedures. "
+    },
+    {
+      "knowledgeId": "022b6464-9cf4-4910-93d2-64074cdc0b27",
+      "detail": "The strategy for choosing and using the different regulatory procedures and product classifications."
+    },
+    {
+      "knowledgeId": "36be28a8-c718-46e1-a4b3-3a56662511c2",
+      "detail": "The impact of regulatory decision-making on the business, patients and future developments. "
+    },
+    {
+      "knowledgeId": "b3a39b3e-6920-4980-b8c2-53ff143d7dea",
+      "detail": "Scientific progress in areas of interest. "
+    },
+    {
+      "knowledgeId": "b183c4a6-5354-4ba1-97f5-1f85c66068e9",
+      "detail": "The roles and responsibilities of themselves and other stakeholders and how they interact in the delivery of healthcare."
+    }
+  ],
+  "behaviours": [
+    {
+      "behaviourId": "0cf88c6b-344f-4d93-b457-8fddf10d1081",
+      "detail": "Value honesty, act and take decisions in accordance with the law and corporate objectives.\u00A0 Recognise and respect confidentiality. Understanding and respect for the rights and protection of participants human and animal in the development process."
+    },
+    {
+      "behaviourId": "3b005b2d-1f50-4261-b695-8c7fe9a80e02",
+      "detail": "Openness to the scrutiny of others to ensure accountability for the decisions or actions taken and the identification of lessons learnt. Take personal responsibility for working professionally. Meeting business needs through leading and managing regulatory deliverables for assigned projects."
+    },
+    {
+      "behaviourId": "94d46484-f8cb-48f0-814c-2201dc9e44d7",
+      "detail": "Work autonomously, recognising when it is appropriate to seek input from management or others, contribute and communicate effectively within a wide, multi-disciplinary team."
+    },
+    {
+      "behaviourId": "e1749fad-d1eb-42dc-a8db-e23413614a23",
+      "detail": "Take leadership to define and commit to personal development by developing their scientific and regulatory knowledge as the environment evolves. Ensuring an understanding of how developments in science, medicine, healthcare, and regulation will impact on future regulatory strategies and data requirements. Demonstrate the independent learning ability required for continuing professional development including critical reflection."
+    },
+    {
+      "behaviourId": "cc5dc48f-1ce9-489e-a42f-044f4f869f54",
+      "detail": "A positive attitude to compliance, influencing colleagues to be compliant and speaking up if errors or potential problems are identified."
+    },
+    {
+      "behaviourId": "0b51e2af-1c60-4484-b9f4-411ca5e04bb8",
+      "detail": "A commitment to meeting the needs of all stakeholders within and outside the organisation in the best interests of the end user and or patient."
+    }
+  ],
+  "skills": [
+    {
+      "skillId": "ef9c970e-c49f-4956-ac48-e7fd1272d965",
+      "detail": "Coordinate and plan multiple activities or projects in a highly regulated environment, ensuring completion to time, within budget and to an acceptable quality. "
+    },
+    {
+      "skillId": "812d9558-3f49-4b25-8b03-8b2415eb262b",
+      "detail": "Deal with complex issues both systematically and creatively."
+    },
+    {
+      "skillId": "d338beea-baa0-439f-95ca-0b6f51b0e753",
+      "detail": "Seek and use evidence-based strategies to take decisions in the absence of complete data and in complex and unpredictable situations impartially, fairly and on merit, without bias in an open and transparent manner. "
+    },
+    {
+      "skillId": "998f96e0-8b0c-459f-88f1-5668e47c1a35",
+      "detail": "Recognise when it is appropriate to refer the decision.\u00A0 "
+    },
+    {
+      "skillId": "11d18cb6-0273-496f-b99f-358c3f08e617",
+      "detail": "Think critically, take accountability and lead decision making processes, outlining any omissions and justifications of the decisions taken."
+    },
+    {
+      "skillId": "21f2f5cc-cccc-40e1-a70f-4fd42761872a",
+      "detail": "Recognise negotiation strategies and use them with direct and diplomatic approaches, obtaining and maintaining the trust and respect of other stakeholders whilst managing complex interdependencies."
+    },
+    {
+      "skillId": "7a53e15c-c3ec-454a-998a-b595a67059e1",
+      "detail": "Engage in research and the evaluation of data to assess its suitability to support risk and safety arguments in a structured and logical manner; alert stakeholders to gaps in evidence. "
+    },
+    {
+      "skillId": "26eba4df-d977-4a25-92b9-19bfe3b3bc4d",
+      "detail": "Create and offer alternative approaches to mitigate and manage risk where required. "
+    },
+    {
+      "skillId": "50ecf5e3-9de2-459e-9b13-fe6983303491",
+      "detail": "Manage the development and application of evidence-based strategies for operational plans. "
+    },
+    {
+      "skillId": "15a469ef-0032-4793-937f-536dd0b1d0c8",
+      "detail": "Demonstrate self-direction and originality in problem solving, practise with a high level of autonomy."
+    },
+    {
+      "skillId": "f8ed66e9-413e-4e31-9a71-12f9b8d2e948",
+      "detail": "Develop and deliver high level materials that present and communicate complex research information and data analyses to a wide variety of audiences in different settings and through multiple media. "
+    },
+    {
+      "skillId": "d8a2472c-ef90-46f7-8955-37203bbe0e08",
+      "detail": "Written and oral communication that is effective when influencing, negotiating, facilitating and resolving conflicts in risk and safety management with stakeholders. "
+    },
+    {
+      "skillId": "23a0db6a-c649-45d8-bb03-75dd30c7001e",
+      "detail": "Develop and deliver management level presentations which resonate with senior stakeholders, both business and technical."
+    },
+    {
+      "skillId": "e6503223-177d-461c-ae88-710ff6ec83a2",
+      "detail": "Research and organise data from various sources, storing the results in a way that optimises retrieval. "
+    },
+    {
+      "skillId": "6a138af2-726b-4dd6-b758-c5a701252437",
+      "detail": "Develop and manage a network of contacts to share appropriate information and advice. "
+    },
+    {
+      "skillId": "900c814e-49fc-479a-ad96-a51639ada4f6",
+      "detail": "Know when to share information and who to share it with. "
+    },
+    {
+      "skillId": "cb97f0c6-af2c-4a6c-ba6d-08d69e2d8ab9",
+      "detail": "Use knowledge to improve the efficiency of work where possible."
+    },
+    {
+      "skillId": "b3034018-6a7c-4ee0-a1c8-9065996c211f",
+      "detail": "Work autonomously on specific areas of responsibility, in particular leading the development and implementation of the regulatory strategy, whilst interacting with colleagues to contribute to the delivery of project outcomes, recognising the contribution of other functional team members."
+    },
+    {
+      "skillId": "0273ff7f-8731-43de-a0c0-69b1bee7c958",
+      "detail": "Select and use appropriate and required IT systems in support of the regulatory function."
+    }
+  ],
+  "optionsUnstructuredTemplate": [],
+  "proposalApproved": "",
+  "standardApproved": "",
+  "standardPublished": "true",
+  "epaApprovalDate": "",
+  "epaPublished": "true",
+  "fundingApprovalDate": "",
+  "eQAProvider": {
+    "providerName": "Ofqual",
+    "contactName": "",
+    "contactAddress": "Ofqual <br>Earlsdon Park, 53-55 Butts Road, Coventry, CV1 3BH",
+    "contactEmail": "",
+    "webLink": "https://contact.ofqual.gov.uk/"
+  },
+  "approvedForDelivery": "",
+  "integratedApprenticeship": null,
+  "integration": "None",
+  "integratedDegree": "non-degree qualification",
+  "tbReference": "TB0042",
+  "tbMainContact": "skills.england@dwp.gov.uk",
+  "involvedEmployers": "Victrex PLC, Brightwake, AstraZeneca, Vectura, TRAC services Ltd, Amgen, Galderma, BD, Norgine, Clinical Professionals, 3M, Amgen, SLE, Johnson and Johnson, Segulah Consulting, Pfizer, Bayer, NSF, Global Regulatory Services Limited",
+  "otherInvolvedStakeholders": "",
+  "regulated": false,
+  "regulatedBody": "",
+  "coreAndOptions": false,
+  "typicalJobTitles": [
+    "Executive",
+    "Medical device competent person",
+    "Regulatory affairs manager",
+    "Regulatory associate",
+    "Regulatory compliance professional",
+    "Strategist"
+  ],
+  "greenJobTitles": [],
+  "englishAndMathsQualifications": "&lt;p&gt;English and maths qualifications must be completed in line with the &lt;a rel=&quot;noopener&quot; href=&quot;https://www.gov.uk/guidance/apprenticeship-funding-rules&quot; target=&quot;_blank&quot;&gt;apprenticeship funding rules&lt;/a&gt;.&lt;/p&gt;",
+  "reviewDetails": "this apprenticeship will be reviewed in accordance with our change request policy.",
+  "pathway": "Healthcare science",
+  "cluster": "Healthcare science professional",
+  "clusterId": "21",
+  "clusterDescription": "Provide direct patient contact along with high quality diagnosis and care working independently and with other health professionals",
+  "createdDate": "2026-12-16T15:30:45 +00:00",
+  "lastUpdated": "2026-12-16T00:00:00 +00:00",
+  "occupationalStandardApprovalDate": "2018-11-08T00:00:00 +00:00",
+  "banners": "From 1 January 2026, Level 7 apprenticeships will only be government-funded for apprentices who, at the start of their apprenticeship training, are either aged 16-21, or aged under 25 and have an Education, Health and Care (EHC) plan and/or have been, or are, in the care of their local authority. Any individual who started a level 7 apprenticeship before 1 January 2026 will continue to be funded through to completion.",
+  "occupationCode": "OCC0586",
+  "occupationalStandardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0586-in-revision?view=standard#OccupationalStandard",
+  "standardPageUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0586-in-revision",
+  "qualifications": [],
+  "professionalRecognition": [
+    {
+      "bodyName": "Science Council",
+      "level": "Registered Scientist (RSci)",
+      "isPartial": "full",
+      "partialFreeText": ""
+    },
+    {
+      "bodyName": "The Organisation for Professionals in Regulatory Affairs (TOPRA)",
+      "level": "Member or Registered Member (MTOPRA)",
+      "isPartial": "full",
+      "partialFreeText": ""
+    }
+  ],
+  "duties": [],
+  "options": [],
+  "regulationDetail": [],
+  "optionsUnstructuredKsbMapping": [],
+  "careerStarter": false,
+  "coronationEmblem": false,
+  "publishDate": "2027-08-27T00:00:00"
+}
