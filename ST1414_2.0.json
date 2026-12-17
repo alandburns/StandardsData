@@ -5,13 +5,13 @@
   "referenceNumber": "ST1414",
   "learningAimClassCode": "",
   "title": "Specialist teaching assistant",
-  "status": "In development",
-  "approvedForDeliveryPausedStarts": null,
+  "status": "Approved for delivery",
+  "approvedForDeliveryPausedStarts": false,
   "url": "https://skillsengland.education.gov.uk/api/apprenticeshipstandards/ST1414",
   "qualificationStandardUrl": null,
-  "versionNumber": "",
+  "versionNumber": "2.0",
   "change": "Occupational standard and assessment plan revised",
-  "changedDate": "2026-06-17T00:00:00",
+  "changedDate": "2026-12-16T00:00:00",
   "earliestStartDate": "2026-12-14T00:00:00",
   "latestStartDate": null,
   "latestEndDate": null,
@@ -46,7 +46,7 @@
     "Subject teaching assistant"
   ],
   "entryRequirements": "",
-  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/apprenticeships/st1414-in-revision?view=epa",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/apprenticeships/st1414-v2-0?view=epa",
   "ssa1": "13 Education and Training",
   "ssa2": "13.2 Direct learning support",
   "version": "2.0",
@@ -424,7 +424,7 @@
     "contactEmail": "",
     "webLink": "https://contact.ofqual.gov.uk/"
   },
-  "approvedForDelivery": "",
+  "approvedForDelivery": "2024-10-14T00:00:00 +00:00",
   "integratedApprenticeship": null,
   "integration": "None",
   "integratedDegree": "",
@@ -458,12 +458,12 @@
   "clusterId": "170",
   "clusterDescription": "Instruct, coach and assess a learners' education and development needs on a one-to-one basis. Teaching and instruction is usually a secondary set of skills building upon a vocational or academic subject specialism",
   "createdDate": "2026-06-17T10:12:10 +00:00",
-  "lastUpdated": "2026-06-17T00:00:00 +00:00",
+  "lastUpdated": "2026-12-16T00:00:00 +00:00",
   "occupationalStandardApprovalDate": "2024-10-14T00:00:00 +00:00",
   "banners": "",
   "occupationCode": "OCC1414",
-  "occupationalStandardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st1414-in-revision?view=standard#OccupationalStandard",
-  "standardPageUrl": "https://skillsengland.education.gov.uk/apprenticeships/st1414-in-revision",
+  "occupationalStandardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st1414-v2-0?view=standard#OccupationalStandard",
+  "standardPageUrl": "https://skillsengland.education.gov.uk/apprenticeships/st1414-v2-0",
   "qualifications": [],
   "professionalRecognition": [],
   "duties": [
@@ -1104,5 +1104,5 @@
   "optionsUnstructuredKsbMapping": [],
   "careerStarter": false,
   "coronationEmblem": false,
-  "publishDate": "2026-12-14T00:00:00"
+  "publishDate": "2026-12-16T00:00:00"
 }
