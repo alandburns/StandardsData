@@ -5,11 +5,11 @@
   "referenceNumber": "ST1398",
   "learningAimClassCode": "",
   "title": "Machine learning engineer",
-  "status": "In development",
-  "approvedForDeliveryPausedStarts": null,
+  "status": "Approved for delivery",
+  "approvedForDeliveryPausedStarts": true,
   "url": "https://skillsengland.education.gov.uk/api/apprenticeshipstandards/ST1398",
   "qualificationStandardUrl": null,
-  "versionNumber": "",
+  "versionNumber": "2.0",
   "change": "Assessment plan revised",
   "changedDate": "2026-06-09T00:00:00",
   "earliestStartDate": "2026-12-11T00:00:00",
@@ -38,7 +38,7 @@
     "Machine learning operations engineer"
   ],
   "entryRequirements": "",
-  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/apprenticeships/st1398-in-revision?view=epa",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/apprenticeships/st1398-v2-0?view=epa",
   "ssa1": "6 Digital Technology",
   "ssa2": "6.1 Digital technology (practitioners)",
   "version": "2.0",
@@ -344,7 +344,7 @@
     "contactEmail": "",
     "webLink": "https://contact.ofqual.gov.uk/"
   },
-  "approvedForDelivery": "",
+  "approvedForDelivery": "2024-12-18T00:00:00 +00:00",
   "integratedApprenticeship": null,
   "integration": "None",
   "integratedDegree": "non-degree qualification",
@@ -373,8 +373,8 @@
   "occupationalStandardApprovalDate": "2024-12-18T00:00:00 +00:00",
   "banners": "",
   "occupationCode": "OCC1398",
-  "occupationalStandardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st1398-in-revision?view=standard#OccupationalStandard",
-  "standardPageUrl": "https://skillsengland.education.gov.uk/apprenticeships/st1398-in-revision",
+  "occupationalStandardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st1398-v2-0?view=standard#OccupationalStandard",
+  "standardPageUrl": "https://skillsengland.education.gov.uk/apprenticeships/st1398-v2-0",
   "qualifications": [],
   "professionalRecognition": [
     {
