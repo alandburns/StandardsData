@@ -5,14 +5,14 @@
   "referenceNumber": "ST1017",
   "learningAimClassCode": "",
   "title": "Domestic electrician",
-  "status": "In development",
-  "approvedForDeliveryPausedStarts": null,
+  "status": "Approved for delivery",
+  "approvedForDeliveryPausedStarts": false,
   "url": "https://skillsengland.education.gov.uk/api/apprenticeshipstandards/ST1017",
   "qualificationStandardUrl": null,
-  "versionNumber": "",
+  "versionNumber": "2.0",
   "change": "Assessment plan revised",
-  "changedDate": "2026-09-18T00:00:00",
-  "earliestStartDate": "2025-12-17T00:00:00",
+  "changedDate": "2026-12-17T00:00:00",
+  "earliestStartDate": "2026-12-17T00:00:00",
   "latestStartDate": null,
   "latestEndDate": null,
   "overviewOfRole": "Install and maintain electrical services within a domestic setting.",
@@ -35,7 +35,7 @@
     "Domestic electrician"
   ],
   "entryRequirements": "",
-  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/apprenticeships/st1017-in-revision?view=epa",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/apprenticeships/st1017-v2-0?view=epa",
   "ssa1": "5 Construction, Planning and the Built Environment",
   "ssa2": "5.2 Building and construction",
   "version": "2.0",
@@ -221,7 +221,7 @@
     "contactEmail": "Carolyn.Mason@netservices.org.uk",
     "webLink": "https://www.netservices.org.uk/"
   },
-  "approvedForDelivery": "",
+  "approvedForDelivery": "2022-06-01T00:00:00 +00:00",
   "integratedApprenticeship": true,
   "integration": "Statutory integration",
   "integratedDegree": "",
@@ -243,12 +243,12 @@
   "clusterId": "65",
   "clusterDescription": "Design, plan, assemble, install, house, commission, test, maintain, service and repair of all forms of a buildings' emergency, security and utility systems",
   "createdDate": "2026-09-18T10:42:45 +00:00",
-  "lastUpdated": "2026-09-18T00:00:00 +00:00",
+  "lastUpdated": "2026-12-17T00:00:00 +00:00",
   "occupationalStandardApprovalDate": "2022-06-01T00:00:00 +00:00",
   "banners": "",
   "occupationCode": "OCC1017",
-  "occupationalStandardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st1017-in-revision?view=standard#OccupationalStandard",
-  "standardPageUrl": "https://skillsengland.education.gov.uk/apprenticeships/st1017-in-revision",
+  "occupationalStandardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st1017-v2-0?view=standard#OccupationalStandard",
+  "standardPageUrl": "https://skillsengland.education.gov.uk/apprenticeships/st1017-v2-0",
   "qualifications": [
     {
       "qualificationId": "7e1c901c-022f-45f9-a7ae-88704dc85bb8",
@@ -608,5 +608,5 @@
   "optionsUnstructuredKsbMapping": [],
   "careerStarter": true,
   "coronationEmblem": false,
-  "publishDate": "2026-09-18T00:00:00"
+  "publishDate": "2026-12-17T00:00:00"
 }
