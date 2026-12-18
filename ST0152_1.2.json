@@ -5,13 +5,13 @@
   "referenceNumber": "ST0152",
   "learningAimClassCode": "",
   "title": "Installation and maintenance electrician",
-  "status": "Approved for delivery",
-  "approvedForDeliveryPausedStarts": false,
+  "status": "Retired",
+  "approvedForDeliveryPausedStarts": null,
   "url": "https://skillsengland.education.gov.uk/api/apprenticeshipstandards/ST0152",
   "qualificationStandardUrl": null,
   "versionNumber": "1.2",
   "change": "Standard, End-point assessment plan and funding band revised",
-  "changedDate": "2026-09-18T00:00:00",
+  "changedDate": "2026-12-17T00:00:00",
   "earliestStartDate": "2025-07-21T00:00:00",
   "latestStartDate": "2026-12-16T00:00:00",
   "latestEndDate": null,
@@ -254,7 +254,7 @@
   "clusterId": "65",
   "clusterDescription": "Design, plan, assemble, install, house, commission, test, maintain, service and repair of all forms of a buildings' emergency, security and utility systems",
   "createdDate": "2025-09-15T08:05:36 +00:00",
-  "lastUpdated": "2026-09-18T00:00:00 +00:00",
+  "lastUpdated": "2026-12-17T00:00:00 +00:00",
   "occupationalStandardApprovalDate": "2015-09-10T00:00:00 +00:00",
   "banners": "",
   "occupationCode": "OCC0152",
@@ -628,5 +628,5 @@
   "optionsUnstructuredKsbMapping": [],
   "careerStarter": true,
   "coronationEmblem": true,
-  "publishDate": "2026-12-16T00:00:00"
+  "publishDate": "2026-12-17T00:00:00"
 }
