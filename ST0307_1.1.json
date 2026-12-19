@@ -5,13 +5,13 @@
   "referenceNumber": "ST0307",
   "learningAimClassCode": "",
   "title": "Port operative",
-  "status": "Approved for delivery",
-  "approvedForDeliveryPausedStarts": false,
+  "status": "Retired",
+  "approvedForDeliveryPausedStarts": null,
   "url": "https://skillsengland.education.gov.uk/api/apprenticeshipstandards/ST0307",
   "qualificationStandardUrl": null,
   "versionNumber": "1.1",
   "change": "Occupational standard, end-point assessment plan and funding band revised.",
-  "changedDate": "2026-05-13T00:00:00",
+  "changedDate": "2026-12-18T00:00:00",
   "earliestStartDate": "2024-07-19T00:00:00",
   "latestStartDate": "2026-12-17T00:00:00",
   "latestEndDate": null,
@@ -430,7 +430,7 @@
   "clusterId": "16",
   "clusterDescription": "Support a transport facility's operation and/or support the loading and movement of a freight or passenger vehicle or vessel",
   "createdDate": "2024-05-17T14:05:12 +00:00",
-  "lastUpdated": "2026-05-13T00:00:00 +00:00",
+  "lastUpdated": "2026-12-18T00:00:00 +00:00",
   "occupationalStandardApprovalDate": "2018-09-24T00:00:00 +00:00",
   "banners": "",
   "occupationCode": "OCC0307",
@@ -1003,5 +1003,5 @@
   ],
   "careerStarter": false,
   "coronationEmblem": false,
-  "publishDate": "2026-12-17T00:00:00"
+  "publishDate": "2026-12-18T00:00:00"
 }
