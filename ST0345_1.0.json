@@ -5,13 +5,13 @@
   "referenceNumber": "ST0345",
   "learningAimClassCode": "",
   "title": "Digital community manager",
-  "status": "Approved for delivery",
-  "approvedForDeliveryPausedStarts": false,
+  "status": "Retired",
+  "approvedForDeliveryPausedStarts": null,
   "url": "https://skillsengland.education.gov.uk/api/apprenticeshipstandards/ST0345",
   "qualificationStandardUrl": null,
   "versionNumber": "1.0",
   "change": "Approved for delivery",
-  "changedDate": "2026-06-23T00:00:00",
+  "changedDate": "2026-12-18T00:00:00",
   "earliestStartDate": "2019-08-14T00:00:00",
   "latestStartDate": "2026-12-17T00:00:00",
   "latestEndDate": null,
@@ -232,7 +232,7 @@
   "clusterId": "194",
   "clusterDescription": "Facilitate and instigate direct communication online between the end user or customer and the organisation, implementing communication strategies to support business objectives.",
   "createdDate": "2021-01-18T09:44:05 +00:00",
-  "lastUpdated": "2026-06-23T00:00:00 +00:00",
+  "lastUpdated": "2026-12-18T00:00:00 +00:00",
   "occupationalStandardApprovalDate": "2019-08-14T00:00:00 +00:00",
   "banners": "",
   "occupationCode": "OCC0345",
@@ -468,5 +468,5 @@
   "optionsUnstructuredKsbMapping": [],
   "careerStarter": false,
   "coronationEmblem": false,
-  "publishDate": "2026-12-17T00:00:00"
+  "publishDate": "2026-12-18T00:00:00"
 }
