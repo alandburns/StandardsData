@@ -5,13 +5,13 @@
   "referenceNumber": "ST0428",
   "learningAimClassCode": "",
   "title": "Port marine operations officer",
-  "status": "Approved for delivery",
-  "approvedForDeliveryPausedStarts": false,
+  "status": "Retired",
+  "approvedForDeliveryPausedStarts": null,
   "url": "https://skillsengland.education.gov.uk/api/apprenticeshipstandards/ST0428",
   "qualificationStandardUrl": null,
   "versionNumber": "1.0",
   "change": "Approved for delivery",
-  "changedDate": "2026-05-12T00:00:00",
+  "changedDate": "2026-12-18T00:00:00",
   "earliestStartDate": "2018-05-01T00:00:00",
   "latestStartDate": "2026-12-17T00:00:00",
   "latestEndDate": null,
@@ -202,7 +202,7 @@
   "clusterId": "13",
   "clusterDescription": "Manage and lead the operation of a transport facility",
   "createdDate": "2017-11-14T17:09:25 +00:00",
-  "lastUpdated": "2026-05-12T00:00:00 +00:00",
+  "lastUpdated": "2026-12-18T00:00:00 +00:00",
   "occupationalStandardApprovalDate": "2018-05-01T00:00:00 +00:00",
   "banners": "",
   "occupationCode": "OCC0428",
@@ -216,5 +216,5 @@
   "optionsUnstructuredKsbMapping": [],
   "careerStarter": false,
   "coronationEmblem": false,
-  "publishDate": "2026-12-17T00:00:00"
+  "publishDate": "2026-12-18T00:00:00"
 }
