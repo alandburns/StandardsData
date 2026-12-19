@@ -11,8 +11,8 @@
   "qualificationStandardUrl": null,
   "versionNumber": "",
   "change": "Assessment plan revised",
-  "changedDate": "2026-07-07T00:00:00",
-  "earliestStartDate": "2027-01-14T00:00:00",
+  "changedDate": "2026-12-18T00:00:00",
+  "earliestStartDate": null,
   "latestStartDate": null,
   "latestEndDate": null,
   "overviewOfRole": "Managing property-related services, leading a team and taking responsibility for the cost effectiveness and efficiency of their business area.",
@@ -250,9 +250,9 @@
   "clusterId": "22",
   "clusterDescription": "Manage and deliver services to customers along with problem resolution and service improvement",
   "createdDate": "2026-07-07T08:46:25 +00:00",
-  "lastUpdated": "2026-07-07T00:00:00 +00:00",
+  "lastUpdated": "2026-12-18T00:00:00 +00:00",
   "occupationalStandardApprovalDate": "2015-11-26T00:00:00 +00:00",
-  "banners": "This revised apprenticeship and apprenticeship assessment plan are approved by Skills England under the 2025/2026 apprenticeship assessment reforms and are available for information only at present. A lead-in period is currently in effect until 14th January 2027. At the end of the lead-in period, it will replace the current version for new starts once a funding band has been agreed. At the end of the lead-in period, starts can commence, allowing providers and employers to start working with assessment organisations to deliver the assessment. For further details of the changes to apprenticeship assessment, please refer to the Department for education's support guidance.",
+  "banners": "",
   "occupationCode": "OCC0236",
   "occupationalStandardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0236-in-revision?view=standard#OccupationalStandard",
   "standardPageUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0236-in-revision",
@@ -529,5 +529,5 @@
   "optionsUnstructuredKsbMapping": [],
   "careerStarter": false,
   "coronationEmblem": false,
-  "publishDate": "2027-01-14T00:00:00"
+  "publishDate": "2026-12-18T00:00:00"
 }
