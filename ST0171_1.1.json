@@ -13,7 +13,7 @@
   "change": "End-point assessment, standard and funding band revised",
   "changedDate": "2023-01-03T00:00:00",
   "earliestStartDate": "2023-01-01T00:00:00",
-  "latestStartDate": null,
+  "latestStartDate": "2027-06-24T00:00:00",
   "latestEndDate": null,
   "overviewOfRole": "Ensuring that buildings are in a safe working condition.",
   "level": 2,
@@ -902,5 +902,5 @@
   "optionsUnstructuredKsbMapping": [],
   "careerStarter": false,
   "coronationEmblem": false,
-  "publishDate": "2023-01-03T00:00:00"
+  "publishDate": "2027-06-24T00:00:00"
 }
