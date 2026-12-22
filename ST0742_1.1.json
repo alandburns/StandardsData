@@ -11,9 +11,9 @@
   "qualificationStandardUrl": null,
   "versionNumber": "1.1",
   "change": "SSA updated",
-  "changedDate": "2026-09-16T00:00:00",
+  "changedDate": "2026-12-21T00:00:00",
   "earliestStartDate": "2025-12-09T00:00:00",
-  "latestStartDate": null,
+  "latestStartDate": "2027-02-10T00:00:00",
   "latestEndDate": null,
   "overviewOfRole": "Lead the design, creation, maintenance or management of spaces in both natural and built environment.",
   "level": 7,
@@ -246,9 +246,9 @@
   "clusterId": null,
   "clusterDescription": null,
   "createdDate": "2025-12-08T09:37:37 +00:00",
-  "lastUpdated": "2026-09-16T00:00:00 +00:00",
+  "lastUpdated": "2026-12-21T00:00:00 +00:00",
   "occupationalStandardApprovalDate": "2021-07-01T00:00:00 +00:00",
-  "banners": "We are proposing to retire this apprenticeship for new starts due to no starts on programme and no end point assessment organisation (EPAO). The consultation has now closed. All responses will be carefully considered before a final recommendation is made.Please note that retirement of this standard has not yet been authorised.; This apprenticeship standard was approved for delivery by the Institute for Apprenticeships and Technical Education. However, starts on the apprenticeship will only be possible once a suitable end-point assessment organisation (EPAO) has obtained Ofqual recognition. Once the EPAO has obtained Ofqual recognition, funding for apprentice starts will be permitted and this message will be removed.; From 1 January 2026, Level 7 apprenticeships will only be government-funded for apprentices who, at the start of their apprenticeship training, are either aged 16-21, or aged under 25 and have an Education, Health and Care (EHC) plan and/or have been, or are, in the care of their local authority. Any individual who started a level 7 apprenticeship before 1 January 2026 will continue to be funded through to completion.",
+  "banners": "This apprenticeship will be retired from ​10 February 2027. Current apprentices will be able to complete their programme. Although this apprenticeship is being retired, the occupation remains on the Occupational Map for potential use as the basis of another technical education product.; This apprenticeship standard was approved for delivery by the Institute for Apprenticeships and Technical Education. However, starts on the apprenticeship will only be possible once a suitable end-point assessment organisation (EPAO) has obtained Ofqual recognition. Once the EPAO has obtained Ofqual recognition, funding for apprentice starts will be permitted and this message will be removed.; From 1 January 2026, Level 7 apprenticeships will only be government-funded for apprentices who, at the start of their apprenticeship training, are either aged 16-21, or aged under 25 and have an Education, Health and Care (EHC) plan and/or have been, or are, in the care of their local authority. Any individual who started a level 7 apprenticeship before 1 January 2026 will continue to be funded through to completion.",
   "occupationCode": "OCC0742",
   "occupationalStandardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0742-v1-1?view=standard#OccupationalStandard",
   "standardPageUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0742-v1-1",
@@ -891,5 +891,5 @@
   "optionsUnstructuredKsbMapping": [],
   "careerStarter": false,
   "coronationEmblem": false,
-  "publishDate": "2026-09-16T00:00:00"
+  "publishDate": "2027-02-10T00:00:00"
 }
