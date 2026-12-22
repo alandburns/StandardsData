@@ -11,7 +11,7 @@
   "qualificationStandardUrl": null,
   "versionNumber": "1.1",
   "change": "End-point assessment and funding band revised",
-  "changedDate": "2022-11-28T00:00:00",
+  "changedDate": "2026-12-21T00:00:00",
   "earliestStartDate": "2022-11-17T00:00:00",
   "latestStartDate": null,
   "latestEndDate": null,
@@ -526,9 +526,9 @@
   "clusterId": "214",
   "clusterDescription": "Initiate behaviour change and performance improvement to achieve a series of health and fitness goals for an individual or community. Usually working one-to-one or small groups",
   "createdDate": "2023-10-03T06:55:46 +00:00",
-  "lastUpdated": "2022-11-28T00:00:00 +00:00",
+  "lastUpdated": "2026-12-21T00:00:00 +00:00",
   "occupationalStandardApprovalDate": "2019-05-07T00:00:00 +00:00",
-  "banners": "",
+  "banners": "This apprenticeship is in the process of being revised or adjusted. In the meantime, the version below remains approved for delivery. Further details of this and other apprenticeships being revised or adjusted are available in the revisions and adjustments status report.",
   "occupationCode": "OCC0524",
   "occupationalStandardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0524-v1-1?view=standard#OccupationalStandard",
   "standardPageUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0524-v1-1",
@@ -1257,5 +1257,5 @@
   ],
   "careerStarter": false,
   "coronationEmblem": false,
-  "publishDate": "2022-11-28T00:00:00"
+  "publishDate": "2026-12-21T00:00:00"
 }
