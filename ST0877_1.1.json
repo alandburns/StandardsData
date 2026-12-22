@@ -11,9 +11,9 @@
   "qualificationStandardUrl": null,
   "versionNumber": "1.1",
   "change": "Updated SSA",
-  "changedDate": "2026-09-04T00:00:00",
+  "changedDate": "2026-12-21T00:00:00",
   "earliestStartDate": "2025-12-10T00:00:00",
-  "latestStartDate": null,
+  "latestStartDate": "2027-02-10T00:00:00",
   "latestEndDate": null,
   "overviewOfRole": "Provide supporting evidence, documentation and information for an acquiring authority to obtain land for the purposes of large development or infrastructure projects.",
   "level": 4,
@@ -210,9 +210,9 @@
   "clusterId": "138",
   "clusterDescription": "Identify and monitor client requirements, H&S risks, regulatory compliance, environmental impact , build quality, co-ordinate information and manage build costs",
   "createdDate": "2025-12-08T09:37:26 +00:00",
-  "lastUpdated": "2026-09-04T00:00:00 +00:00",
+  "lastUpdated": "2026-12-21T00:00:00 +00:00",
   "occupationalStandardApprovalDate": "2020-12-16T00:00:00 +00:00",
-  "banners": "We are proposing to retire this occupation and apprenticeship for new starts due to no starts on programme since 2024 and no end point assessment organisation (EPAO). The consultation has now closed. All responses will be carefully considered before a final recommendation is made.Please note that retirement of this standard has not yet been authorised.; This apprenticeship standard was approved for delivery by the Institute for Apprenticeships and Technical Education. However, starts on the apprenticeship will only be possible once a suitable end-point assessment organisation (EPAO) has obtained Ofqual recognition. Once the EPAO has obtained Ofqual recognition, funding for apprentice starts will be permitted and this message will be removed.",
+  "banners": "This apprenticeship will be retired from 10 February 2027. Current apprentices will be able to complete their programme. Although this apprenticeship is being retired, the occupation remains on the Occupational Map for potential use as the basis of another technical education product; This apprenticeship standard was approved for delivery by the Institute for Apprenticeships and Technical Education. However, starts on the apprenticeship will only be possible once a suitable end-point assessment organisation (EPAO) has obtained Ofqual recognition. Once the EPAO has obtained Ofqual recognition, funding for apprentice starts will be permitted and this message will be removed.",
   "occupationCode": "OCC0877",
   "occupationalStandardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0877-v1-1?view=standard#OccupationalStandard",
   "standardPageUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0877-v1-1",
@@ -546,5 +546,5 @@
   "optionsUnstructuredKsbMapping": [],
   "careerStarter": false,
   "coronationEmblem": false,
-  "publishDate": "2026-09-04T00:00:00"
+  "publishDate": "2027-02-10T00:00:00"
 }
