@@ -11,9 +11,9 @@
   "qualificationStandardUrl": null,
   "versionNumber": "1.2",
   "change": "End-point assessment plan revised.\nChanges: adjustment to practical activity with questions.\nActivity two removed the word 'fittings'.\nActivity four wording changed to read 'to the dado area of the wall'.\ntolerances and criteria changed for Activity 2, 4 and 5.",
-  "changedDate": "2025-07-29T00:00:00",
+  "changedDate": "2026-12-21T00:00:00",
   "earliestStartDate": "2025-07-29T00:00:00",
-  "latestStartDate": null,
+  "latestStartDate": "2027-06-24T00:00:00",
   "latestEndDate": null,
   "overviewOfRole": "To provide all aspects of painting and decorating.",
   "level": 3,
@@ -441,7 +441,7 @@
   "clusterId": "5",
   "clusterDescription": "Able to use of a range of building materials (wood, brick, block, stone etc.) to construct part/whole structures and also those which are needed to finish a structure (e.g. paint and decorate). Work across domestic through to infrastructure projects and covers both routine and complex work elements. Interprets drawings, contracts, and specifications. Has knowledge of building methods and materials including heritage ones and knowledge of appropriate regulations",
   "createdDate": "2025-07-29T12:45:49 +00:00",
-  "lastUpdated": "2025-07-29T00:00:00 +00:00",
+  "lastUpdated": "2026-12-21T00:00:00 +00:00",
   "occupationalStandardApprovalDate": "2024-07-17T00:00:00 +00:00",
   "banners": "",
   "occupationCode": "OCC1358",
@@ -817,5 +817,5 @@
   "optionsUnstructuredKsbMapping": [],
   "careerStarter": false,
   "coronationEmblem": false,
-  "publishDate": "2025-07-29T00:00:00"
+  "publishDate": "2027-06-24T00:00:00"
 }
