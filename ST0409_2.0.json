@@ -1,0 +1,1037 @@
+{
+  "templateType": "Occupational Standard",
+  "shortAssessment": true,
+  "larsCode": 355,
+  "referenceNumber": "ST0409",
+  "learningAimClassCode": "",
+  "title": "Cyber security technical professional (integrated degree)",
+  "status": "In development",
+  "approvedForDeliveryPausedStarts": null,
+  "url": "https://skillsengland.education.gov.uk/api/apprenticeshipstandards/ST0409",
+  "qualificationStandardUrl": null,
+  "versionNumber": "",
+  "change": "Occupational standards and assessment plan revised.",
+  "changedDate": "2026-12-22T00:00:00",
+  "earliestStartDate": "2028-01-14T00:00:00",
+  "latestStartDate": null,
+  "latestEndDate": null,
+  "overviewOfRole": "Enabling organisations to protect, defend, and respond to cyber threats.",
+  "level": 6,
+  "ePALength": 0,
+  "typicalDuration": 48,
+  "minimumHoursForCompliance": "883",
+  "maxFunding": 24000,
+  "maxFundingAdditionalInformation": "",
+  "route": "Digital",
+  "keywords": [
+    "Cyber Security Technical Professional",
+    "Cyber Security",
+    "Technical Professional",
+    "software",
+    "databases"
+  ],
+  "jobRoles": [
+    "Applied cryptosecurity specialist",
+    "Cyber essentials auditor",
+    "Cyber risk consultant",
+    "Cyber security operations centre (csoc) analyst",
+    "Governance, risk, and compliance (grc) analyst",
+    "Incident response specialist",
+    "Information assurance consultant",
+    "Information security consultant",
+    "Offensive security analyst/specialist",
+    "Penetration tester (“ethical hacker”)",
+    "Security analyst",
+    "Security architect",
+    "Security engineer",
+    "Security tester",
+    "Threat hunter",
+    "Threat intelligence analyst",
+    "Vulnerability analyst"
+  ],
+  "entryRequirements": "",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0409-in-revision?view=epa",
+  "ssa1": "6 Digital Technology",
+  "ssa2": "6.1 Digital technology (practitioners)",
+  "version": "2.0",
+  "standardInformation": "&lt;p&gt;&lt;strong&gt;Role Profile: &lt;/strong&gt;A cyber security technical professional operates in business or technology / engineering functions across a range of sectors of the economy including critical national infrastructure (such as energy, transport, water, finance), public and private, large and small. They will normally operate with a considerable degree of autonomy and will lead teams which research, analyse, model, assess and manage cyber security risks; design, develop, justify, manage and operate secure solutions; and detect and respond to incidents. They work in accordance with applicable laws, regulations, standards and ethics.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Typical Job Roles: &lt;/strong&gt;Cyber Risk Manager; Cyber Risk Analyst; Cyber Research Analyst; Cyber Incident Manager; Cyber Security Engineer; Cyber Security Design Engineer.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Entry Requirements: &lt;/strong&gt;individual employers will set the selection criteria, but this is likely to include three ‘A’ levels, including maths, or other relevant qualifications or experience.&lt;/p&gt;\n&lt;p&gt;A cyber security technical professional has the competencies, knowledge and underpinning skills attitudes and behaviours below.&lt;/p&gt;\n&lt;table border=&quot;0&quot;&gt;\n&lt;tbody&gt;\n&lt;tr&gt;\n&lt;th width=&quot;278&quot; style=&quot;width: 278px&quot;&gt;\n&lt;p&gt;&lt;strong&gt;Technical Competencies&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160; &lt;/strong&gt;&lt;/p&gt;\n&lt;/th&gt;\n&lt;th width=&quot;282&quot; style=&quot;width: 282px&quot;&gt;\n&lt;p&gt;&lt;strong&gt;Technical Knowledge and Understanding&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160; &lt;/strong&gt;&lt;/p&gt;\n&lt;/th&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td width=&quot;278&quot;&gt;\n&lt;p&gt;1: N/A&lt;/p&gt;\n&lt;/td&gt;\n&lt;td width=&quot;282&quot;&gt;\n&lt;p&gt;Foundations of cyber security, its significance, concepts, threats, vulnerabilities and assurance.&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td width=&quot;278&quot;&gt;\n&lt;p&gt;2: Design, build, configure, optimise, test and troubleshoot simple and complex networks.&lt;/p&gt;\n&lt;/td&gt;\n&lt;td width=&quot;282&quot;&gt;\n&lt;p&gt;Network foundations, connections, internetworking, protocols, standards, performance, security and server virtualisation.&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td width=&quot;278&quot;&gt;\n&lt;p&gt;3: Apply statistical techniques to large data sets. Identify vulnerabilities in big data architectures and deployment.&lt;/p&gt;\n&lt;/td&gt;\n&lt;td width=&quot;282&quot;&gt;\n&lt;p&gt;Information management, big data concepts, statistical techniques, database concepts and data quality.&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td width=&quot;278&quot;&gt;\n&lt;p&gt;4: Build test and debug a digital system to a specification.&lt;/p&gt;\n&lt;/td&gt;\n&lt;td width=&quot;282&quot;&gt;\n&lt;p&gt;Computer architecture, digital logic, machine level representation of data.&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td width=&quot;278&quot;&gt;\n&lt;p&gt;5: Configure an Operating System in accordance with security policy. Identify threats and features.&lt;/p&gt;\n&lt;/td&gt;\n&lt;td width=&quot;282&quot;&gt;\n&lt;p&gt;Operating System principles, architectures, features, mechanisms, security features and exploits.&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td width=&quot;278&quot;&gt;\n&lt;p&gt;6: Write, test, debug programs in high and low level languages and scripts.&lt;/p&gt;\n&lt;/td&gt;\n&lt;td width=&quot;282&quot;&gt;\n&lt;p&gt;Algorithm and program design, concepts, compilers and logic. Programming languages.&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td width=&quot;278&quot;&gt;\n&lt;p&gt;7: Design, implement and analyse algorithms.&lt;/p&gt;\n&lt;/td&gt;\n&lt;td width=&quot;282&quot;&gt;\n&lt;p&gt;Algorithms, complexity and discrete maths.&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td width=&quot;278&quot;&gt;\n&lt;p&gt;8: Construct software to interact with the real world and analyse for security exploits.&lt;/p&gt;\n&lt;/td&gt;\n&lt;td width=&quot;282&quot;&gt;\n&lt;p&gt;How software interacts with the hardware and real world environment and security issues.&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td width=&quot;278&quot;&gt;\n&lt;p&gt;9: Analyse malware &amp; identify its mechanisms.&lt;/p&gt;\n&lt;/td&gt;\n&lt;td width=&quot;282&quot;&gt;\n&lt;p&gt;Malware, reverse engineering, obfuscation.&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td width=&quot;278&quot;&gt;\n&lt;p&gt;10: Apply secure programming principles and design patterns to address security issues.&lt;/p&gt;\n&lt;/td&gt;\n&lt;td width=&quot;282&quot;&gt;\n&lt;p&gt;Defensive programming, malware resistance, code analysis, formal methods, good practice.&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td width=&quot;278&quot;&gt;\n&lt;p&gt;11: Apply system engineering and software development methodologies and models.&lt;/p&gt;\n&lt;/td&gt;\n&lt;td width=&quot;282&quot;&gt;\n&lt;p&gt;System development principles, tools, approaches, complexity, software engineering.&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td width=&quot;278&quot;&gt;\n&lt;p&gt;12: Discover, identify and analyse threats, attack techniques, vulnerabilities and mitigations.&lt;/p&gt;\n&lt;/td&gt;\n&lt;td width=&quot;282&quot;&gt;\n&lt;p&gt;Threats, vulnerabilities, impacts and mitigations in ICT systems and the enterprise environment.&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td width=&quot;278&quot;&gt;\n&lt;p&gt;13: Assess culture &amp; individual responsibilities.&lt;/p&gt;\n&lt;/td&gt;\n&lt;td width=&quot;282&quot;&gt;\n&lt;p&gt;Human dimensions of cyber security.&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td width=&quot;278&quot;&gt;\n&lt;p&gt;14: Undertake ethical system reconnaissance and intelligence analysis.&lt;/p&gt;\n&lt;/td&gt;\n&lt;td width=&quot;282&quot;&gt;\n&lt;p&gt;Structured and ethical intelligence analysis, methods, techniques.&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td width=&quot;278&quot;&gt;\n&lt;p&gt;15: Undertake risk modelling, analysis and trades.&lt;/p&gt;\n&lt;/td&gt;\n&lt;td width=&quot;282&quot;&gt;\n&lt;p&gt;Management of cyber security risk, tools and techniques.&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td width=&quot;278&quot;&gt;\n&lt;p&gt;16: Undertake risk assessment to an external standard.&lt;/p&gt;\n&lt;/td&gt;\n&lt;td width=&quot;282&quot;&gt;\n&lt;p&gt;Quantitative &amp; qualitative risk management theory &amp; practice, role of risk stakeholders.&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td width=&quot;278&quot;&gt;\n&lt;p&gt;17: Apply a management system and develop an information security management plan.&lt;/p&gt;\n&lt;/td&gt;\n&lt;td width=&quot;282&quot;&gt;\n&lt;p&gt;Concepts &amp; benefits of security management systems, governance &amp; international standards.&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td width=&quot;278&quot;&gt;\n&lt;p&gt;18: Configure and use security technology components and key management.&lt;/p&gt;\n&lt;/td&gt;\n&lt;td width=&quot;282&quot;&gt;\n&lt;p&gt;Security components: how they are used for security / business benefit. Crypto &amp; key management.&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td width=&quot;278&quot;&gt;\n&lt;p&gt;19: Design &amp; evaluate a system to a security case.&lt;/p&gt;\n&lt;/td&gt;\n&lt;td width=&quot;282&quot;&gt;\n&lt;p&gt;How to compose a justified security case.&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td width=&quot;278&quot;&gt;\n&lt;p&gt;20: Architect, analyse &amp; justify a secure system.&lt;/p&gt;\n&lt;/td&gt;\n&lt;td width=&quot;282&quot;&gt;\n&lt;p&gt;Understand security assurance, how to achieve it and how to apply security principles&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td width=&quot;278&quot;&gt;\n&lt;p&gt;21: Develop an assurance strategy.&lt;/p&gt;\n&lt;/td&gt;\n&lt;td width=&quot;282&quot;&gt;\n&lt;p&gt;Assurance concepts &amp; approaches.&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td width=&quot;278&quot;&gt;\n&lt;p&gt;22: Security monitoring, analysis and intrusion detection. Recognise anomalies &amp; behaviours.&lt;/p&gt;\n&lt;/td&gt;\n&lt;td width=&quot;282&quot;&gt;\n&lt;p&gt;How to diagnose cause from observables. Application of SIEM (Security Information and Event Management) tools &amp; techniques.&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td width=&quot;278&quot;&gt;\n&lt;p&gt;23: Manage intrusion response, including with 3rd parties.&lt;/p&gt;\n&lt;/td&gt;\n&lt;td width=&quot;282&quot;&gt;\n&lt;p&gt;Cyber incident response, management, escalation, investigation &amp; 3rd party involvement.&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td width=&quot;278&quot;&gt;\n&lt;p&gt;24: N/A&lt;/p&gt;\n&lt;/td&gt;\n&lt;td width=&quot;282&quot;&gt;\n&lt;p&gt;Legal, regulatory, compliance &amp; standards environment.&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td width=&quot;278&quot;&gt;\n&lt;p&gt;25: Organise testing &amp; investigation work in accordance with legal &amp; ethical requirements.&lt;/p&gt;\n&lt;/td&gt;\n&lt;td width=&quot;282&quot;&gt;\n&lt;p&gt;Applicability of laws regulations &amp; ethical standards.&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td width=&quot;278&quot;&gt;\n&lt;p&gt;26: Develop &amp; apply information security policy to implement legal or regulatory requirements.&lt;/p&gt;\n&lt;/td&gt;\n&lt;td width=&quot;282&quot;&gt;\n&lt;p&gt;Legal responsibilities of system owners, users, employers, employees.&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td colspan=&quot;2&quot; width=&quot;560&quot;&gt;\n&lt;h3&gt;&lt;strong&gt;Underpinning professional, interpersonal and business skills&lt;/strong&gt;&lt;/h3&gt;\n&lt;p&gt;&#160;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;Fluent in written communications and able to articulate complex issues.&#160;&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Makes concise, engaging and well-structured verbal presentations, arguments and explanations.&#160;&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Able to deal with different, competing interests within and outside the organisation with excellent negotiation skills.&#160;&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Able to identify the preferences, motivations, strengths and limitations of other people and apply these insights to work more effectively with and to motivate others.&#160;&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Able to work effectively with others to achieve a common goal.&#160;&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Competent in active listening and in leading, influencing and persuading others.&#160;&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Able to give and receive feedback constructively and incorporate it into his/her own development and life-long learning.&#160;&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Analytical and critical thinking skills for Technology Solutions development and can systematically analyse and apply structured problem solving techniques to complex systems and situations.&#160;&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Able to put forward, demonstrate value and gain commitment to a moderately complex technology-oriented solution, demonstrating understanding of business need, using open questions and summarising skills and basic negotiating skills.&#160;&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Can conduct effective research, using literature and other media.&#160;&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Logical thinking and creative approach to problem solving.&#160;&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Able to demonstrate a ‘security mind-set’ (how to break as well as make).&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h3&gt;&lt;strong&gt;Behaviours&lt;/strong&gt;&lt;/h3&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;Demonstrates business disciplines, ethics and courtesies, demonstrating timeliness and focus when faced with distractions and the ability to complete tasks to a deadline with high quality.&#160;&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Flexible attitude and ability to perform under pressure.&#160;&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;A thorough approach to work in the cyber security role.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;/tbody&gt;\n&lt;/table&gt;\n&lt;p&gt;&lt;strong&gt;&lt;br&gt;Qualifications: &lt;/strong&gt;BSC (Hons) Cyber Security Technical Professional Degree. Apprentices without Level 2 English and maths must achieve this prior to taking the end-point assessment.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Professional Recognition: &lt;/strong&gt;recognised for entry to Institute of Information Security Professionals membership at Associate level.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Duration: &lt;/strong&gt;the duration of this apprenticeship is typically 48 months.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Level&lt;/strong&gt;: this is a Level 6 apprenticeship.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Review Date: &lt;/strong&gt;this standard will be reviewed three years from the publication date.&lt;/p&gt;",
+  "occupationalSummary": "&lt;p class=&quot;MsoNormal&quot; style=&quot;margin-bottom: 0; line-height: normal&quot;&gt;&lt;span lang=&quot;EN-US&quot; style=&quot;font-size: 11pt&quot;&gt;This occupation is found in all sectors and organisations that employ technology, for example Digital, Telecoms, Technology, Business Services, Defence, Government, Finance, Health, Retail, Hospitality, Critical Infrastructure, Transport, Automotive sectors; and in all types and sizes of organisation including large corporates, public sector bodies, academic institutions, charities, and small and medium enterprise (SME).&lt;/span&gt;&lt;/p&gt;\n&lt;p class=&quot;MsoNormal&quot; style=&quot;margin-bottom: 0; line-height: normal&quot;&gt;&#160;&lt;/p&gt;\n&lt;p class=&quot;MsoNormal&quot; style=&quot;margin-bottom: 0; line-height: normal&quot;&gt;&lt;span lang=&quot;EN-US&quot; style=&quot;font-size: 11pt&quot;&gt;The broad purpose of the occupation is to enable organisations to protect, defend, and respond to cyber threats.&lt;/span&gt;&lt;/p&gt;\n&lt;p class=&quot;MsoNormal&quot; style=&quot;margin-bottom: 0; line-height: normal&quot;&gt;&#160;&lt;/p&gt;\n&lt;p class=&quot;MsoNormal&quot; style=&quot;margin-bottom: 0; line-height: normal&quot;&gt;&lt;span lang=&quot;EN-US&quot; style=&quot;font-size: 11pt&quot;&gt;In their daily work, an employee in this occupation interacts with a broad range of people from their own organisation and externally including suppliers and customers, technical specialists, non-specialists, peers and senior representatives. The roles are typically office or computer room/lab based. Some employers will also have security clearance requirements, which may impose residency or nationality restrictions.&lt;/span&gt;&lt;/p&gt;\n&lt;p class=&quot;MsoNormal&quot; style=&quot;margin-bottom: 0; line-height: normal&quot;&gt;&#160;&lt;/p&gt;\n&lt;p class=&quot;MsoNormal&quot; style=&quot;margin-bottom: 0; line-height: normal&quot;&gt;&lt;span lang=&quot;EN-US&quot; style=&quot;font-size: 11pt&quot;&gt;An employee in this occupation will be responsible for understanding cyber threats and how to mitigate risks and consequences arising from them, and applying practical cyber security knowledge within legal, regulatory and ethical frameworks. All roles apply cyber security expertise in a business or organisational context. Cyber security requires analytical and creative problem solving, taking account of technical and sociotechnical (human) factors.&lt;/span&gt;&lt;/p&gt;",
+  "knowledges": [
+    {
+      "knowledgeId": "fbdc08f2-75e7-4d72-b98b-d3b6b3642982",
+      "detail": "Foundations of cyber security, its significance, concepts considering confidentiality, integrity, availability, risk, threats, vulnerabilities and assurance and how they inter-relate."
+    },
+    {
+      "knowledgeId": "6e6ff9a2-2dda-4e69-b3fe-4d4c8b018946",
+      "detail": "Foundations of network technology considering communications, internetworking, protocols, standards, performance, and security features."
+    },
+    {
+      "knowledgeId": "ff20b869-52a2-46de-a51e-169edb34fe18",
+      "detail": "Foundations of data technology considering databases, machine learning, artificial intelligence, digital representation of systems, data governance, and security features."
+    },
+    {
+      "knowledgeId": "bc07ed7d-fea0-40a3-acad-659492f1c528",
+      "detail": "Foundations of processing architectures considering logic, memory, physical and virtual hardware, machine level coding, operational technology, logic controllers, and security features."
+    },
+    {
+      "knowledgeId": "5db8db64-2a8f-4df1-888c-860bc8aac244",
+      "detail": "Foundations of operating systems considering architectures, mechanisms, virtualisation, and security features."
+    },
+    {
+      "knowledgeId": "4c4dfccc-fff6-4204-8d2f-ea10ef5556b0",
+      "detail": "Foundations of algorithm and program design considering concepts, compiled, interpreted, object oriented, and scripting."
+    },
+    {
+      "knowledgeId": "07333c25-cbe5-497a-84ab-9d5ec61aa1b4",
+      "detail": "Attack surface that arises from the interplay between software, hardware and industrial control or critical infrastructure environment."
+    },
+    {
+      "knowledgeId": "2ba9de6c-a885-47d2-a556-7edbf1a63943",
+      "detail": "Foundations of reverse engineering malware."
+    },
+    {
+      "knowledgeId": "d2a3e035-879b-4b86-9a54-045f930467e2",
+      "detail": "Secure by design engineering practices considering lifecycle, software and hardware composition, secure coding, code analysis, testing & patching, memory safety, and malware resistance."
+    },
+    {
+      "knowledgeId": "f66fcbf0-7f93-4c00-a8ab-7c636344e6a9",
+      "detail": "Secure by design engineering practices considering lifecycle, system engineering and service architecture, including supply chain."
+    },
+    {
+      "knowledgeId": "ad354253-3f82-4752-b92b-0443a77cae7a",
+      "detail": "Threats, vulnerabilities, impacts and mitigations applied to digital systems."
+    },
+    {
+      "knowledgeId": "efeb5a66-f282-458f-8188-a0416a7dae92",
+      "detail": "Human dimensions of cyber security."
+    },
+    {
+      "knowledgeId": "95da175f-8181-4484-9bc2-d394586a4733",
+      "detail": "Methods and techniques for structured and ethical intelligence analysis and assessment."
+    },
+    {
+      "knowledgeId": "4ee2da75-12bc-4d90-8e5f-1ac7b880d02e",
+      "detail": "Methods and techniques for cyber security risk analysis and assessment."
+    },
+    {
+      "knowledgeId": "2154309a-4c45-4f1f-9712-f80e19b5f31c",
+      "detail": "Approaches to evaluate the significance of risk assessments in the threat context to advise the organisation's risk stakeholders."
+    },
+    {
+      "knowledgeId": "cb5beb48-b34d-44bd-95b7-f6eccc1673d9",
+      "detail": "UK and international standards, including ISO27001, EU NIS and UK GovAssure, for security management and their application in an organisation."
+    },
+    {
+      "knowledgeId": "c706f947-1612-4094-be63-ff56d5e39c02",
+      "detail": "Function and beneficial use of the different types of security controls and components, including for access, connectivity, identity, and integrity."
+    },
+    {
+      "knowledgeId": "27f0d9c0-bd57-44f0-9ef7-233105e72696",
+      "detail": "Form and structure of a security case for an organisation's risk stakeholders."
+    },
+    {
+      "knowledgeId": "ca40dc36-383e-43da-ae8a-032c3fda333c",
+      "detail": "Methods and techniques to evidence confidence in the implemented security controls, resilience measures and supply chain, through life."
+    },
+    {
+      "knowledgeId": "ee9730c8-9515-4d1d-9e6f-98ced2606c38",
+      "detail": "Methods, tools and techniques for detecting threat actor activity and attacks, including indicators of compromise, threat actor tactics, techniques and procedures."
+    },
+    {
+      "knowledgeId": "2f28fbc4-8b0e-4f7b-85ef-2c252695179a",
+      "detail": "Approaches to incident response including management, escalation, investigation, 3rd party involvement, supply chain, customers and wider stakeholders."
+    },
+    {
+      "knowledgeId": "ae405300-6b10-464f-81c2-508c55dfdcc1",
+      "detail": "Cyber security and data protection laws and regulations and ethical standards that are applicable in the UK."
+    },
+    {
+      "knowledgeId": "7ebf882b-4f6a-489f-978f-44594b98e6ef",
+      "detail": "Essential role of wider organisational stakeholders and supply chain in achieving desired security outcomes."
+    },
+    {
+      "knowledgeId": "7e9fb537-5ef5-4cb6-9e3f-cb1fd98d4906",
+      "detail": "Security aspects of technology foundations when applied in real and relevant solutions."
+    }
+  ],
+  "behaviours": [
+    {
+      "behaviourId": "925dd776-7b25-409e-9866-0fb0fb26cfc1",
+      "detail": "Produces clear written reports and presentations about complex issues."
+    },
+    {
+      "behaviourId": "f09a6288-400c-475c-8ad8-17bd5dda75d6",
+      "detail": "Makes concise, engaging and well-structured verbal presentations, arguments and explanations."
+    },
+    {
+      "behaviourId": "4031b458-d792-4c8a-81c1-1b63567cc675",
+      "detail": "Sensitive to the preferences, motivations, strengths and limitations of other people."
+    },
+    {
+      "behaviourId": "31df8d83-5a66-4b39-bd81-9a2a8ccda81c",
+      "detail": "Works effectively with others to achieve a common goal (Demonstrates effective teamwork)."
+    },
+    {
+      "behaviourId": "77cf219b-3854-4f41-aff0-f3113f5d269a",
+      "detail": "Leads, influences and persuades others (Leads in the sense that by their behaviour sets the right example)."
+    },
+    {
+      "behaviourId": "1051035a-0001-47c6-99c7-cdadf7d5b8cb",
+      "detail": "Gives feedback to beneficial effect and incorporates received feedback into his/her own learning and development (Giving & receiving feedback)."
+    },
+    {
+      "behaviourId": "9f7c09e1-1919-41a8-b1bc-4cf49ac4fd2e",
+      "detail": "Demonstrates professional behaviours, ethics and courtesies, timeliness and focus when faced with distractions, and completes tasks to deadlines meeting quality expectations (Be professional)."
+    },
+    {
+      "behaviourId": "4ca7dca0-130c-44fa-a3bd-2afc9c703950",
+      "detail": "Continues to apply expected methods and works in a structured way when under the pressures inherent in a crisis (for example a cyber security incident) (Continue to be professional in a crisis)."
+    },
+    {
+      "behaviourId": "26b9dfe2-5d54-4611-ae00-c53c878581b5",
+      "detail": "Works independently with minimal supervision."
+    },
+    {
+      "behaviourId": "3edb2df9-7bc7-4360-a56a-18fde69808a9",
+      "detail": "Demonstrates balanced perspective considering the technology solution, business objectives and the user experience."
+    },
+    {
+      "behaviourId": "b3c2d5af-0bda-43c6-bcaa-855ccd1138b5",
+      "detail": "Wins business commitment to support technology arguments with excellent persuasion."
+    },
+    {
+      "behaviourId": "2aad4864-8024-446d-9622-7b3fd2324eb7",
+      "detail": "Deals with different, competing interests within and outside the organisation with excellent negotiation."
+    },
+    {
+      "behaviourId": "98dea653-9451-425d-8214-d63d92625903",
+      "detail": "Logical thinking and creative approach to problem solving."
+    },
+    {
+      "behaviourId": "79addfd3-88db-4a83-8b7c-58c3e114ff67",
+      "detail": "Anticipates potential issues and takes initiative to prevent problems or propose solutions."
+    },
+    {
+      "behaviourId": "8a315694-61b4-438a-9175-b7f6da565c2b",
+      "detail": "Demonstrates a ‘security mind-set’: shows a deep curiosity about how systems function, how they can be compromised, and how they can be secured (how to break as well as fix)."
+    },
+    {
+      "behaviourId": "451017f7-d48d-47df-b141-7fffb7ada650",
+      "detail": "Demonstrates inherent scepticism, persistent challenge and obsessive search for independent evidence (in cyber security to mitigate propaganda, ‘fake news’, ('vendor claims'), group think)."
+    },
+    {
+      "behaviourId": "6b98ed72-a4ae-4d9b-829f-cc10cdd1e8c3",
+      "detail": "Demonstrates a thorough approach to cyber security, showing meticulousness, accuracy, and a focus on progress towards intended outcomes."
+    },
+    {
+      "behaviourId": "315e8d56-a2e1-4a1e-a893-3822501b32e0",
+      "detail": "Exhibits a strong desire and ability to continuously learn, adapt to new information, and independently seek out knowledge to stay current and effective."
+    }
+  ],
+  "skills": [
+    {
+      "skillId": "2fc8fc1b-65e3-4584-a3f1-0168ea8d9144",
+      "detail": "Apply an attackers perspective."
+    },
+    {
+      "skillId": "a892735e-aa37-42a1-936f-e62204ca7ea9",
+      "detail": "Design, build, configure, optimise, test and troubleshoot complex networks."
+    },
+    {
+      "skillId": "ae3b0f8f-e3a7-4eaa-95e4-2fc7c3818625",
+      "detail": "Apply data collection, processing and analysis tools and methods."
+    },
+    {
+      "skillId": "6efde3d4-6e69-4763-9a01-720e2113f862",
+      "detail": "Build, test and troubleshoot a digital system to a specification."
+    },
+    {
+      "skillId": "09a02e14-b336-423b-aa98-41d05357f0a4",
+      "detail": "Configure an operating system in accordance with recognised good practice, law, regulation and local security policy."
+    },
+    {
+      "skillId": "f3758e58-5fcd-4439-a625-08da694ef615",
+      "detail": "Write, test, debug programs in high and low level languages and scripts."
+    },
+    {
+      "skillId": "93d237c3-cbe7-4b15-a71f-547dc2b43248",
+      "detail": "Design, implement and analyse algorithms for solving problems."
+    },
+    {
+      "skillId": "7fae7c0c-8ea4-46a9-ae10-cb4848a00e82",
+      "detail": "Construct solutions involving software, physical systems and people and analyse for security exploits."
+    },
+    {
+      "skillId": "0770974c-7d90-4259-ac9f-c375d184f57b",
+      "detail": "Analyse malware and identify its mechanisms."
+    },
+    {
+      "skillId": "e8d60e38-6849-40e2-bd4e-f4884ce32e67",
+      "detail": "Apply secure programming principles and design patterns to address security issues."
+    },
+    {
+      "skillId": "5028696c-53b9-468b-bd68-2013c4d05746",
+      "detail": "Apply engineering and software development methodologies and models."
+    },
+    {
+      "skillId": "e30e33c4-abb5-40b0-9c57-873e8c1cbdb6",
+      "detail": "Discover, identify and analyse threats, attack techniques, vulnerabilities and mitigations."
+    },
+    {
+      "skillId": "516fa9ba-4625-47d5-a4a3-dbee2e75f096",
+      "detail": "Evaluate the cyber risk arising from an organisation's culture and the effectiveness of individual roles and responsibilities."
+    },
+    {
+      "skillId": "2982e37f-90b9-4428-bfa3-4ea11eaa7f74",
+      "detail": "Undertake ethical system reconnaissance."
+    },
+    {
+      "skillId": "748c1cf7-eee9-4a8c-b15e-2cbf3ccfbeb6",
+      "detail": "Conduct cyber threat and risk modelling and analysis to determine their significance in a context."
+    },
+    {
+      "skillId": "e72770e8-bb35-4475-8cdd-176bf5d7c88d",
+      "detail": "Undertake cyber risk assessments to external standards and frameworks."
+    },
+    {
+      "skillId": "c966e812-15e1-4a6e-bc18-87f862776f08",
+      "detail": "Apply an information security management system to develop an information security management plan."
+    },
+    {
+      "skillId": "bb74e4d9-e576-41eb-bd4d-1158cdc547f0",
+      "detail": "Configure and operate security technology components including boundary control, access control, attack detection, system audit, cryptography management, separation and virtualisation."
+    },
+    {
+      "skillId": "dc29b827-04c9-4dda-91a5-c4d34f95eac5",
+      "detail": "Architect a system in accordance with a security case."
+    },
+    {
+      "skillId": "16a0ac47-4328-44b2-a9e9-d8d3ba9406e9",
+      "detail": "Critically analyse secure architectural solutions and security controls against defined security objectives."
+    },
+    {
+      "skillId": "38678479-4e47-48d3-9c57-63a8e1f8af69",
+      "detail": "Apply and justify an assurance approach to give sufficient basis for confidence that a solution meets its intended security outcomes."
+    },
+    {
+      "skillId": "e9234013-597b-4ab2-9765-7f79e54dff94",
+      "detail": "Proactively find threat actor activities in a system using monitoring, analysis, intrusion detection and threat hunting tools and methods."
+    },
+    {
+      "skillId": "1404bb3d-987f-495d-8ae4-682b90e5e36d",
+      "detail": "Execute incident response plans and procedures collaborating with internal and external stakeholders including suppliers, clients, authorities and specialists."
+    },
+    {
+      "skillId": "42c0942c-2cbd-42ab-9dcc-30692523bc2f",
+      "detail": "Define scope of security testing and forensic investigation activities in accordance with legal and ethical requirements to meet security objectives."
+    },
+    {
+      "skillId": "40918310-dbf2-406d-a4a7-a9e6450118d3",
+      "detail": "Develop and apply an information security policy or process to address an identified risk or to meet legal or regulatory requirements."
+    },
+    {
+      "skillId": "88109bd1-c332-4cdb-be5c-65c510ddd41b",
+      "detail": "Devise and integrate automation to optimise a cyber security function."
+    },
+    {
+      "skillId": "5cb0dd0a-c0a3-4079-a1be-b1ab123a37a3",
+      "detail": "Apply an intelligence lifecycle to cyber threat data in an organisational context."
+    }
+  ],
+  "optionsUnstructuredTemplate": [],
+  "proposalApproved": "",
+  "standardApproved": "",
+  "standardPublished": "true",
+  "epaApprovalDate": "",
+  "epaPublished": "true",
+  "fundingApprovalDate": "",
+  "eQAProvider": {
+    "providerName": "Office for Students",
+    "contactName": "",
+    "contactAddress": "Westward House<br>Lime Kiln Close<br>Stoke Gifford<br>BRISTOL<br>BS34 8SR<br>tel 0117 931 7317",
+    "contactEmail": "apprenticeshipEQA@officeforstudents.org.uk",
+    "webLink": "https://www.officeforstudents.org.uk/"
+  },
+  "approvedForDelivery": "",
+  "integratedApprenticeship": true,
+  "integration": "Degree-apprenticeship",
+  "integratedDegree": "integrated degree",
+  "tbReference": "TB0146",
+  "tbMainContact": "skills.england@dwp.gov.uk",
+  "involvedEmployers": "QinetiQ (Chair of the employer group), Accenture, BAE Systems, BT, Cabinet Office, The Chartered Institute of Information Security (CIISec), DarkTrace, Department for Science, Innovation and Technology (DSIT), Department for Works and Pensions (DWP), Fox Red Risk, Fujitsu, IBM, Keibra, Lloyds Banking Group, Ministry of Housing, Communities & Local Government (MHCLG), Multiverse, Network Rail, PA, PwC, QA, Raytheon, Siemens, Sky, Specialist Hub, TechSkills, TechUK, UK Cyber Security Council",
+  "otherInvolvedStakeholders": "Birmingham City University, Blackpool and The Fylde College, City & Guilds, Liverpool John Moores University, MK:U, Cranfield University, Open University, University of Gloucestershire, University of Staffordshire\n",
+  "regulated": false,
+  "regulatedBody": "",
+  "coreAndOptions": false,
+  "typicalJobTitles": [
+    "Applied cryptosecurity specialist",
+    "Cyber essentials auditor",
+    "Cyber risk consultant",
+    "Cyber security operations centre (csoc) analyst",
+    "Governance, risk, and compliance (grc) analyst",
+    "Incident response specialist",
+    "Information assurance consultant",
+    "Information security consultant",
+    "Offensive security analyst/specialist",
+    "Penetration tester (“ethical hacker”)",
+    "Security analyst",
+    "Security architect",
+    "Security engineer",
+    "Security tester",
+    "Threat hunter",
+    "Threat intelligence analyst",
+    "Vulnerability analyst"
+  ],
+  "greenJobTitles": [],
+  "englishAndMathsQualifications": "&lt;p&gt;English and maths qualifications must be completed in line with the &lt;a rel=&quot;noopener&quot; href=&quot;https://www.gov.uk/guidance/apprenticeship-funding-rules&quot; target=&quot;_blank&quot;&gt;apprenticeship funding rules&lt;/a&gt;.&lt;/p&gt;",
+  "reviewDetails": "this apprenticeship will be reviewed in accordance with our change request policy.",
+  "pathway": "Digital Support and Services",
+  "cluster": "Cyber security professional",
+  "clusterId": "184",
+  "clusterDescription": "Provide and implement cyber security technology enabled solutions for internal and external customers",
+  "createdDate": "2026-12-22T13:51:23 +00:00",
+  "lastUpdated": "2026-12-22T00:00:00 +00:00",
+  "occupationalStandardApprovalDate": "2018-09-24T00:00:00 +00:00",
+  "banners": "",
+  "occupationCode": "OCC0409",
+  "occupationalStandardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0409-in-revision?view=standard#OccupationalStandard",
+  "standardPageUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0409-in-revision",
+  "qualifications": [
+    {
+      "qualificationId": "11bdcddc-5894-450c-9e2b-ecbef20334d6",
+      "title": "BSC (Hons) Cyber Security Technical Professional Degree",
+      "level": "6 (integrated degree)",
+      "anyAdditionalInformation": "",
+      "qualificationEpaIntegration": "",
+      "mappedOptions": []
+    }
+  ],
+  "professionalRecognition": [
+    {
+      "bodyName": "UK Cyber Security Council",
+      "level": "Associate",
+      "isPartial": "full",
+      "partialFreeText": ""
+    },
+    {
+      "bodyName": "The Crisis Resilience Professionals Guild",
+      "level": "Member",
+      "isPartial": "partial",
+      "partialFreeText": "In order to enter the Crisis Resilience Professionals Guild at Member Level, apprentices would need to complete the Guild’s bite-size course entitled \"The Introduction to Resilience & Security\". "
+    }
+  ],
+  "duties": [
+    {
+      "dutyID": "c20cbb0b-08e0-4762-b133-b423f10f7adb",
+      "dutyDetail": "Conduct technical research on attack techniques and malware.",
+      "isThisACoreDuty": 1,
+      "mappedBehaviour": [
+        "925dd776-7b25-409e-9866-0fb0fb26cfc1",
+        "1051035a-0001-47c6-99c7-cdadf7d5b8cb",
+        "9f7c09e1-1919-41a8-b1bc-4cf49ac4fd2e",
+        "26b9dfe2-5d54-4611-ae00-c53c878581b5",
+        "8a315694-61b4-438a-9175-b7f6da565c2b",
+        "451017f7-d48d-47df-b141-7fffb7ada650",
+        "315e8d56-a2e1-4a1e-a893-3822501b32e0"
+      ],
+      "mappedKnowledge": [
+        "fbdc08f2-75e7-4d72-b98b-d3b6b3642982",
+        "6e6ff9a2-2dda-4e69-b3fe-4d4c8b018946",
+        "ff20b869-52a2-46de-a51e-169edb34fe18",
+        "bc07ed7d-fea0-40a3-acad-659492f1c528",
+        "5db8db64-2a8f-4df1-888c-860bc8aac244",
+        "4c4dfccc-fff6-4204-8d2f-ea10ef5556b0",
+        "07333c25-cbe5-497a-84ab-9d5ec61aa1b4",
+        "2ba9de6c-a885-47d2-a556-7edbf1a63943",
+        "ad354253-3f82-4752-b92b-0443a77cae7a",
+        "efeb5a66-f282-458f-8188-a0416a7dae92",
+        "95da175f-8181-4484-9bc2-d394586a4733",
+        "c706f947-1612-4094-be63-ff56d5e39c02",
+        "ee9730c8-9515-4d1d-9e6f-98ced2606c38",
+        "ae405300-6b10-464f-81c2-508c55dfdcc1",
+        "7e9fb537-5ef5-4cb6-9e3f-cb1fd98d4906"
+      ],
+      "mappedOptions": [],
+      "mappedSkills": [
+        "2fc8fc1b-65e3-4584-a3f1-0168ea8d9144",
+        "a892735e-aa37-42a1-936f-e62204ca7ea9",
+        "f3758e58-5fcd-4439-a625-08da694ef615",
+        "93d237c3-cbe7-4b15-a71f-547dc2b43248",
+        "7fae7c0c-8ea4-46a9-ae10-cb4848a00e82",
+        "0770974c-7d90-4259-ac9f-c375d184f57b",
+        "e30e33c4-abb5-40b0-9c57-873e8c1cbdb6",
+        "2982e37f-90b9-4428-bfa3-4ea11eaa7f74",
+        "748c1cf7-eee9-4a8c-b15e-2cbf3ccfbeb6",
+        "16a0ac47-4328-44b2-a9e9-d8d3ba9406e9",
+        "38678479-4e47-48d3-9c57-63a8e1f8af69",
+        "e9234013-597b-4ab2-9765-7f79e54dff94",
+        "88109bd1-c332-4cdb-be5c-65c510ddd41b",
+        "5cb0dd0a-c0a3-4079-a1be-b1ab123a37a3"
+      ],
+      "criteriaForMeasuringPerformance": ""
+    },
+    {
+      "dutyID": "1039cd4a-67c1-461d-8728-b0edfa907696",
+      "dutyDetail": "Conduct cyber security audit processes to assess security posture against regulations and standards.",
+      "isThisACoreDuty": 1,
+      "mappedBehaviour": [
+        "925dd776-7b25-409e-9866-0fb0fb26cfc1",
+        "f09a6288-400c-475c-8ad8-17bd5dda75d6",
+        "4031b458-d792-4c8a-81c1-1b63567cc675",
+        "1051035a-0001-47c6-99c7-cdadf7d5b8cb",
+        "9f7c09e1-1919-41a8-b1bc-4cf49ac4fd2e",
+        "26b9dfe2-5d54-4611-ae00-c53c878581b5",
+        "451017f7-d48d-47df-b141-7fffb7ada650",
+        "6b98ed72-a4ae-4d9b-829f-cc10cdd1e8c3"
+      ],
+      "mappedKnowledge": [
+        "fbdc08f2-75e7-4d72-b98b-d3b6b3642982",
+        "f66fcbf0-7f93-4c00-a8ab-7c636344e6a9",
+        "4ee2da75-12bc-4d90-8e5f-1ac7b880d02e",
+        "2154309a-4c45-4f1f-9712-f80e19b5f31c",
+        "cb5beb48-b34d-44bd-95b7-f6eccc1673d9",
+        "ca40dc36-383e-43da-ae8a-032c3fda333c",
+        "ae405300-6b10-464f-81c2-508c55dfdcc1",
+        "7e9fb537-5ef5-4cb6-9e3f-cb1fd98d4906"
+      ],
+      "mappedOptions": [],
+      "mappedSkills": [
+        "09a02e14-b336-423b-aa98-41d05357f0a4",
+        "5028696c-53b9-468b-bd68-2013c4d05746",
+        "516fa9ba-4625-47d5-a4a3-dbee2e75f096",
+        "e72770e8-bb35-4475-8cdd-176bf5d7c88d",
+        "dc29b827-04c9-4dda-91a5-c4d34f95eac5",
+        "16a0ac47-4328-44b2-a9e9-d8d3ba9406e9",
+        "38678479-4e47-48d3-9c57-63a8e1f8af69",
+        "88109bd1-c332-4cdb-be5c-65c510ddd41b"
+      ],
+      "criteriaForMeasuringPerformance": ""
+    },
+    {
+      "dutyID": "4bffbcbb-6075-4f52-bbc0-07517a19015b",
+      "dutyDetail": "Conduct business continuity and disaster recovery planning and incident response operations.",
+      "isThisACoreDuty": 1,
+      "mappedBehaviour": [
+        "925dd776-7b25-409e-9866-0fb0fb26cfc1",
+        "f09a6288-400c-475c-8ad8-17bd5dda75d6",
+        "4031b458-d792-4c8a-81c1-1b63567cc675",
+        "31df8d83-5a66-4b39-bd81-9a2a8ccda81c",
+        "77cf219b-3854-4f41-aff0-f3113f5d269a",
+        "1051035a-0001-47c6-99c7-cdadf7d5b8cb",
+        "9f7c09e1-1919-41a8-b1bc-4cf49ac4fd2e",
+        "4ca7dca0-130c-44fa-a3bd-2afc9c703950",
+        "26b9dfe2-5d54-4611-ae00-c53c878581b5",
+        "3edb2df9-7bc7-4360-a56a-18fde69808a9",
+        "2aad4864-8024-446d-9622-7b3fd2324eb7",
+        "79addfd3-88db-4a83-8b7c-58c3e114ff67",
+        "6b98ed72-a4ae-4d9b-829f-cc10cdd1e8c3"
+      ],
+      "mappedKnowledge": [
+        "fbdc08f2-75e7-4d72-b98b-d3b6b3642982",
+        "f66fcbf0-7f93-4c00-a8ab-7c636344e6a9",
+        "efeb5a66-f282-458f-8188-a0416a7dae92",
+        "95da175f-8181-4484-9bc2-d394586a4733",
+        "2f28fbc4-8b0e-4f7b-85ef-2c252695179a",
+        "ae405300-6b10-464f-81c2-508c55dfdcc1",
+        "7ebf882b-4f6a-489f-978f-44594b98e6ef",
+        "7e9fb537-5ef5-4cb6-9e3f-cb1fd98d4906"
+      ],
+      "mappedOptions": [],
+      "mappedSkills": [
+        "2fc8fc1b-65e3-4584-a3f1-0168ea8d9144",
+        "c966e812-15e1-4a6e-bc18-87f862776f08",
+        "38678479-4e47-48d3-9c57-63a8e1f8af69",
+        "1404bb3d-987f-495d-8ae4-682b90e5e36d",
+        "88109bd1-c332-4cdb-be5c-65c510ddd41b",
+        "5cb0dd0a-c0a3-4079-a1be-b1ab123a37a3"
+      ],
+      "criteriaForMeasuringPerformance": ""
+    },
+    {
+      "dutyID": "a7d3a0a0-2cdc-42ca-ac74-d4ce1106ccc5",
+      "dutyDetail": "Conduct threat research and identify vulnerabilities in systems and organisations and assess significance.",
+      "isThisACoreDuty": 1,
+      "mappedBehaviour": [
+        "925dd776-7b25-409e-9866-0fb0fb26cfc1",
+        "1051035a-0001-47c6-99c7-cdadf7d5b8cb",
+        "9f7c09e1-1919-41a8-b1bc-4cf49ac4fd2e",
+        "26b9dfe2-5d54-4611-ae00-c53c878581b5",
+        "3edb2df9-7bc7-4360-a56a-18fde69808a9",
+        "98dea653-9451-425d-8214-d63d92625903",
+        "79addfd3-88db-4a83-8b7c-58c3e114ff67",
+        "8a315694-61b4-438a-9175-b7f6da565c2b",
+        "451017f7-d48d-47df-b141-7fffb7ada650",
+        "315e8d56-a2e1-4a1e-a893-3822501b32e0"
+      ],
+      "mappedKnowledge": [
+        "fbdc08f2-75e7-4d72-b98b-d3b6b3642982",
+        "6e6ff9a2-2dda-4e69-b3fe-4d4c8b018946",
+        "ff20b869-52a2-46de-a51e-169edb34fe18",
+        "bc07ed7d-fea0-40a3-acad-659492f1c528",
+        "5db8db64-2a8f-4df1-888c-860bc8aac244",
+        "4c4dfccc-fff6-4204-8d2f-ea10ef5556b0",
+        "07333c25-cbe5-497a-84ab-9d5ec61aa1b4",
+        "2ba9de6c-a885-47d2-a556-7edbf1a63943",
+        "ad354253-3f82-4752-b92b-0443a77cae7a",
+        "efeb5a66-f282-458f-8188-a0416a7dae92",
+        "95da175f-8181-4484-9bc2-d394586a4733",
+        "2154309a-4c45-4f1f-9712-f80e19b5f31c",
+        "c706f947-1612-4094-be63-ff56d5e39c02",
+        "ee9730c8-9515-4d1d-9e6f-98ced2606c38",
+        "ae405300-6b10-464f-81c2-508c55dfdcc1",
+        "7e9fb537-5ef5-4cb6-9e3f-cb1fd98d4906"
+      ],
+      "mappedOptions": [],
+      "mappedSkills": [
+        "2fc8fc1b-65e3-4584-a3f1-0168ea8d9144",
+        "a892735e-aa37-42a1-936f-e62204ca7ea9",
+        "ae3b0f8f-e3a7-4eaa-95e4-2fc7c3818625",
+        "f3758e58-5fcd-4439-a625-08da694ef615",
+        "93d237c3-cbe7-4b15-a71f-547dc2b43248",
+        "7fae7c0c-8ea4-46a9-ae10-cb4848a00e82",
+        "0770974c-7d90-4259-ac9f-c375d184f57b",
+        "e30e33c4-abb5-40b0-9c57-873e8c1cbdb6",
+        "516fa9ba-4625-47d5-a4a3-dbee2e75f096",
+        "2982e37f-90b9-4428-bfa3-4ea11eaa7f74",
+        "748c1cf7-eee9-4a8c-b15e-2cbf3ccfbeb6",
+        "16a0ac47-4328-44b2-a9e9-d8d3ba9406e9",
+        "38678479-4e47-48d3-9c57-63a8e1f8af69",
+        "e9234013-597b-4ab2-9765-7f79e54dff94",
+        "88109bd1-c332-4cdb-be5c-65c510ddd41b",
+        "5cb0dd0a-c0a3-4079-a1be-b1ab123a37a3"
+      ],
+      "criteriaForMeasuringPerformance": ""
+    },
+    {
+      "dutyID": "f9f5d799-ac53-4e64-af52-3b7587f5848f",
+      "dutyDetail": "Conduct cyber risk assessments.",
+      "isThisACoreDuty": 1,
+      "mappedBehaviour": [
+        "925dd776-7b25-409e-9866-0fb0fb26cfc1",
+        "f09a6288-400c-475c-8ad8-17bd5dda75d6",
+        "1051035a-0001-47c6-99c7-cdadf7d5b8cb",
+        "9f7c09e1-1919-41a8-b1bc-4cf49ac4fd2e",
+        "26b9dfe2-5d54-4611-ae00-c53c878581b5",
+        "3edb2df9-7bc7-4360-a56a-18fde69808a9",
+        "b3c2d5af-0bda-43c6-bcaa-855ccd1138b5",
+        "79addfd3-88db-4a83-8b7c-58c3e114ff67",
+        "8a315694-61b4-438a-9175-b7f6da565c2b",
+        "451017f7-d48d-47df-b141-7fffb7ada650",
+        "6b98ed72-a4ae-4d9b-829f-cc10cdd1e8c3"
+      ],
+      "mappedKnowledge": [
+        "fbdc08f2-75e7-4d72-b98b-d3b6b3642982",
+        "07333c25-cbe5-497a-84ab-9d5ec61aa1b4",
+        "f66fcbf0-7f93-4c00-a8ab-7c636344e6a9",
+        "ad354253-3f82-4752-b92b-0443a77cae7a",
+        "efeb5a66-f282-458f-8188-a0416a7dae92",
+        "4ee2da75-12bc-4d90-8e5f-1ac7b880d02e",
+        "2154309a-4c45-4f1f-9712-f80e19b5f31c",
+        "cb5beb48-b34d-44bd-95b7-f6eccc1673d9",
+        "c706f947-1612-4094-be63-ff56d5e39c02",
+        "27f0d9c0-bd57-44f0-9ef7-233105e72696",
+        "ae405300-6b10-464f-81c2-508c55dfdcc1",
+        "7ebf882b-4f6a-489f-978f-44594b98e6ef",
+        "7e9fb537-5ef5-4cb6-9e3f-cb1fd98d4906"
+      ],
+      "mappedOptions": [],
+      "mappedSkills": [
+        "2fc8fc1b-65e3-4584-a3f1-0168ea8d9144",
+        "7fae7c0c-8ea4-46a9-ae10-cb4848a00e82",
+        "e30e33c4-abb5-40b0-9c57-873e8c1cbdb6",
+        "516fa9ba-4625-47d5-a4a3-dbee2e75f096",
+        "748c1cf7-eee9-4a8c-b15e-2cbf3ccfbeb6",
+        "e72770e8-bb35-4475-8cdd-176bf5d7c88d",
+        "16a0ac47-4328-44b2-a9e9-d8d3ba9406e9",
+        "38678479-4e47-48d3-9c57-63a8e1f8af69",
+        "88109bd1-c332-4cdb-be5c-65c510ddd41b"
+      ],
+      "criteriaForMeasuringPerformance": ""
+    },
+    {
+      "dutyID": "8292b634-50e6-4dad-a1b1-3b8b63da45d8",
+      "dutyDetail": "Apply cyber security to engineering design, development, (deploy, configure, operate) support and maintenance.",
+      "isThisACoreDuty": 1,
+      "mappedBehaviour": [
+        "f09a6288-400c-475c-8ad8-17bd5dda75d6",
+        "4031b458-d792-4c8a-81c1-1b63567cc675",
+        "31df8d83-5a66-4b39-bd81-9a2a8ccda81c",
+        "77cf219b-3854-4f41-aff0-f3113f5d269a",
+        "1051035a-0001-47c6-99c7-cdadf7d5b8cb",
+        "9f7c09e1-1919-41a8-b1bc-4cf49ac4fd2e",
+        "4ca7dca0-130c-44fa-a3bd-2afc9c703950",
+        "26b9dfe2-5d54-4611-ae00-c53c878581b5",
+        "3edb2df9-7bc7-4360-a56a-18fde69808a9",
+        "b3c2d5af-0bda-43c6-bcaa-855ccd1138b5",
+        "2aad4864-8024-446d-9622-7b3fd2324eb7",
+        "98dea653-9451-425d-8214-d63d92625903",
+        "79addfd3-88db-4a83-8b7c-58c3e114ff67",
+        "8a315694-61b4-438a-9175-b7f6da565c2b",
+        "451017f7-d48d-47df-b141-7fffb7ada650",
+        "6b98ed72-a4ae-4d9b-829f-cc10cdd1e8c3",
+        "315e8d56-a2e1-4a1e-a893-3822501b32e0"
+      ],
+      "mappedKnowledge": [
+        "fbdc08f2-75e7-4d72-b98b-d3b6b3642982",
+        "6e6ff9a2-2dda-4e69-b3fe-4d4c8b018946",
+        "ff20b869-52a2-46de-a51e-169edb34fe18",
+        "bc07ed7d-fea0-40a3-acad-659492f1c528",
+        "5db8db64-2a8f-4df1-888c-860bc8aac244",
+        "4c4dfccc-fff6-4204-8d2f-ea10ef5556b0",
+        "07333c25-cbe5-497a-84ab-9d5ec61aa1b4",
+        "d2a3e035-879b-4b86-9a54-045f930467e2",
+        "f66fcbf0-7f93-4c00-a8ab-7c636344e6a9",
+        "ad354253-3f82-4752-b92b-0443a77cae7a",
+        "efeb5a66-f282-458f-8188-a0416a7dae92",
+        "c706f947-1612-4094-be63-ff56d5e39c02",
+        "27f0d9c0-bd57-44f0-9ef7-233105e72696",
+        "ae405300-6b10-464f-81c2-508c55dfdcc1",
+        "7ebf882b-4f6a-489f-978f-44594b98e6ef",
+        "7e9fb537-5ef5-4cb6-9e3f-cb1fd98d4906"
+      ],
+      "mappedOptions": [],
+      "mappedSkills": [
+        "2fc8fc1b-65e3-4584-a3f1-0168ea8d9144",
+        "a892735e-aa37-42a1-936f-e62204ca7ea9",
+        "6efde3d4-6e69-4763-9a01-720e2113f862",
+        "09a02e14-b336-423b-aa98-41d05357f0a4",
+        "f3758e58-5fcd-4439-a625-08da694ef615",
+        "93d237c3-cbe7-4b15-a71f-547dc2b43248",
+        "7fae7c0c-8ea4-46a9-ae10-cb4848a00e82",
+        "e8d60e38-6849-40e2-bd4e-f4884ce32e67",
+        "5028696c-53b9-468b-bd68-2013c4d05746",
+        "bb74e4d9-e576-41eb-bd4d-1158cdc547f0",
+        "dc29b827-04c9-4dda-91a5-c4d34f95eac5",
+        "16a0ac47-4328-44b2-a9e9-d8d3ba9406e9",
+        "38678479-4e47-48d3-9c57-63a8e1f8af69",
+        "42c0942c-2cbd-42ab-9dcc-30692523bc2f",
+        "88109bd1-c332-4cdb-be5c-65c510ddd41b",
+        "5cb0dd0a-c0a3-4079-a1be-b1ab123a37a3"
+      ],
+      "criteriaForMeasuringPerformance": ""
+    },
+    {
+      "dutyID": "bf2ef52d-68d1-439a-856e-30a8396a5713",
+      "dutyDetail": "Detecting and responding to cyber security incidents and conducting technical investigations to determine the attack method and wider implications.",
+      "isThisACoreDuty": 1,
+      "mappedBehaviour": [
+        "925dd776-7b25-409e-9866-0fb0fb26cfc1",
+        "f09a6288-400c-475c-8ad8-17bd5dda75d6",
+        "31df8d83-5a66-4b39-bd81-9a2a8ccda81c",
+        "77cf219b-3854-4f41-aff0-f3113f5d269a",
+        "1051035a-0001-47c6-99c7-cdadf7d5b8cb",
+        "9f7c09e1-1919-41a8-b1bc-4cf49ac4fd2e",
+        "4ca7dca0-130c-44fa-a3bd-2afc9c703950",
+        "26b9dfe2-5d54-4611-ae00-c53c878581b5",
+        "3edb2df9-7bc7-4360-a56a-18fde69808a9",
+        "b3c2d5af-0bda-43c6-bcaa-855ccd1138b5",
+        "2aad4864-8024-446d-9622-7b3fd2324eb7",
+        "98dea653-9451-425d-8214-d63d92625903",
+        "79addfd3-88db-4a83-8b7c-58c3e114ff67",
+        "8a315694-61b4-438a-9175-b7f6da565c2b",
+        "451017f7-d48d-47df-b141-7fffb7ada650",
+        "6b98ed72-a4ae-4d9b-829f-cc10cdd1e8c3",
+        "315e8d56-a2e1-4a1e-a893-3822501b32e0"
+      ],
+      "mappedKnowledge": [
+        "fbdc08f2-75e7-4d72-b98b-d3b6b3642982",
+        "6e6ff9a2-2dda-4e69-b3fe-4d4c8b018946",
+        "ff20b869-52a2-46de-a51e-169edb34fe18",
+        "bc07ed7d-fea0-40a3-acad-659492f1c528",
+        "5db8db64-2a8f-4df1-888c-860bc8aac244",
+        "4c4dfccc-fff6-4204-8d2f-ea10ef5556b0",
+        "07333c25-cbe5-497a-84ab-9d5ec61aa1b4",
+        "2ba9de6c-a885-47d2-a556-7edbf1a63943",
+        "ad354253-3f82-4752-b92b-0443a77cae7a",
+        "efeb5a66-f282-458f-8188-a0416a7dae92",
+        "2154309a-4c45-4f1f-9712-f80e19b5f31c",
+        "ee9730c8-9515-4d1d-9e6f-98ced2606c38",
+        "2f28fbc4-8b0e-4f7b-85ef-2c252695179a",
+        "ae405300-6b10-464f-81c2-508c55dfdcc1",
+        "7e9fb537-5ef5-4cb6-9e3f-cb1fd98d4906"
+      ],
+      "mappedOptions": [],
+      "mappedSkills": [
+        "2fc8fc1b-65e3-4584-a3f1-0168ea8d9144",
+        "a892735e-aa37-42a1-936f-e62204ca7ea9",
+        "ae3b0f8f-e3a7-4eaa-95e4-2fc7c3818625",
+        "f3758e58-5fcd-4439-a625-08da694ef615",
+        "93d237c3-cbe7-4b15-a71f-547dc2b43248",
+        "7fae7c0c-8ea4-46a9-ae10-cb4848a00e82",
+        "0770974c-7d90-4259-ac9f-c375d184f57b",
+        "e30e33c4-abb5-40b0-9c57-873e8c1cbdb6",
+        "e9234013-597b-4ab2-9765-7f79e54dff94",
+        "1404bb3d-987f-495d-8ae4-682b90e5e36d",
+        "42c0942c-2cbd-42ab-9dcc-30692523bc2f",
+        "88109bd1-c332-4cdb-be5c-65c510ddd41b",
+        "5cb0dd0a-c0a3-4079-a1be-b1ab123a37a3"
+      ],
+      "criteriaForMeasuringPerformance": ""
+    },
+    {
+      "dutyID": "ecf2662d-f726-4d13-8c92-07dd0bd8f7d7",
+      "dutyDetail": "Understand and uphold legal, regulatory, cyber security professional codes of practice and ethical principles.",
+      "isThisACoreDuty": 1,
+      "mappedBehaviour": [
+        "4031b458-d792-4c8a-81c1-1b63567cc675",
+        "77cf219b-3854-4f41-aff0-f3113f5d269a",
+        "1051035a-0001-47c6-99c7-cdadf7d5b8cb",
+        "9f7c09e1-1919-41a8-b1bc-4cf49ac4fd2e",
+        "26b9dfe2-5d54-4611-ae00-c53c878581b5",
+        "6b98ed72-a4ae-4d9b-829f-cc10cdd1e8c3"
+      ],
+      "mappedKnowledge": [
+        "fbdc08f2-75e7-4d72-b98b-d3b6b3642982",
+        "2ba9de6c-a885-47d2-a556-7edbf1a63943",
+        "95da175f-8181-4484-9bc2-d394586a4733",
+        "2154309a-4c45-4f1f-9712-f80e19b5f31c",
+        "cb5beb48-b34d-44bd-95b7-f6eccc1673d9",
+        "ae405300-6b10-464f-81c2-508c55dfdcc1",
+        "7e9fb537-5ef5-4cb6-9e3f-cb1fd98d4906"
+      ],
+      "mappedOptions": [],
+      "mappedSkills": [
+        "2fc8fc1b-65e3-4584-a3f1-0168ea8d9144",
+        "ae3b0f8f-e3a7-4eaa-95e4-2fc7c3818625",
+        "516fa9ba-4625-47d5-a4a3-dbee2e75f096",
+        "16a0ac47-4328-44b2-a9e9-d8d3ba9406e9",
+        "38678479-4e47-48d3-9c57-63a8e1f8af69",
+        "e9234013-597b-4ab2-9765-7f79e54dff94",
+        "1404bb3d-987f-495d-8ae4-682b90e5e36d",
+        "42c0942c-2cbd-42ab-9dcc-30692523bc2f",
+        "40918310-dbf2-406d-a4a7-a9e6450118d3",
+        "88109bd1-c332-4cdb-be5c-65c510ddd41b",
+        "5cb0dd0a-c0a3-4079-a1be-b1ab123a37a3"
+      ],
+      "criteriaForMeasuringPerformance": ""
+    },
+    {
+      "dutyID": "fd29d3d7-bf47-4b15-96b6-7b6b73462318",
+      "dutyDetail": "Maintain and improve a security management system to ensure it is effective and compliant to relevant standards and regulations.",
+      "isThisACoreDuty": 1,
+      "mappedBehaviour": [
+        "925dd776-7b25-409e-9866-0fb0fb26cfc1",
+        "f09a6288-400c-475c-8ad8-17bd5dda75d6",
+        "31df8d83-5a66-4b39-bd81-9a2a8ccda81c",
+        "77cf219b-3854-4f41-aff0-f3113f5d269a",
+        "1051035a-0001-47c6-99c7-cdadf7d5b8cb",
+        "9f7c09e1-1919-41a8-b1bc-4cf49ac4fd2e",
+        "26b9dfe2-5d54-4611-ae00-c53c878581b5",
+        "3edb2df9-7bc7-4360-a56a-18fde69808a9",
+        "b3c2d5af-0bda-43c6-bcaa-855ccd1138b5",
+        "79addfd3-88db-4a83-8b7c-58c3e114ff67",
+        "8a315694-61b4-438a-9175-b7f6da565c2b",
+        "451017f7-d48d-47df-b141-7fffb7ada650",
+        "6b98ed72-a4ae-4d9b-829f-cc10cdd1e8c3",
+        "315e8d56-a2e1-4a1e-a893-3822501b32e0"
+      ],
+      "mappedKnowledge": [
+        "fbdc08f2-75e7-4d72-b98b-d3b6b3642982",
+        "ad354253-3f82-4752-b92b-0443a77cae7a",
+        "efeb5a66-f282-458f-8188-a0416a7dae92",
+        "cb5beb48-b34d-44bd-95b7-f6eccc1673d9",
+        "c706f947-1612-4094-be63-ff56d5e39c02",
+        "27f0d9c0-bd57-44f0-9ef7-233105e72696",
+        "ca40dc36-383e-43da-ae8a-032c3fda333c",
+        "2f28fbc4-8b0e-4f7b-85ef-2c252695179a",
+        "ae405300-6b10-464f-81c2-508c55dfdcc1",
+        "7ebf882b-4f6a-489f-978f-44594b98e6ef",
+        "7e9fb537-5ef5-4cb6-9e3f-cb1fd98d4906"
+      ],
+      "mappedOptions": [],
+      "mappedSkills": [
+        "2fc8fc1b-65e3-4584-a3f1-0168ea8d9144",
+        "5028696c-53b9-468b-bd68-2013c4d05746",
+        "516fa9ba-4625-47d5-a4a3-dbee2e75f096",
+        "748c1cf7-eee9-4a8c-b15e-2cbf3ccfbeb6",
+        "e72770e8-bb35-4475-8cdd-176bf5d7c88d",
+        "c966e812-15e1-4a6e-bc18-87f862776f08",
+        "bb74e4d9-e576-41eb-bd4d-1158cdc547f0",
+        "dc29b827-04c9-4dda-91a5-c4d34f95eac5",
+        "38678479-4e47-48d3-9c57-63a8e1f8af69",
+        "1404bb3d-987f-495d-8ae4-682b90e5e36d",
+        "42c0942c-2cbd-42ab-9dcc-30692523bc2f",
+        "40918310-dbf2-406d-a4a7-a9e6450118d3",
+        "88109bd1-c332-4cdb-be5c-65c510ddd41b"
+      ],
+      "criteriaForMeasuringPerformance": ""
+    },
+    {
+      "dutyID": "a5cc7e99-c5a8-4b82-9a96-455d85355e13",
+      "dutyDetail": "Plan and execute safe and secure attack simulations to test system or organisational security.",
+      "isThisACoreDuty": 1,
+      "mappedBehaviour": [
+        "925dd776-7b25-409e-9866-0fb0fb26cfc1",
+        "f09a6288-400c-475c-8ad8-17bd5dda75d6",
+        "4031b458-d792-4c8a-81c1-1b63567cc675",
+        "31df8d83-5a66-4b39-bd81-9a2a8ccda81c",
+        "77cf219b-3854-4f41-aff0-f3113f5d269a",
+        "1051035a-0001-47c6-99c7-cdadf7d5b8cb",
+        "9f7c09e1-1919-41a8-b1bc-4cf49ac4fd2e",
+        "26b9dfe2-5d54-4611-ae00-c53c878581b5",
+        "3edb2df9-7bc7-4360-a56a-18fde69808a9",
+        "98dea653-9451-425d-8214-d63d92625903",
+        "79addfd3-88db-4a83-8b7c-58c3e114ff67",
+        "8a315694-61b4-438a-9175-b7f6da565c2b",
+        "451017f7-d48d-47df-b141-7fffb7ada650",
+        "6b98ed72-a4ae-4d9b-829f-cc10cdd1e8c3",
+        "315e8d56-a2e1-4a1e-a893-3822501b32e0"
+      ],
+      "mappedKnowledge": [
+        "fbdc08f2-75e7-4d72-b98b-d3b6b3642982",
+        "4c4dfccc-fff6-4204-8d2f-ea10ef5556b0",
+        "07333c25-cbe5-497a-84ab-9d5ec61aa1b4",
+        "ad354253-3f82-4752-b92b-0443a77cae7a",
+        "efeb5a66-f282-458f-8188-a0416a7dae92",
+        "c706f947-1612-4094-be63-ff56d5e39c02",
+        "ca40dc36-383e-43da-ae8a-032c3fda333c",
+        "ee9730c8-9515-4d1d-9e6f-98ced2606c38",
+        "2f28fbc4-8b0e-4f7b-85ef-2c252695179a",
+        "ae405300-6b10-464f-81c2-508c55dfdcc1",
+        "7e9fb537-5ef5-4cb6-9e3f-cb1fd98d4906"
+      ],
+      "mappedOptions": [],
+      "mappedSkills": [
+        "2fc8fc1b-65e3-4584-a3f1-0168ea8d9144",
+        "a892735e-aa37-42a1-936f-e62204ca7ea9",
+        "7fae7c0c-8ea4-46a9-ae10-cb4848a00e82",
+        "0770974c-7d90-4259-ac9f-c375d184f57b",
+        "e30e33c4-abb5-40b0-9c57-873e8c1cbdb6",
+        "516fa9ba-4625-47d5-a4a3-dbee2e75f096",
+        "2982e37f-90b9-4428-bfa3-4ea11eaa7f74",
+        "748c1cf7-eee9-4a8c-b15e-2cbf3ccfbeb6",
+        "16a0ac47-4328-44b2-a9e9-d8d3ba9406e9",
+        "38678479-4e47-48d3-9c57-63a8e1f8af69",
+        "1404bb3d-987f-495d-8ae4-682b90e5e36d",
+        "42c0942c-2cbd-42ab-9dcc-30692523bc2f",
+        "88109bd1-c332-4cdb-be5c-65c510ddd41b"
+      ],
+      "criteriaForMeasuringPerformance": ""
+    },
+    {
+      "dutyID": "bfb2db27-b857-42b3-947b-f1e251b5da1c",
+      "dutyDetail": "Identify means to evidence to a satisfactory level that security design, controls and measures are effective to achieve intended outcomes.",
+      "isThisACoreDuty": 1,
+      "mappedBehaviour": [
+        "f09a6288-400c-475c-8ad8-17bd5dda75d6",
+        "4031b458-d792-4c8a-81c1-1b63567cc675",
+        "1051035a-0001-47c6-99c7-cdadf7d5b8cb",
+        "9f7c09e1-1919-41a8-b1bc-4cf49ac4fd2e",
+        "26b9dfe2-5d54-4611-ae00-c53c878581b5",
+        "3edb2df9-7bc7-4360-a56a-18fde69808a9",
+        "b3c2d5af-0bda-43c6-bcaa-855ccd1138b5",
+        "2aad4864-8024-446d-9622-7b3fd2324eb7",
+        "98dea653-9451-425d-8214-d63d92625903",
+        "8a315694-61b4-438a-9175-b7f6da565c2b",
+        "451017f7-d48d-47df-b141-7fffb7ada650",
+        "6b98ed72-a4ae-4d9b-829f-cc10cdd1e8c3",
+        "315e8d56-a2e1-4a1e-a893-3822501b32e0"
+      ],
+      "mappedKnowledge": [
+        "fbdc08f2-75e7-4d72-b98b-d3b6b3642982",
+        "d2a3e035-879b-4b86-9a54-045f930467e2",
+        "f66fcbf0-7f93-4c00-a8ab-7c636344e6a9",
+        "efeb5a66-f282-458f-8188-a0416a7dae92",
+        "4ee2da75-12bc-4d90-8e5f-1ac7b880d02e",
+        "cb5beb48-b34d-44bd-95b7-f6eccc1673d9",
+        "c706f947-1612-4094-be63-ff56d5e39c02",
+        "27f0d9c0-bd57-44f0-9ef7-233105e72696",
+        "ca40dc36-383e-43da-ae8a-032c3fda333c",
+        "7ebf882b-4f6a-489f-978f-44594b98e6ef",
+        "7e9fb537-5ef5-4cb6-9e3f-cb1fd98d4906"
+      ],
+      "mappedOptions": [],
+      "mappedSkills": [
+        "2fc8fc1b-65e3-4584-a3f1-0168ea8d9144",
+        "6efde3d4-6e69-4763-9a01-720e2113f862",
+        "09a02e14-b336-423b-aa98-41d05357f0a4",
+        "f3758e58-5fcd-4439-a625-08da694ef615",
+        "93d237c3-cbe7-4b15-a71f-547dc2b43248",
+        "7fae7c0c-8ea4-46a9-ae10-cb4848a00e82",
+        "0770974c-7d90-4259-ac9f-c375d184f57b",
+        "e8d60e38-6849-40e2-bd4e-f4884ce32e67",
+        "5028696c-53b9-468b-bd68-2013c4d05746",
+        "e30e33c4-abb5-40b0-9c57-873e8c1cbdb6",
+        "516fa9ba-4625-47d5-a4a3-dbee2e75f096",
+        "2982e37f-90b9-4428-bfa3-4ea11eaa7f74",
+        "748c1cf7-eee9-4a8c-b15e-2cbf3ccfbeb6",
+        "e72770e8-bb35-4475-8cdd-176bf5d7c88d",
+        "c966e812-15e1-4a6e-bc18-87f862776f08",
+        "bb74e4d9-e576-41eb-bd4d-1158cdc547f0",
+        "dc29b827-04c9-4dda-91a5-c4d34f95eac5",
+        "16a0ac47-4328-44b2-a9e9-d8d3ba9406e9",
+        "38678479-4e47-48d3-9c57-63a8e1f8af69",
+        "1404bb3d-987f-495d-8ae4-682b90e5e36d",
+        "42c0942c-2cbd-42ab-9dcc-30692523bc2f",
+        "40918310-dbf2-406d-a4a7-a9e6450118d3",
+        "88109bd1-c332-4cdb-be5c-65c510ddd41b"
+      ],
+      "criteriaForMeasuringPerformance": ""
+    },
+    {
+      "dutyID": "4e2611da-58b0-4447-a68a-40c1420b803c",
+      "dutyDetail": "Continuously improve resilience by considering changing threat environment, new security approaches and lessons from experience.",
+      "isThisACoreDuty": 1,
+      "mappedBehaviour": [
+        "f09a6288-400c-475c-8ad8-17bd5dda75d6",
+        "4031b458-d792-4c8a-81c1-1b63567cc675",
+        "31df8d83-5a66-4b39-bd81-9a2a8ccda81c",
+        "77cf219b-3854-4f41-aff0-f3113f5d269a",
+        "1051035a-0001-47c6-99c7-cdadf7d5b8cb",
+        "9f7c09e1-1919-41a8-b1bc-4cf49ac4fd2e",
+        "4ca7dca0-130c-44fa-a3bd-2afc9c703950",
+        "26b9dfe2-5d54-4611-ae00-c53c878581b5",
+        "3edb2df9-7bc7-4360-a56a-18fde69808a9",
+        "b3c2d5af-0bda-43c6-bcaa-855ccd1138b5",
+        "98dea653-9451-425d-8214-d63d92625903",
+        "79addfd3-88db-4a83-8b7c-58c3e114ff67",
+        "8a315694-61b4-438a-9175-b7f6da565c2b",
+        "451017f7-d48d-47df-b141-7fffb7ada650",
+        "6b98ed72-a4ae-4d9b-829f-cc10cdd1e8c3",
+        "315e8d56-a2e1-4a1e-a893-3822501b32e0"
+      ],
+      "mappedKnowledge": [
+        "fbdc08f2-75e7-4d72-b98b-d3b6b3642982",
+        "2ba9de6c-a885-47d2-a556-7edbf1a63943",
+        "ad354253-3f82-4752-b92b-0443a77cae7a",
+        "efeb5a66-f282-458f-8188-a0416a7dae92",
+        "95da175f-8181-4484-9bc2-d394586a4733",
+        "2154309a-4c45-4f1f-9712-f80e19b5f31c",
+        "cb5beb48-b34d-44bd-95b7-f6eccc1673d9",
+        "c706f947-1612-4094-be63-ff56d5e39c02",
+        "27f0d9c0-bd57-44f0-9ef7-233105e72696",
+        "ca40dc36-383e-43da-ae8a-032c3fda333c",
+        "2f28fbc4-8b0e-4f7b-85ef-2c252695179a",
+        "7ebf882b-4f6a-489f-978f-44594b98e6ef",
+        "7e9fb537-5ef5-4cb6-9e3f-cb1fd98d4906"
+      ],
+      "mappedOptions": [],
+      "mappedSkills": [
+        "2fc8fc1b-65e3-4584-a3f1-0168ea8d9144",
+        "ae3b0f8f-e3a7-4eaa-95e4-2fc7c3818625",
+        "7fae7c0c-8ea4-46a9-ae10-cb4848a00e82",
+        "0770974c-7d90-4259-ac9f-c375d184f57b",
+        "e8d60e38-6849-40e2-bd4e-f4884ce32e67",
+        "e30e33c4-abb5-40b0-9c57-873e8c1cbdb6",
+        "516fa9ba-4625-47d5-a4a3-dbee2e75f096",
+        "2982e37f-90b9-4428-bfa3-4ea11eaa7f74",
+        "c966e812-15e1-4a6e-bc18-87f862776f08",
+        "dc29b827-04c9-4dda-91a5-c4d34f95eac5",
+        "16a0ac47-4328-44b2-a9e9-d8d3ba9406e9",
+        "38678479-4e47-48d3-9c57-63a8e1f8af69",
+        "e9234013-597b-4ab2-9765-7f79e54dff94",
+        "1404bb3d-987f-495d-8ae4-682b90e5e36d",
+        "40918310-dbf2-406d-a4a7-a9e6450118d3",
+        "88109bd1-c332-4cdb-be5c-65c510ddd41b",
+        "5cb0dd0a-c0a3-4079-a1be-b1ab123a37a3"
+      ],
+      "criteriaForMeasuringPerformance": ""
+    }
+  ],
+  "options": [],
+  "regulationDetail": [],
+  "optionsUnstructuredKsbMapping": [],
+  "careerStarter": false,
+  "coronationEmblem": false,
+  "publishDate": "2028-01-14T00:00:00"
+}
