@@ -11,9 +11,9 @@
   "qualificationStandardUrl": null,
   "versionNumber": "1.0",
   "change": "Approved for delivery",
-  "changedDate": "2024-05-09T00:00:00",
+  "changedDate": "2026-12-22T00:00:00",
   "earliestStartDate": "2021-06-15T00:00:00",
-  "latestStartDate": null,
+  "latestStartDate": "2027-07-12T00:00:00",
   "latestEndDate": null,
   "overviewOfRole": "Work with, and provide technical and administrative support to chartered town planners.",
   "level": 4,
@@ -211,7 +211,7 @@
   "clusterId": "138",
   "clusterDescription": "Identify and monitor client requirements, H&S risks, regulatory compliance, environmental impact , build quality, co-ordinate information and manage build costs",
   "createdDate": "2021-04-15T07:32:43 +00:00",
-  "lastUpdated": "2024-05-09T00:00:00 +00:00",
+  "lastUpdated": "2026-12-22T00:00:00 +00:00",
   "occupationalStandardApprovalDate": "2021-06-15T00:00:00 +00:00",
   "banners": "",
   "occupationCode": "OCC0936",
@@ -653,5 +653,5 @@
   "optionsUnstructuredKsbMapping": [],
   "careerStarter": false,
   "coronationEmblem": false,
-  "publishDate": "2024-05-09T00:00:00"
+  "publishDate": "2027-07-12T00:00:00"
 }
