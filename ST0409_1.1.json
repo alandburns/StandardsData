@@ -11,9 +11,9 @@
   "qualificationStandardUrl": null,
   "versionNumber": "1.1",
   "change": "End-point assessment plan revised",
-  "changedDate": "2022-08-26T00:00:00",
+  "changedDate": "2026-12-22T00:00:00",
   "earliestStartDate": "2022-08-26T00:00:00",
-  "latestStartDate": null,
+  "latestStartDate": "2028-01-13T00:00:00",
   "latestEndDate": null,
   "overviewOfRole": "Leading teams which manage cyber security risks.",
   "level": 6,
@@ -256,9 +256,9 @@
   "clusterId": "184",
   "clusterDescription": "Provide and implement cyber security technology enabled solutions for internal and external customers",
   "createdDate": "2022-08-26T10:21:01 +00:00",
-  "lastUpdated": "2022-08-26T00:00:00 +00:00",
+  "lastUpdated": "2026-12-22T00:00:00 +00:00",
   "occupationalStandardApprovalDate": "2018-09-24T00:00:00 +00:00",
-  "banners": "This apprenticeship is in the process of being revised. In the meantime, the version below remains approved for delivery. Further details of this and other occupational standards and apprenticeships in revision are available in the revisions status report.",
+  "banners": "",
   "occupationCode": "OCC0409",
   "occupationalStandardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0409-v1-1?view=standard#OccupationalStandard",
   "standardPageUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0409-v1-1",
@@ -270,5 +270,5 @@
   "optionsUnstructuredKsbMapping": [],
   "careerStarter": false,
   "coronationEmblem": false,
-  "publishDate": "2022-08-26T00:00:00"
+  "publishDate": "2028-01-13T00:00:00"
 }
