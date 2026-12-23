@@ -11,9 +11,9 @@
   "qualificationStandardUrl": null,
   "versionNumber": "2.2",
   "change": "End-point assessment plan revised.",
-  "changedDate": "2025-07-01T00:00:00",
+  "changedDate": "2026-12-22T00:00:00",
   "earliestStartDate": "2025-07-01T00:00:00",
-  "latestStartDate": null,
+  "latestStartDate": "2027-06-24T00:00:00",
   "latestEndDate": null,
   "overviewOfRole": "Preparing walls and ceilings for decoration and finishing.",
   "level": 2,
@@ -447,7 +447,7 @@
   "clusterId": "5",
   "clusterDescription": "Able to use of a range of building materials (wood, brick, block, stone etc.) to construct part/whole structures and also those which are needed to finish a structure (e.g. paint and decorate). Work across domestic through to infrastructure projects and covers both routine and complex work elements. Interprets drawings, contracts, and specifications. Has knowledge of building methods and materials including heritage ones and knowledge of appropriate regulations",
   "createdDate": "2025-07-01T09:00:00 +00:00",
-  "lastUpdated": "2025-07-01T00:00:00 +00:00",
+  "lastUpdated": "2026-12-22T00:00:00 +00:00",
   "occupationalStandardApprovalDate": "2019-12-18T00:00:00 +00:00",
   "banners": "",
   "occupationCode": "OCC0096",
@@ -904,5 +904,5 @@
   "optionsUnstructuredKsbMapping": [],
   "careerStarter": true,
   "coronationEmblem": false,
-  "publishDate": "2025-07-01T00:00:00"
+  "publishDate": "2027-06-24T00:00:00"
 }
