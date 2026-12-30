@@ -13,7 +13,7 @@
   "change": "End-point assessment plan revised",
   "changedDate": "2024-10-15T00:00:00",
   "earliestStartDate": "2024-10-15T00:00:00",
-  "latestStartDate": null,
+  "latestStartDate": "2027-06-24T00:00:00",
   "latestEndDate": null,
   "overviewOfRole": "Producing complex high value, low volume components or assemblies.",
   "level": 3,
@@ -734,5 +734,5 @@
   "optionsUnstructuredKsbMapping": [],
   "careerStarter": true,
   "coronationEmblem": false,
-  "publishDate": "2024-10-15T00:00:00"
+  "publishDate": "2027-06-24T00:00:00"
 }
