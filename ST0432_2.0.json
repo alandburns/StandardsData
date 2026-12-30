@@ -1,0 +1,508 @@
+{
+  "templateType": "Occupational Standard",
+  "shortAssessment": true,
+  "larsCode": 377,
+  "referenceNumber": "ST0432",
+  "learningAimClassCode": "",
+  "title": "Engineering fitter",
+  "status": "In development",
+  "approvedForDeliveryPausedStarts": null,
+  "url": "https://skillsengland.education.gov.uk/api/apprenticeshipstandards/ST0432",
+  "qualificationStandardUrl": null,
+  "versionNumber": "",
+  "change": "Occupational standard and assessment plan revised.",
+  "changedDate": "2026-12-29T00:00:00",
+  "earliestStartDate": "2027-06-25T00:00:00",
+  "latestStartDate": null,
+  "latestEndDate": null,
+  "overviewOfRole": "Producing complex high value, low volume components or assemblies.",
+  "level": 3,
+  "ePALength": 0,
+  "typicalDuration": 42,
+  "minimumHoursForCompliance": "974",
+  "maxFunding": 21000,
+  "maxFundingAdditionalInformation": "",
+  "route": "Engineering and manufacturing",
+  "keywords": [
+    "Engineering",
+    "fitter",
+    "manufacturing",
+    "systems",
+    "manufacturing engineer",
+    "engineer"
+  ],
+  "jobRoles": [
+    "Controls and systems fitter",
+    "Electrical fitter",
+    "Electronic fitter",
+    "Engineering fitter",
+    "Installation and commissioning fitter",
+    "Instrumentation fitter",
+    "Maintenance fitter",
+    "Manufacturing fitter",
+    "Mechanical fitter",
+    "Multi-skilled engineering fitter"
+  ],
+  "entryRequirements": "",
+  "assessmentPlanUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0432-in-revision?view=epa",
+  "ssa1": "4 Engineering and Manufacturing Technologies",
+  "ssa2": "4.1 Engineering",
+  "version": "2.0",
+  "standardInformation": "&lt;p&gt;This occupation is found in manufacturing and process sectors.&lt;/p&gt;\n&lt;p&gt;The broad purpose of the occupation is to produce complex high value, low volume components or assemblies in full or part, using machines, equipment or systems, to the required specification. For example, turbines, cranes, gearboxes, production lines, rigs and platforms. Fitters may typically have a mechanical, electrical, electronic, control systems, pipe fitting or instrumentation bias or operate across multiple disciplines depending on the type of assembly. To produce or re-furbish the components fitters will interpret drawings/specifications and plan their work, for example ensuring they have the right tools, equipment and resources to complete the task to the required specification. Fitters are required to check their work against quality standards and make adjustments as required based on their knowledge. On completion of the task a fitter will hand over the product and prepare the work area for the next task by checking equipment meets the standards required to operate. They may be based in a workshop or clients premises - this may include hazardous environments.&lt;/p&gt;\n&lt;p&gt;In their daily work, an employee in this occupation typically interacts with line managers/supervisors; depending on the size of the employer and nature of the work they may work as part of a team of fitters or independently. They may interact with personnel in other functions for example installation and maintenance engineers, health &amp; safety and quality assurance personnel, as well as internal or external customers.&lt;/p&gt;\n&lt;p&gt;An employee in this occupation will be responsible for completion of their work to the required specification and deadlines, in line with quality, health &amp; safety and environmental regulations and requirements, with minimum supervision.&#160;&#160;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Typical job titles&lt;/strong&gt;: Mechanical fitter; Electrical fitter; Electronic fitter; Instrumentation fitter; Pipe fitter; Controls and Systems fitter&lt;/p&gt;\n&lt;table border=&quot;0&quot; style=&quot;width: 100%&quot;&gt;\n&lt;tbody&gt;\n&lt;tr&gt;\n&lt;td style=&quot;width: 222px&quot;&gt;&lt;strong&gt;Duties&lt;/strong&gt;&lt;/td&gt;\n&lt;td style=&quot;width: 209px&quot;&gt;&lt;strong&gt;Criteria for measuring performance&lt;/strong&gt;&lt;/td&gt;\n&lt;td style=&quot;width: 97px&quot;&gt;&lt;strong&gt;KSB&#39;s&lt;/strong&gt;&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td style=&quot;width: 222px&quot;&gt;\n&lt;p&gt;D1. Interpreting and following drawings/diagrams and/or specifications for required component or assembly&lt;/p&gt;\n&lt;/td&gt;\n&lt;td style=&quot;width: 209px&quot;&gt;\n&lt;ul&gt;\n&lt;li&gt;Complies with health, safety and environmental policies and procedures&lt;/li&gt;\n&lt;li&gt;Reads, interprets and understands drawings/diagrams.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/td&gt;\n&lt;td style=&quot;width: 97px&quot;&gt;\n&lt;p&gt;&lt;strong&gt;K1,K2,K3,K4,K5,K6,K7,K8,K9,K10,K11,K12,K13,K14,K15, K17,K18&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;S1,S2,S3,S7, S9,S10,S11,S12,S14,S15&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;B1,B2,B3,B4&lt;/strong&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td style=&quot;width: 222px&quot;&gt;\n&lt;p&gt;D2. Planning work activity, including resources, equipment and tooling&lt;/p&gt;\n&lt;/td&gt;\n&lt;td style=&quot;width: 209px&quot;&gt;\n&lt;ul&gt;\n&lt;li&gt;Complies with health, safety and environmental policies and procedures&lt;/li&gt;\n&lt;li&gt;Plans and prepares work area to complete the task&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;&#160;&lt;/strong&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;td style=&quot;width: 97px&quot;&gt;\n&lt;p&gt;&lt;strong&gt;K1,K2,K3,K4,K5,K6,K7,K8,K9,K10,K11,K12,K13,K14,K15,K16,K17,K18&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;S1,S2,S3,S4,S5,S6,S7,S8,S9,S10,S11,S12,S14,S15&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;B1,B2,B3,B4&lt;/strong&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td style=&quot;width: 222px&quot;&gt;\n&lt;p&gt;D3. Producing individual components, for example keys, pipework, threading, wiring looms, interfacing parts, motors, wiring cables&lt;/p&gt;\n&lt;/td&gt;\n&lt;td style=&quot;width: 209px&quot;&gt;\n&lt;ul&gt;\n&lt;li&gt;Complies with health, safety and environmental policies and procedures&lt;/li&gt;\n&lt;li&gt;Uses correct manufacturing/assembly processes to complete task&lt;/li&gt;\n&lt;li&gt;Selects correct tools for the task to be performed&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/td&gt;\n&lt;td style=&quot;width: 97px&quot;&gt;\n&lt;p&gt;&lt;strong&gt;K1,K2,K3,K4,K5,K6,K7,K8,K9,K10,K11,K12,K13,K14,K15,K16,K17,K18&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;S1,S2,S3,S4,S5,S6,S7, S9,S10,S11,S12,S14,S15&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;B1,B2,B3,B4&lt;/strong&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td style=&quot;width: 222px&quot;&gt;\n&lt;p&gt;D4. Re-furbishing components&lt;/p&gt;\n&lt;/td&gt;\n&lt;td style=&quot;width: 209px&quot;&gt;\n&lt;ul&gt;\n&lt;li&gt;Complies with health, safety and environmental policies and procedures&lt;/li&gt;\n&lt;li&gt;Uses correct manufacturing/assembly processes to complete task&lt;/li&gt;\n&lt;li&gt;Selects correct tools for the task to be performed&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/td&gt;\n&lt;td style=&quot;width: 97px&quot;&gt;\n&lt;p&gt;&lt;strong&gt;K1,K2,K3,K4,K5,K6,K7,K8,K9,K10,K11,K12,K13,K14,K15,K16,K17,K18&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;S1,S2,S3,S4,S5,S6,S7, S9,S10,S11,S12,S14,S15&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;B1,B2,B3,B4&lt;/strong&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td style=&quot;width: 222px&quot;&gt;\n&lt;p&gt;D5. Assembling components to produce equipment, machine or system - in full or part&lt;/p&gt;\n&lt;/td&gt;\n&lt;td style=&quot;width: 209px&quot;&gt;\n&lt;ul&gt;\n&lt;li&gt;Complies with health, safety and environmental policies and procedures&lt;/li&gt;\n&lt;li&gt;Uses correct manufacturing/assembly processes to complete task&lt;/li&gt;\n&lt;li&gt;Selects correct tools for the task to be performed&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&#160;&lt;/p&gt;\n&lt;/td&gt;\n&lt;td style=&quot;width: 97px&quot;&gt;\n&lt;p&gt;&lt;strong&gt;K1,K2,K3,K4,K5,K6,K7,K8,K9,K10,K11,K12,K13,K14,K15,K16,K17,K18&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;S1,S2,S3,S4,S5,S6,S7,S9,S10,S11,S12,S14,S15&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;B1,B2,B3,B4&lt;/strong&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td style=&quot;width: 222px&quot;&gt;\n&lt;p&gt;D6. Quality checking and adjusting components or assembly against required specification; for example testing and calibrating&lt;/p&gt;\n&lt;/td&gt;\n&lt;td style=&quot;width: 209px&quot;&gt;\n&lt;ul&gt;\n&lt;li&gt;Complies with health, safety and environmental policies and procedures&lt;/li&gt;\n&lt;li&gt;Adheres to quality criteria and shows knowledge to complete required documentation&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/td&gt;\n&lt;td style=&quot;width: 97px&quot;&gt;\n&lt;p&gt;&lt;strong&gt;K3,K4,K5,K6,K7,K8,K9,K10,K11, K13,K14,K15,K16,K17,K18&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;S1,S2,S3,S4,S5,S6,S7,S8,S9,S10,S11,S12,S14,S15&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;B1,B2,B3,B4&lt;/strong&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td style=&quot;width: 222px&quot;&gt;\n&lt;p&gt;D7. Identifying and resolving problems with components or assembly; fault diagnosis&lt;/p&gt;\n&lt;/td&gt;\n&lt;td style=&quot;width: 209px&quot;&gt;\n&lt;ul&gt;\n&lt;li&gt;Complies with health, safety and environmental policies and procedures&lt;/li&gt;\n&lt;li&gt;Follows a logical approach to problem solving&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&#160;&lt;/p&gt;\n&lt;/td&gt;\n&lt;td style=&quot;width: 97px&quot;&gt;\n&lt;p&gt;&lt;strong&gt;K1,K2,K3,K4,K5,K6,K7,K8,K9,K10,K12,K13,K14,K15,K16,K17,K18&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;S1,S2,S3,S4,S5,S6,S7,S8,S9,S10,S11,S12,S14,S15&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;B1,B2,B3,B4,B5&lt;/strong&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td style=&quot;width: 222px&quot;&gt;\n&lt;p&gt;D8. Handing over completed components or assembly, this may include storage and commissioning&lt;/p&gt;\n&lt;/td&gt;\n&lt;td style=&quot;width: 209px&quot;&gt;\n&lt;ul&gt;\n&lt;li&gt;Complies with health, safety and environmental policies and procedures&lt;/li&gt;\n&lt;li&gt;Uses the correct documentation to hand over component or assembly&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;&#160;&lt;/strong&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;td style=&quot;width: 97px&quot;&gt;\n&lt;p&gt;&lt;strong&gt;K8,K10,K11,K12,K13,K14,K15,K17,K18&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;S1,S2,S3,S4,S5,S6,S7,S9,S10,S11,S12,S14,S15&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;B1,B2,B3,B4&lt;/strong&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td style=&quot;width: 222px&quot;&gt;\n&lt;p&gt;D9. Re-instating work area and equipment&lt;/p&gt;\n&lt;/td&gt;\n&lt;td style=&quot;width: 209px&quot;&gt;\n&lt;ul&gt;\n&lt;li&gt;Complies with health, safety and environmental policies and procedures&lt;/li&gt;\n&lt;li&gt;Work area and equipment are re-instated to standard required to complete tasks&lt;/li&gt;\n&lt;li&gt;Equipment is calibrated where required&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/td&gt;\n&lt;td style=&quot;width: 97px&quot;&gt;\n&lt;p&gt;&lt;strong&gt;K1,K2,K3,K4,K5,K6,K7,K8,K9,K10,K11,K12,K13,K14,K15,K16,K17,K18&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;S5,S12,S13,S14,S15&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;B1,B2,B3&lt;/strong&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td style=&quot;width: 222px&quot;&gt;\n&lt;p&gt;D10. Contributing to continuous improvement in component production or assembly&lt;/p&gt;\n&lt;/td&gt;\n&lt;td style=&quot;width: 209px&quot;&gt;&#160;\n&lt;ul&gt;\n&lt;li&gt;Maintains a professional working relationship with team and stakeholders&lt;/li&gt;\n&lt;li&gt;Suggests improvements where appropriate to production or assembly techniques.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;span&gt;&#160;&lt;/span&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;td style=&quot;width: 97px&quot;&gt;&#160;\n&lt;p&gt;&lt;strong&gt;K1,K2,K4,K6,K7,K8,K9,K10,K11,K12,K13,K14,K16,K17,K18&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;S1,S2,S3,S4,S5,S6,S7,S8,S9,S10,S11,S12,S14,S15&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;B1,B2,B3,B4,B5&lt;/strong&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;/tbody&gt;\n&lt;/table&gt;\n&lt;h3&gt;&lt;strong&gt;&lt;br&gt;Knowledge, skills and behaviours&lt;/strong&gt;&lt;/h3&gt;\n&lt;h3&gt;&lt;strong&gt;Knowledge&lt;/strong&gt;&lt;/h3&gt;\n&lt;p&gt;&lt;strong&gt;&#160;K1:&lt;/strong&gt;&#160;Materials used in components/assemblies, for example; mild steel, aluminium, composites, copper etc. Their use and application considerations, for example machinability, hardness, conductivity, cost, availability, compatibility.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;&#160;K2:&#160;&lt;/strong&gt;Principles of design and operation, for example; design for cost, minimising waste, productivity (speed), health and safety, reverse engineering.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;&#160;K3:&#160;&lt;/strong&gt;Manufacturing and assembly processes for example; filing, sawing, scraping, drilling, soldering, bolting, wire cutting, threading etc&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;&#160;K4:&#160;&lt;/strong&gt;Safe use of tools and equipment (hand and power tools); right tool for the job, requirements for machinery checks, adjustments, operation and shut down.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;&#160;K5:&#160;&lt;/strong&gt;Component/assembly specifications, for example; electrical loading, load charts, torque settings, tolerances. What they are and how to use them.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;&#160;K6:&#160;&lt;/strong&gt;Techniques for measuring, marking, cutting and drilling materials to the required size and shape, accurately, safely and economically and manufacturing processes.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;&#160;K7:&#160;&lt;/strong&gt;Engineering mathematical and scientific principles; methods, techniques, graphical expressions, symbols, formulae and calculations.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;&#160;K8:&#160;&lt;/strong&gt;Engineering data, for example; electrical readings, vibration, speed and calibration. What they are and how to interpret and use.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;&#160;K9:&#160;&lt;/strong&gt;Component/assembly documentation. For example, bill of materials, standard operating procedures, inspection records, assembly instructions, electrical/pneumatic/hydraulic circuit diagrams. What they are and how to interpret and use.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;&#160;K1&lt;/strong&gt;&lt;strong&gt;0:&#160;&lt;/strong&gt;Quality standards for components/assembly for example, drawing, calibration of equipment, materials specification. How to ensure they have been met and assured. Application of ISO9001 (Quality Management Standard) in the workplace.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;&#160;K11:&#160;&lt;/strong&gt;Health and safety, including Health &amp; Safety at Work Act, personal protective equipment (PPE), manual handling, Control of Substances Hazardous to Health (COSHH), Provision and Use of Work Equipment Regulations (PUWER), Noise at Work Regulations, Electricity at Work regulations, risk assessments; how they must be applied in the workplace.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;&#160;K12:&#160;&lt;/strong&gt;Environmental considerations; safe disposal of waste, minimizing waste (re-use and re-cycle), energy efficiency.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;&#160;K13:&#160;&lt;/strong&gt;Who they need to communicate with and when, and communication techniques - verbal and written.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;&#160;K14:&#160;&lt;/strong&gt;Planning techniques – resources, tools, equipment, people; time management.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;&#160;K15:&#160;&lt;/strong&gt;Component/assembly quality checks for example; checking tolerances, threads, voltages. Types of faults that occur and problem solving techniques, for example; cause and effect, 5 Whys, flow process analysis etc.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;&#160;K16:&#160;&lt;/strong&gt;Improvement techniques, for example; 5s techniques, problem solving techniques, value stream mapping, kaizen, contributing to effective team working, Total Productive Maintenance.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;&#160;K17:&#160;&lt;/strong&gt;Fitters’ role in wider operation. Limits of autonomy; reporting channels. Other functions that fitters could interact with for example health &amp; safety, quality assurance, business improvement/excellence, their purpose and interdependencies. Internal and external customers.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;&#160;K18:&#160;&lt;/strong&gt;Commercial considerations including contractual arrangements (for example penalty clauses, targets). How the role contributes to commercial operations.&lt;/p&gt;\n&lt;h3&gt;&lt;strong&gt;&lt;span&gt;Skills&lt;/span&gt;&lt;/strong&gt;&lt;/h3&gt;\n&lt;p&gt;&lt;strong&gt;S1:&lt;/strong&gt; Reading, interpreting and understanding the component/assembly specification, diagrams, drawings and work instructions.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;S2:&#160;&lt;/strong&gt;Planning component/assembly task – materials, tools and equipment.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;S3:&#160;&lt;/strong&gt;Preparing work area for component/assembly task; sourcing required resources, tools/equipment.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;S4:&#160;&lt;/strong&gt;Using appropriate hand-fitting tools and techniques to assemble/dis-assemble for example filing, turning, milling, soldering, marking out, forming and measuring.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;S5:&#160;&lt;/strong&gt;Checking tools during and after task completion; identifying and reporting defects.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;S6:&#160;&lt;/strong&gt;Measuring and testing, checking/inspecting component/assembly for example; use of micrometers, verniers, multimeters, volt meter&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;S7:&#160;&lt;/strong&gt;Problem solving; analysing the issue and fixing the issue where appropriate.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;S8:&#160;&lt;/strong&gt;Applying improvement techniques; recommending/implementing solutions where appropriate&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;S9:&#160;&lt;/strong&gt;Communicating with colleagues and/or customers (internal or external).&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;S10:&#160;&lt;/strong&gt;Completing component/assembly documentation for example job instructions, drawings, quality control documentation.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;S11:&#160;&lt;/strong&gt;Reporting work outcomes and/or issues.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;S12:&#160;&lt;/strong&gt;Restoring the work area on completion of the activity; returning any resources and consumables to the appropriate location and house-keeping.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;S13:&#160;&lt;/strong&gt;Disposing of waste in accordance with waste streams; re-cycling/re-using where appropriate.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;S14:&#160;&lt;/strong&gt;Operating within limits of responsibility.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;S15:&#160;&lt;/strong&gt;Operating in line with quality, health &amp; safety and environmental policy and procedures; identifying risks and hazards and identifying control measure where applicable&lt;/p&gt;\n&lt;h3&gt;&lt;strong&gt;&lt;span&gt;Behaviours&lt;/span&gt;&lt;/strong&gt;&lt;/h3&gt;\n&lt;p&gt;&lt;strong&gt;B1:&#160;&lt;/strong&gt;Takes personal responsibility and resilient. For example health and safety first attitude, disciplined and responsible approach to risk, works diligently regardless of how much they are being supervised, accepts responsibility for managing their own time and workload and stays motivated and committed when facing challenges.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;B2:&#160;&lt;/strong&gt;Works effectively in teams. For example integrates with the team, supports other people, considers implications of their own actions on other people and the business whilst working effectively to get the task completed.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;B3:&#160;&lt;/strong&gt;Effective communicator and personable. For example open and honest communicator; communicates clearly using appropriate methods, listens well to others and have a positive, respectful attitude, adjusts approach to take account of equality and diversity considerations.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;B4:&#160;&lt;/strong&gt;Focuses on quality and problem solving. For example follows instructions and guidance, demonstrates attention to detail, follows a logical approach to problem solving and seeks opportunities to improve quality, speed and efficiency.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;B5:&#160;&lt;/strong&gt;Committed to continuous personal development. For example reflects on skills, knowledge and behaviours and seeks opportunities to develop, adapts to different situations, environments or technologies and has a positive attitude to feedback and advice.&lt;/p&gt;\n&lt;h3&gt;&lt;strong&gt;&lt;span&gt;Typical duration of apprenticeship (months)&lt;/span&gt;&lt;/strong&gt;&lt;/h3&gt;\n&lt;p&gt;&lt;strong&gt;&lt;span&gt;42 months&lt;/span&gt;&lt;/strong&gt;&lt;/p&gt;\n&lt;h3&gt;&lt;strong&gt;&lt;span&gt;Occupational Level&lt;/span&gt;&lt;/strong&gt;&lt;/h3&gt;\n&lt;p&gt;&lt;strong&gt;&lt;span&gt;3&lt;/span&gt;&lt;/strong&gt;&lt;/p&gt;\n&lt;h3&gt;English and Maths qualifications&#160;- Level 3 and above apprenticeships&#160;&#160;&lt;/h3&gt;\n&lt;p&gt;Apprentices without level 2 English and maths will need to achieve this level prior to taking the End-Point Assessment.&#160;&#160;For those with an education, health and care plan or a legacy statement, the apprenticeship’s English and maths minimum requirement is Entry Level 3. A British Sign Language (BSL) qualification is an alternative to the English qualification for those whose&#160;primary language is BSL.&#160;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Mandatory Qualification 1&lt;/strong&gt; – Type 2 off the job qualification&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Title&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Advanced Manufacturing Engineering (Development Knowledge) – Awarding organization EAL; GLH 750, this qualification ensures full knowledge to complete the fitting role.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Level of qualification&lt;/strong&gt; – 3&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Ofqual regulated&lt;/strong&gt; – Yes&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Qualification number (QAN)&lt;/strong&gt; – 603/1353/5&lt;/p&gt;\n&lt;h3&gt;&lt;strong&gt;Or&lt;/strong&gt;&lt;/h3&gt;\n&lt;p&gt;&lt;strong&gt;Mandatory Qualification 2 – Type 2 off the job qualification&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Title&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Advanced Manufacturing Engineering (Development Technical Knowledge) – Awarding organization Pearsons; GLH 720 – this qualification ensures full knowledge to complete the fitting role.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Level of qualification&lt;/strong&gt; – 3&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Ofqual regulated&lt;/strong&gt; – Yes&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Qualification number (QAN)&lt;/strong&gt; – 601/9054/1&lt;/p&gt;\n&lt;h3&gt;Health and Safety Requirement&lt;/h3&gt;\n&lt;p&gt;All learning will need to comply with statutory regulations and organisational safety requirements in the relevant sector.&lt;/p&gt;\n&lt;h3&gt;&lt;strong&gt;Entry Requirements&lt;/strong&gt;&lt;/h3&gt;\n&lt;p&gt;There are no statutory/regulatory or other typical entry requirements.&lt;/p&gt;\n&lt;h3&gt;&lt;strong&gt;Professional Recognition&lt;/strong&gt;&lt;/h3&gt;\n&lt;p&gt;Professional Body – IET&lt;/p&gt;\n&lt;p&gt;Level – Eng Tech&lt;/p&gt;\n&lt;p&gt;&#160;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Review of Standard&lt;/strong&gt; – This standard will be reviewed every 3 years&lt;/p&gt;",
+  "occupationalSummary": "&lt;p class=&quot;MsoNormal&quot; style=&quot;margin-bottom: 0; line-height: normal&quot;&gt;This occupation is found in a wide range of industries, including manufacturing, engineering, construction, aerospace, automotive, energy, defence, rail, and maintenance and repair environments, where equipment, machinery, and engineered systems are assembled, fitted, installed, maintained, and repaired.&lt;/p&gt;\n&lt;p class=&quot;MsoNormal&quot; style=&quot;margin-bottom: 0; line-height: normal&quot;&gt;&#160;&lt;/p&gt;\n&lt;p class=&quot;MsoNormal&quot; style=&quot;margin-bottom: 0; line-height: normal&quot;&gt;The broad purpose of the occupation is to produce, assemble, install, maintain, modify, refurbish and repair complex engineering components, assemblies, equipment and systems to specification. Engineering fitters work across sectors such as manufacturing, energy, transport, utilities, defence and infrastructure, on products and systems including turbines, cranes, gearboxes, production lines, rigs, platforms and electrical, electronic, control, fluid power, pipework and instrumentation systems. They interpret technical information, plan and carry out engineering activities, select and use appropriate tools and equipment, and inspect, test and adjust their work to meet quality, performance and safety requirements. Engineering fitters may work independently or as part of a team in workshops, operational sites or customer premises, preparing equipment and systems for handover and ensuring work areas meet operational requirements.&lt;/p&gt;\n&lt;p class=&quot;MsoNormal&quot; style=&quot;margin-bottom: 0; line-height: normal&quot;&gt;&#160;&lt;/p&gt;\n&lt;p class=&quot;MsoNormal&quot; style=&quot;margin-bottom: 0; line-height: normal&quot;&gt;In their daily work, an engineering fitter typically interacts with supervisors, team leaders, managers and colleagues from a range of engineering and operational functions. They may work independently or as part of a multidisciplinary team, collaborating with engineers, technicians, operators, maintenance teams, quality and health and safety personnel, as well as internal and external customers, contractors and suppliers to support engineering activities and ensure the availability of materials, components, tools and equipment.&lt;/p&gt;\n&lt;p class=&quot;MsoNormal&quot; style=&quot;margin-bottom: 0; line-height: normal&quot;&gt;&#160;&lt;/p&gt;\n&lt;p class=&quot;MsoNormal&quot; style=&quot;margin-bottom: 0; line-height: normal&quot;&gt;An employee in this occupation will be responsible for completing engineering activities safely and effectively to the required specification, quality standards and timescales, while complying with health, safety and environmental requirements, with an appropriate level of autonomy within the scope of their role and authority.&lt;/p&gt;",
+  "knowledges": [
+    {
+      "knowledgeId": "9bfe548a-c288-42f7-8545-cbd58ba734b7",
+      "detail": "Health and safety regulations, standards, and guidance including an overview of their purpose, key principles, and implications for their role.. Control of Substances Hazardous to Health (COSHH) Regulations, Dangerous Substances and Explosive Atmospheres Regulations (DSEAR), Display Screen Equipment Regulations (DSE), Health and Safety at Work Act (HASAWA), Lifting Operations and Lifting Equipment Regulations (LOLER), Management of Health and Safety at Work, Manual Handling Operations Regulations, Personal Protective Equipment (PPE) at Work Regulations, Provision and Use of Work Equipment Regulations (PUWER), The Reporting of Injuries, Diseases and Dangerous Occurrences Regulations (RIDDOR), Working at Height Regulations, Working in Confined Spaces Regulations, Workplace (health, safety, and welfare) Regulations."
+    },
+    {
+      "knowledgeId": "a9c89dd8-86fd-4391-9a2a-fe536f3c7abc",
+      "detail": "Awareness of environment and sustainability regulations, standards and guidance and impact on role. Recycling, reuse, and safe disposal of waste."
+    },
+    {
+      "knowledgeId": "3647171d-2a9b-481b-bd27-7d30e76a8390",
+      "detail": "Quality Management systems, including quality assurance requirements and monitoring processes."
+    },
+    {
+      "knowledgeId": "c29b2e50-023b-4342-8f90-0c9a20f288bf",
+      "detail": "Individual engineering fitter's roles, responsibilities and escalation procedures."
+    },
+    {
+      "knowledgeId": "e61890af-6be8-4daa-8b50-30eeff508189",
+      "detail": "Verbal communication methods and techniques. "
+    },
+    {
+      "knowledgeId": "0f52eef9-a6dd-4856-9644-418d86bb564b",
+      "detail": "Written communication methods and techniques."
+    },
+    {
+      "knowledgeId": "e6c1df35-8e4d-4d0b-a368-bee53adec0a7",
+      "detail": "Planning, prioritisation, organisation, and time management techniques."
+    },
+    {
+      "knowledgeId": "93040259-2860-46b9-a91a-8511e40df3ab",
+      "detail": "Fitting and assembly tools, measurement and test equipment application, operation, care and calibration requirements."
+    },
+    {
+      "knowledgeId": "048cb7bb-8a2a-47d3-a57e-0fb7fcac5387",
+      "detail": "Engineering specifications, representations, sketches, drawings, and graphical information conventions."
+    },
+    {
+      "knowledgeId": "e251ff2f-8388-410b-af82-4c6fae00eb1a",
+      "detail": "Engineering, mathematical and scientific principles and formulae."
+    },
+    {
+      "knowledgeId": "9f36f1ad-9554-4367-93f7-5e0131e94e45",
+      "detail": "Characteristics and properties of materials used in engineering fitting activities."
+    },
+    {
+      "knowledgeId": "7489bfca-9966-4bf9-9f35-2974cd94d34f",
+      "detail": "Principles and methods of measuring and marking out materials and components."
+    },
+    {
+      "knowledgeId": "249e1c5f-f919-4ab0-8fc7-a156544e2c93",
+      "detail": "Engineering fitting and assembly principles and techniques."
+    },
+    {
+      "knowledgeId": "b83a38ec-2450-4a71-a508-a38dfed170e1",
+      "detail": "Engineering fitting inspecting and testing principles and techniques."
+    },
+    {
+      "knowledgeId": "6906b080-721c-43a0-a814-f3f50d36cc1b",
+      "detail": "Engineering fitting problem solving and rectification principles and techniques."
+    },
+    {
+      "knowledgeId": "c45a482b-e8a9-472a-8676-502773f146a1",
+      "detail": "Engineering fitting documentation requirements and procedures."
+    },
+    {
+      "knowledgeId": "4066f71c-1177-4fb1-9c7b-56d853f95829",
+      "detail": "Handover requirements for engineering fitting activities."
+    },
+    {
+      "knowledgeId": "d8e5ee08-e49f-4d77-aa94-e2f7aaed97d5",
+      "detail": "Continuous improvement (CI) systems and techniques."
+    },
+    {
+      "knowledgeId": "5ba5ad21-1cdc-4e05-8d13-cc2f8c4f94b0",
+      "detail": "Business operation considerations: quality, cost, delivery, and ethical practices."
+    },
+    {
+      "knowledgeId": "13cce41e-00dd-4723-8ee1-a09543752af6",
+      "detail": "The principles of learning and development activities, including recording their completion."
+    },
+    {
+      "knowledgeId": "4810e817-00e3-4ae7-949b-b4afffdc2bcd",
+      "detail": "Digital and information technology to support engineering fitting activities."
+    },
+    {
+      "knowledgeId": "e4be0809-aed8-4077-9bab-048f282a6cc4",
+      "detail": "General data protection regulations (GDPR) and principles of cyber security."
+    }
+  ],
+  "behaviours": [
+    {
+      "behaviourId": "2f4eceaa-cf2e-4d28-bef5-7b87afe5b0ae",
+      "detail": "Puts health and safety first."
+    },
+    {
+      "behaviourId": "0603b599-0b78-4066-87c2-5ee776b6383d",
+      "detail": "Acts responsibly and professionally, taking ownership of work and demonstrating integrity and accountability."
+    },
+    {
+      "behaviourId": "dcf44df5-6138-48f1-bd68-267561db262b",
+      "detail": "Demonstrates resilience and adaptability, remaining focused and effective when faced with challenges, changing circumstances or setbacks."
+    },
+    {
+      "behaviourId": "a3290056-4c14-4e80-beac-792ccfee94ac",
+      "detail": "Works collaboratively and inclusively, valuing diversity and supporting colleagues to achieve shared objectives."
+    },
+    {
+      "behaviourId": "1cfc099c-f0a4-4eee-9be6-907246e133f3",
+      "detail": "Communicates effectively, adapting communication methods to suit different audiences and situations."
+    },
+    {
+      "behaviourId": "e877cd85-568c-437a-9ee9-fb72f1db541e",
+      "detail": "Committed to continuous improvement and makes suggestions for improvements."
+    },
+    {
+      "behaviourId": "8ec5ca6e-5708-4fdf-8e01-290d27721431",
+      "detail": "Seek learning and development opportunities."
+    },
+    {
+      "behaviourId": "86f308a2-aedc-4faa-be15-72a3095c25ad",
+      "detail": "Adhere to company values and principles."
+    }
+  ],
+  "skills": [
+    {
+      "skillId": "e5f1e15e-1d2f-4563-870c-1dedae88059c",
+      "detail": "Apply health, safety, and environmental procedures in compliance with regulations, standards, and guidance. For example, signage and barriers, working at height, confined spaces, and COSHH, wearing the correct PPE."
+    },
+    {
+      "skillId": "2bd201c8-db5c-46e7-9644-fb4f1e655179",
+      "detail": "Follow procedures in compliance with environmental and sustainability regulations, standards, and guidance. Identify and segregate resources for reuse, recycling and disposal."
+    },
+    {
+      "skillId": "79820bd4-75a4-4f52-b11c-f2ca1c3bcdb5",
+      "detail": "Comply with quality management system requirements including assurance requirements and monitoring processes, for example, sign off processes in alignment with ISO9001 or equivalent requirements, completion of non-conformance reports."
+    },
+    {
+      "skillId": "3a8bae35-9ad2-4a2c-a2b2-c8c145b7b5e2",
+      "detail": "Manage and prioritise own workload, making decisions within the limits of own authority and using the correct reporting and escalation channels when additional support or authorisation is required."
+    },
+    {
+      "skillId": "631cc38e-33ea-4d1d-bd8f-849c6109d604",
+      "detail": "Communicate with others verbally to give and receive information. "
+    },
+    {
+      "skillId": "de506958-cf57-4f8e-bf36-ad84bd265878",
+      "detail": "Communicate with others in written format to give and receive information."
+    },
+    {
+      "skillId": "3234f5df-16a8-416a-9b5e-a4e841bc203b",
+      "detail": "Use planning, prioritising, organising, and time management techniques to plan and complete tasks."
+    },
+    {
+      "skillId": "756085d4-52a4-4a5c-ad6e-8742b14039dd",
+      "detail": "Select, check, and use fitting and assembly tools, measurement and test equipment."
+    },
+    {
+      "skillId": "e791eefd-44b8-4946-9052-ba6a6ce68729",
+      "detail": "Read, interpret and apply engineering specifications, representations, sketches, drawings and graphical information as part of engineering fitting activities."
+    },
+    {
+      "skillId": "6d21aafc-2935-4a29-9add-f80954a599a0",
+      "detail": "Use engineering, mathematical and scientific principles and formulae as part of engineering fitting activities."
+    },
+    {
+      "skillId": "b0dbbd08-5040-4b13-a029-07c8385814ac",
+      "detail": "Use appropriate materials for engineering fitting activities in line with specification."
+    },
+    {
+      "skillId": "b902b04e-13ac-4fdc-8562-2c391faeaad7",
+      "detail": "Measure and mark out materials or components as part of engineering fitting activities in line with requirements."
+    },
+    {
+      "skillId": "16644b34-972a-4f01-b091-3209f7b26b72",
+      "detail": "Use tools, equipment and processes to complete engineering fitting and assembly activities, for example, filing, sawing, scraping, drilling, soldering, fastening, wire cutting, threading."
+    },
+    {
+      "skillId": "8bfec8d7-b6dd-4d44-8bcd-81881f2f5dd8",
+      "detail": "Position, fit, align, connect and secure components to produce complete or partial assemblies."
+    },
+    {
+      "skillId": "6b51dd1e-86d2-437e-bb07-76ad74310341",
+      "detail": "Inspect and test components, partial, or complete assemblies to ensure requirements are met, for example, component inspection and test, final acceptance testing, functional testing."
+    },
+    {
+      "skillId": "e5a6d1d0-2d50-41c0-a0bd-d139b625326f",
+      "detail": "Apply problem solving and rectification techniques to components, partial or complete assemblies, for example, fault finding."
+    },
+    {
+      "skillId": "11746cc0-f24b-4d39-abf0-cce0f9b347bc",
+      "detail": "Complete documentation in line with organisational procedures, for example, inspection reports, handover documents, test results."
+    },
+    {
+      "skillId": "01d57a6a-afab-4295-98a5-f5f390a11572",
+      "detail": "Complete handover activities in line with requirements, for example, send to quality function, send to stores."
+    },
+    {
+      "skillId": "37ebbd59-c99b-4999-b4c4-c51b2d3fe174",
+      "detail": "Restore the work area following the completion of engineering fitting activities."
+    },
+    {
+      "skillId": "1eae5db0-a66b-410e-9be5-ca6b9a8b4011",
+      "detail": "Apply continuous improvement techniques to identify and record improvement opportunities."
+    },
+    {
+      "skillId": "42811c0a-cacc-4b42-bec2-ac6f184deff7",
+      "detail": "Complete and record learning and development activities."
+    },
+    {
+      "skillId": "72311904-eb47-4be0-902c-f77657d5954b",
+      "detail": "Use digital and information technology. For example, databases, data sharing platforms, email, management information systems, and word processing."
+    }
+  ],
+  "optionsUnstructuredTemplate": [],
+  "proposalApproved": "",
+  "standardApproved": "",
+  "standardPublished": "true",
+  "epaApprovalDate": "",
+  "epaPublished": "true",
+  "fundingApprovalDate": "",
+  "eQAProvider": {
+    "providerName": "Ofqual",
+    "contactName": "",
+    "contactAddress": "Ofqual <br>Earlsdon Park, 53-55 Butts Road, Coventry, CV1 3BH",
+    "contactEmail": "",
+    "webLink": "https://contact.ofqual.gov.uk/"
+  },
+  "approvedForDelivery": "",
+  "integratedApprenticeship": null,
+  "integration": "None",
+  "integratedDegree": "",
+  "tbReference": "TB0373",
+  "tbMainContact": "skills.england@dwp.gov.uk",
+  "involvedEmployers": "BAE Systems, Biffa Waste, GKN Aerospace, GTA England, Siemens, Siemens Mobility, Xtrac",
+  "otherInvolvedStakeholders": "City & Guilds, EAL, Occupational Awards Limited (OAL), EngEPA, MTC",
+  "regulated": false,
+  "regulatedBody": "",
+  "coreAndOptions": false,
+  "typicalJobTitles": [
+    "Controls and systems fitter",
+    "Electrical fitter",
+    "Electronic fitter",
+    "Engineering fitter",
+    "Installation and commissioning fitter",
+    "Instrumentation fitter",
+    "Maintenance fitter",
+    "Manufacturing fitter",
+    "Mechanical fitter",
+    "Multi-skilled engineering fitter"
+  ],
+  "greenJobTitles": [],
+  "englishAndMathsQualifications": "&lt;p&gt;English and maths qualifications must be completed in line with the &lt;a rel=&quot;noopener&quot; href=&quot;https://www.gov.uk/guidance/apprenticeship-funding-rules&quot; target=&quot;_blank&quot;&gt;apprenticeship funding rules&lt;/a&gt;.&lt;/p&gt;",
+  "reviewDetails": "this apprenticeship will be reviewed in accordance with our change request policy.",
+  "pathway": "Engineering, manufacturing, process and control",
+  "cluster": "Manufacturing and process operative or technician",
+  "clusterId": "262",
+  "clusterDescription": "Assemble and construct complex engineering products",
+  "createdDate": "2026-12-29T10:35:52 +00:00",
+  "lastUpdated": "2026-12-29T00:00:00 +00:00",
+  "occupationalStandardApprovalDate": "2018-11-20T00:00:00 +00:00",
+  "banners": "",
+  "occupationCode": "OCC0432",
+  "occupationalStandardUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0432-in-revision?view=standard#OccupationalStandard",
+  "standardPageUrl": "https://skillsengland.education.gov.uk/apprenticeships/st0432-in-revision",
+  "qualifications": [
+    {
+      "qualificationId": "2b4f7cdd-4632-4aba-adbc-9c52c671493a",
+      "title": "Diploma in Advanced Manufacturing Engineering (Development Knowledge) OR Extended Diploma in Advanced Manufacturing Engineering (Development Knowledge)  Level: 3",
+      "level": "3",
+      "anyAdditionalInformation": "",
+      "qualificationEpaIntegration": "",
+      "mappedOptions": []
+    }
+  ],
+  "professionalRecognition": [
+    {
+      "bodyName": "IET",
+      "level": "Eng Tech ",
+      "isPartial": "full",
+      "partialFreeText": ""
+    }
+  ],
+  "duties": [
+    {
+      "dutyID": "3e7f7df5-99f8-45e1-9823-af29fc5ecf85",
+      "dutyDetail": "Maintain the work area for health, safety and environmental compliance before, during and after the fitting task.",
+      "isThisACoreDuty": 1,
+      "mappedBehaviour": [
+        "2f4eceaa-cf2e-4d28-bef5-7b87afe5b0ae"
+      ],
+      "mappedKnowledge": [
+        "9bfe548a-c288-42f7-8545-cbd58ba734b7",
+        "a9c89dd8-86fd-4391-9a2a-fe536f3c7abc"
+      ],
+      "mappedOptions": [],
+      "mappedSkills": [
+        "e5f1e15e-1d2f-4563-870c-1dedae88059c",
+        "2bd201c8-db5c-46e7-9644-fb4f1e655179"
+      ],
+      "criteriaForMeasuringPerformance": ""
+    },
+    {
+      "dutyID": "f13b10a2-62e9-48cb-88fc-144e2dec9392",
+      "dutyDetail": "Liaise with stakeholders involved in fitting and assembly activities.  For example, communicate with supervisors, engineers, colleagues, suppliers, and customers to plan work activities, resolve technical issues, and coordinate installation or assembly tasks.",
+      "isThisACoreDuty": 1,
+      "mappedBehaviour": [
+        "0603b599-0b78-4066-87c2-5ee776b6383d",
+        "a3290056-4c14-4e80-beac-792ccfee94ac",
+        "1cfc099c-f0a4-4eee-9be6-907246e133f3",
+        "86f308a2-aedc-4faa-be15-72a3095c25ad"
+      ],
+      "mappedKnowledge": [
+        "c29b2e50-023b-4342-8f90-0c9a20f288bf",
+        "e61890af-6be8-4daa-8b50-30eeff508189",
+        "0f52eef9-a6dd-4856-9644-418d86bb564b"
+      ],
+      "mappedOptions": [],
+      "mappedSkills": [
+        "3a8bae35-9ad2-4a2c-a2b2-c8c145b7b5e2",
+        "631cc38e-33ea-4d1d-bd8f-849c6109d604",
+        "de506958-cf57-4f8e-bf36-ad84bd265878"
+      ],
+      "criteriaForMeasuringPerformance": ""
+    },
+    {
+      "dutyID": "2a0c63dd-7a1d-4e69-95c8-0779b2c33c4a",
+      "dutyDetail": "Prepare for engineering fitting and assembly activities.  For example, organise tools, equipment, materials, components, drawings, specifications, and documentation required to complete fitting tasks.",
+      "isThisACoreDuty": 1,
+      "mappedBehaviour": [],
+      "mappedKnowledge": [
+        "e6c1df35-8e4d-4d0b-a368-bee53adec0a7",
+        "93040259-2860-46b9-a91a-8511e40df3ab"
+      ],
+      "mappedOptions": [],
+      "mappedSkills": [
+        "3234f5df-16a8-416a-9b5e-a4e841bc203b",
+        "756085d4-52a4-4a5c-ad6e-8742b14039dd"
+      ],
+      "criteriaForMeasuringPerformance": ""
+    },
+    {
+      "dutyID": "b512dfe7-a9c8-44f5-a35f-77d5c6e2740f",
+      "dutyDetail": "Assemble engineering components and sub-assemblies to specification using approved methods and procedures.  For example, mechanical, electrical, fluid power, pipework, instrumentation or control system.",
+      "isThisACoreDuty": 1,
+      "mappedBehaviour": [],
+      "mappedKnowledge": [
+        "7489bfca-9966-4bf9-9f35-2974cd94d34f",
+        "249e1c5f-f919-4ab0-8fc7-a156544e2c93"
+      ],
+      "mappedOptions": [],
+      "mappedSkills": [
+        "b902b04e-13ac-4fdc-8562-2c391faeaad7",
+        "16644b34-972a-4f01-b091-3209f7b26b72",
+        "8bfec8d7-b6dd-4d44-8bcd-81881f2f5dd8"
+      ],
+      "criteriaForMeasuringPerformance": ""
+    },
+    {
+      "dutyID": "1c41a9ec-6c40-45a1-8e76-d62313191127",
+      "dutyDetail": "Review engineering requirements to undertake fitting and assembly activities.  For example, interpret engineering drawings, specifications, and work instructions to assemble, fit, install, align, and test systems and components in accordance with requirements.",
+      "isThisACoreDuty": 1,
+      "mappedBehaviour": [],
+      "mappedKnowledge": [
+        "048cb7bb-8a2a-47d3-a57e-0fb7fcac5387",
+        "e251ff2f-8388-410b-af82-4c6fae00eb1a",
+        "9f36f1ad-9554-4367-93f7-5e0131e94e45"
+      ],
+      "mappedOptions": [],
+      "mappedSkills": [
+        "e791eefd-44b8-4946-9052-ba6a6ce68729",
+        "6d21aafc-2935-4a29-9add-f80954a599a0",
+        "b0dbbd08-5040-4b13-a029-07c8385814ac"
+      ],
+      "criteriaForMeasuringPerformance": ""
+    },
+    {
+      "dutyID": "2fd33749-d513-4966-8807-c0bfb0d15c64",
+      "dutyDetail": "Ensure fitting and assembly activities meet quality standards.  For example, inspect completed work, verify dimensional accuracy, apply quality control procedures, and ensure compliance with regulatory, industry, and organisational standards.",
+      "isThisACoreDuty": 1,
+      "mappedBehaviour": [],
+      "mappedKnowledge": [
+        "3647171d-2a9b-481b-bd27-7d30e76a8390",
+        "b83a38ec-2450-4a71-a508-a38dfed170e1"
+      ],
+      "mappedOptions": [],
+      "mappedSkills": [
+        "79820bd4-75a4-4f52-b11c-f2ca1c3bcdb5",
+        "6b51dd1e-86d2-437e-bb07-76ad74310341"
+      ],
+      "criteriaForMeasuringPerformance": ""
+    },
+    {
+      "dutyID": "78a71856-61ef-4b6a-af23-61f0722f3885",
+      "dutyDetail": "Complete installation, commissioning, and handover activities.  For example, carry out functional tests, rectify defects, complete final checks, and hand over fitted equipment, systems, or assemblies ready for operation.",
+      "isThisACoreDuty": 1,
+      "mappedBehaviour": [],
+      "mappedKnowledge": [
+        "4066f71c-1177-4fb1-9c7b-56d853f95829"
+      ],
+      "mappedOptions": [],
+      "mappedSkills": [
+        "01d57a6a-afab-4295-98a5-f5f390a11572",
+        "37ebbd59-c99b-4999-b4c4-c51b2d3fe174"
+      ],
+      "criteriaForMeasuringPerformance": ""
+    },
+    {
+      "dutyID": "d8d66caa-845a-4c8f-8935-91af311a4b5c",
+      "dutyDetail": "Complete engineering fitting and assembly documentation and records.  For example, maintain assembly records, inspection reports, quality documentation, job records, and material or component traceability requirements in line with company procedures.",
+      "isThisACoreDuty": 1,
+      "mappedBehaviour": [],
+      "mappedKnowledge": [
+        "c45a482b-e8a9-472a-8676-502773f146a1",
+        "4810e817-00e3-4ae7-949b-b4afffdc2bcd",
+        "e4be0809-aed8-4077-9bab-048f282a6cc4"
+      ],
+      "mappedOptions": [],
+      "mappedSkills": [
+        "11746cc0-f24b-4d39-abf0-cce0f9b347bc",
+        "72311904-eb47-4be0-902c-f77657d5954b"
+      ],
+      "criteriaForMeasuringPerformance": ""
+    },
+    {
+      "dutyID": "84ad13e1-6068-4c7a-9b97-19bb09a3723e",
+      "dutyDetail": "Contribute to continuous improvement and professional development.  For example, identify opportunities to improve safety, quality, productivity, reliability, and sustainability; support improvement projects; and undertake continuing professional development to maintain and enhance occupational competence.",
+      "isThisACoreDuty": 1,
+      "mappedBehaviour": [
+        "dcf44df5-6138-48f1-bd68-267561db262b",
+        "e877cd85-568c-437a-9ee9-fb72f1db541e",
+        "8ec5ca6e-5708-4fdf-8e01-290d27721431"
+      ],
+      "mappedKnowledge": [
+        "6906b080-721c-43a0-a814-f3f50d36cc1b",
+        "d8e5ee08-e49f-4d77-aa94-e2f7aaed97d5",
+        "5ba5ad21-1cdc-4e05-8d13-cc2f8c4f94b0",
+        "13cce41e-00dd-4723-8ee1-a09543752af6"
+      ],
+      "mappedOptions": [],
+      "mappedSkills": [
+        "e5a6d1d0-2d50-41c0-a0bd-d139b625326f",
+        "1eae5db0-a66b-410e-9be5-ca6b9a8b4011",
+        "42811c0a-cacc-4b42-bec2-ac6f184deff7",
+        "72311904-eb47-4be0-902c-f77657d5954b"
+      ],
+      "criteriaForMeasuringPerformance": ""
+    }
+  ],
+  "options": [],
+  "regulationDetail": [],
+  "optionsUnstructuredKsbMapping": [],
+  "careerStarter": true,
+  "coronationEmblem": false,
+  "publishDate": "2027-06-25T00:00:00"
+}
